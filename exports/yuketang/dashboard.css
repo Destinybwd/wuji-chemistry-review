@@ -995,12 +995,15 @@ h2 {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 12px;
-  margin: 24px 0;
+  grid-column: 1 / -1;
+  grid-row: 1;
+  margin: 24px 0 0;
 }
 
 .practice-layout {
   display: grid;
   grid-template-columns: 220px minmax(0, 760px);
+  grid-template-rows: auto auto;
   justify-content: center;
   gap: 24px;
   align-items: start;
@@ -1017,6 +1020,8 @@ h2 {
 .practice-side {
   position: sticky;
   top: 22px;
+  grid-column: 1;
+  grid-row: 2;
   padding: 23px;
 }
 
@@ -1117,6 +1122,8 @@ h2 {
 
 .practice-card {
   min-height: 540px;
+  grid-column: 2;
+  grid-row: 2;
   padding: 28px;
   touch-action: pan-y;
 }
@@ -1920,11 +1927,22 @@ h2 {
   }
 
   .practice-layout {
-    grid-template-columns: 1fr;
+    display: flex;
+    flex-direction: column;
     gap: 12px;
   }
 
+  #practice-card {
+    order: 1;
+  }
+
+  #practice-stats {
+    order: 2;
+    margin: 0;
+  }
+
   .practice-side {
+    order: 3;
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 9px;
