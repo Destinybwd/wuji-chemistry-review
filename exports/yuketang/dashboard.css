@@ -1719,7 +1719,9 @@ h2 {
   }
 
   #overview-view > .topbar,
-  #overview-view > .stats {
+  #overview-view > .stats,
+  #questions-view > .topbar,
+  #questions-view > .unique-stats {
     display: none;
   }
 
