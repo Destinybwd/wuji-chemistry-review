@@ -14,6 +14,11 @@ const state = {
   search: "",
   listSearch: "",
   listType: "all",
+  allQuestionsById: new Map(),
+  allQuestionSelected: new Map(),
+  allQuestionResults: new Map(),
+  allQuestionFillValues: new Map(),
+  allQuestionTimers: new Map(),
   practiceQuestions: [],
   practiceIndex: 0,
   practiceSelected: new Set(),
@@ -220,27 +225,74 @@ function optionMarkup(label, question) {
   `;
 }
 
-function fullQuestionOptionMarkup(label, question) {
+function fullQuestionOptionMarkup(label, question, selected, result) {
   const source = imagePath(question.optionImages?.[label]);
   const text = question.options?.[label] || "";
   const content = source
     ? `<img src="${escapeHtml(source)}" loading="lazy" alt="选项 ${escapeHtml(label)}">`
     : `<span>${escapeHtml(text || "（图片选项）")}</span>`;
+  const correctAnswers = choiceAnswerSet(question.answer);
+  const classes = [
+    "all-option",
+    selected ? "selected" : "",
+    result && correctAnswers.has(label) ? "is-correct" : "",
+    result && selected && !correctAnswers.has(label) ? "is-wrong" : ""
+  ]
+    .filter(Boolean)
+    .join(" ");
 
   return `
-    <div class="all-option">
+    <button
+      class="${classes}"
+      type="button"
+      data-all-question="${escapeHtml(question.id)}"
+      data-all-option="${escapeHtml(label)}"
+      ${result ? "disabled" : ""}
+    >
       <span class="option-letter">${escapeHtml(label)}</span>
       ${content}
-    </div>
+    </button>
   `;
 }
 
 function renderAllQuestionCard(question) {
+  const interactive = ["单选题", "多选题", "填空题"].includes(question.type);
+  const selected = state.allQuestionSelected.get(question.id) || new Set();
+  const result = state.allQuestionResults.get(question.id) || "";
   const labels = Object.keys(question.optionImages || question.options || {});
-  const optionsMarkup = labels.length
+  const optionsMarkup = labels.length && question.type !== "填空题"
     ? `<div class="all-options">${labels
-        .map((label) => fullQuestionOptionMarkup(label, question))
+        .map((label) =>
+          fullQuestionOptionMarkup(label, question, selected.has(label), result)
+        )
         .join("")}</div>`
+    : "";
+  const fillValues = state.allQuestionFillValues.get(question.id) || [];
+  const fillMarkup = question.type === "填空题"
+    ? `<div class="all-fill-fields" data-all-fill-question="${escapeHtml(question.id)}">
+        ${Array.from(
+          { length: fillBlankCount(question) },
+          (_, index) => `
+            <label>
+              <span>第 ${index + 1} 空</span>
+              <input
+                type="text"
+                data-all-fill-index="${index}"
+                value="${escapeHtml(fillValues[index] || "")}"
+                autocomplete="off"
+                ${result ? "disabled" : ""}
+              >
+            </label>
+          `
+        ).join("")}
+      </div>`
+    : "";
+  const feedback = result
+    ? `<div class="all-question-feedback ${result}">
+        ${result === "correct" ? "回答正确" : `回答错误 · 正确答案：${escapeHtml(
+          question.type === "填空题" ? formatFillAnswer(question) : question.answer
+        )}`}
+      </div>`
     : "";
   const answer = question.answer || "平台未提供答案";
   const explanation = question.explanation
@@ -270,7 +322,9 @@ function renderAllQuestionCard(question) {
           ? `<img class="all-stem-image" src="${escapeHtml(imagePath(question.stemImage))}" loading="lazy" alt="第 ${question.globalNumber} 题原始图片">`
           : ""}
         ${optionsMarkup}
-        <details class="all-answer">
+        ${fillMarkup}
+        ${feedback}
+        <details class="all-answer" ${result ? "open" : ""}>
           <summary>查看答案与解析</summary>
           <div class="all-answer-content">
             <strong>正确答案：${escapeHtml(answer)}</strong>
@@ -281,6 +335,56 @@ function renderAllQuestionCard(question) {
       </div>
     </article>
   `;
+}
+
+function clearAllQuestionTimer(questionId) {
+  const timer = state.allQuestionTimers.get(questionId);
+  if (timer) {
+    clearTimeout(timer);
+    state.allQuestionTimers.delete(questionId);
+  }
+}
+
+function scheduleAllQuestionSubmit(questionId) {
+  clearAllQuestionTimer(questionId);
+  const timer = window.setTimeout(() => {
+    state.allQuestionTimers.delete(questionId);
+    submitAllQuestionAnswer(questionId);
+  }, 850);
+  state.allQuestionTimers.set(questionId, timer);
+}
+
+function submitAllQuestionAnswer(questionId) {
+  const question = state.allQuestionsById.get(questionId);
+  if (!question || state.allQuestionResults.has(questionId)) {
+    return;
+  }
+
+  clearAllQuestionTimer(questionId);
+  const selected = state.allQuestionSelected.get(questionId) || new Set();
+  let correct = false;
+
+  if (question.type === "填空题") {
+    const values = state.allQuestionFillValues.get(questionId) || [];
+    const groups = fillAnswerGroups(question);
+    correct =
+      values.length > 0 &&
+      values.every((value, index) => {
+        const normalized = String(value || "")
+          .normalize("NFKC")
+          .replace(/\s+/g, "")
+          .toUpperCase();
+        return (groups[index] || groups[0] || []).includes(normalized);
+      });
+  } else {
+    const correctAnswers = choiceAnswerSet(question.answer);
+    correct =
+      correctAnswers.size === selected.size &&
+      [...correctAnswers].every((label) => selected.has(label));
+  }
+
+  state.allQuestionResults.set(questionId, correct ? "correct" : "wrong");
+  renderQuestionList();
 }
 
 function renderQuestionList() {
@@ -723,6 +827,81 @@ function bindEvents() {
     renderQuestionList();
   });
 
+  elements.allQuestionList.addEventListener("click", (event) => {
+    const button = event.target.closest("[data-all-option]");
+    if (!button || button.disabled) {
+      return;
+    }
+    const questionId = button.dataset.allQuestion;
+    const question = state.allQuestionsById.get(questionId);
+    if (!question || state.allQuestionResults.has(questionId)) {
+      return;
+    }
+
+    const label = button.dataset.allOption;
+    const selected = new Set(state.allQuestionSelected.get(questionId) || []);
+    if (question.type === "多选题") {
+      if (selected.has(label)) {
+        selected.delete(label);
+      } else {
+        selected.add(label);
+      }
+      state.allQuestionSelected.set(questionId, selected);
+      for (const option of elements.allQuestionList.querySelectorAll(
+        `[data-all-question="${questionId}"]`
+      )) {
+        option.classList.toggle("selected", selected.has(option.dataset.allOption));
+      }
+      if (selected.size) {
+        scheduleAllQuestionSubmit(questionId);
+      } else {
+        clearAllQuestionTimer(questionId);
+      }
+    } else {
+      state.allQuestionSelected.set(questionId, new Set([label]));
+      submitAllQuestionAnswer(questionId);
+    }
+  });
+
+  elements.allQuestionList.addEventListener("input", (event) => {
+    const input = event.target.closest("[data-all-fill-index]");
+    const container = input?.closest("[data-all-fill-question]");
+    if (!input || !container) {
+      return;
+    }
+    const questionId = container.dataset.allFillQuestion;
+    if (state.allQuestionResults.has(questionId)) {
+      return;
+    }
+    const values = [...container.querySelectorAll("[data-all-fill-index]")].map(
+      (field) => field.value
+    );
+    state.allQuestionFillValues.set(questionId, values);
+    if (values.every((value) => value.trim())) {
+      scheduleAllQuestionSubmit(questionId);
+    } else {
+      clearAllQuestionTimer(questionId);
+    }
+  });
+
+  elements.allQuestionList.addEventListener("keydown", (event) => {
+    if (event.key !== "Enter") {
+      return;
+    }
+    const container = event.target.closest("[data-all-fill-question]");
+    if (!container) {
+      return;
+    }
+    const questionId = container.dataset.allFillQuestion;
+    const values = [...container.querySelectorAll("[data-all-fill-index]")].map(
+      (field) => field.value
+    );
+    if (values.every((value) => value.trim())) {
+      state.allQuestionFillValues.set(questionId, values);
+      submitAllQuestionAnswer(questionId);
+    }
+  });
+
   elements.revealButton.addEventListener("click", () => {
     const hidden = elements.answerBox.classList.toggle("hidden");
     elements.revealButton.textContent = hidden ? "查看答案" : "收起答案";
@@ -830,6 +1009,11 @@ async function init() {
 
   state.bank = window.__QUESTION_BANK__;
   state.uniqueBank = window.__UNIQUE_QUESTION_BANK__;
+  state.allQuestionsById = new Map(
+    state.uniqueBank.exams.flatMap((exam) =>
+      exam.questions.map((question) => [question.id, question])
+    )
+  );
   renderStats();
   renderExams();
   renderQuestion();
