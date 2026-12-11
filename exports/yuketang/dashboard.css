@@ -1311,14 +1311,40 @@ h2 {
   white-space: pre-line;
 }
 
+.practice-question-navigation {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  width: 100%;
+  margin-top: 18px;
+}
+
+.previous-question-button,
 .next-question-button {
-  margin-left: auto;
+  width: 100%;
+  min-height: 42px;
   padding: 10px 15px;
-  border: 0;
   border-radius: 10px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.previous-question-button {
+  border: 1px solid #cfe1c4;
+  color: var(--green);
+  background: #f2f8ec;
+}
+
+.next-question-button {
+  border: 0;
   color: white;
   background: var(--green);
-  font-weight: 700;
+}
+
+.previous-question-button:disabled,
+.next-question-button:disabled {
+  cursor: default;
+  opacity: 0.45;
 }
 
 .question-picker {

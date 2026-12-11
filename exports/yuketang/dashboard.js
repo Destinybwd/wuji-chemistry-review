@@ -81,6 +81,7 @@ const elements = {
   feedbackAnswer: document.querySelector("#feedback-answer"),
   feedbackExplanation: document.querySelector("#feedback-explanation"),
   practiceAnswerImages: document.querySelector("#practice-answer-images"),
+  previousPracticeQuestion: document.querySelector("#previous-practice-question"),
   nextPracticeQuestion: document.querySelector("#next-practice-question"),
   openQuestionPicker: document.querySelector("#open-question-picker"),
   closeQuestionPicker: document.querySelector("#close-question-picker"),
@@ -792,7 +793,11 @@ function renderPractice() {
     elements.fillAnswer.innerHTML = "";
     elements.fillAnswer.classList.add("hidden");
     elements.practiceFeedback.classList.add("hidden");
-    elements.nextPracticeQuestion.hidden = true;
+    elements.previousPracticeQuestion.hidden = false;
+    elements.previousPracticeQuestion.disabled = false;
+    elements.nextPracticeQuestion.hidden = false;
+    elements.nextPracticeQuestion.disabled = true;
+    elements.nextPracticeQuestion.textContent = "已完成";
     elements.practiceProgressLabel.textContent = "本轮已完成";
     renderQuestionPicker();
     return;
@@ -813,7 +818,10 @@ function renderPractice() {
   elements.practiceStemImage.src = imagePath(question.stemImage);
   elements.practiceStemImage.style.display = question.stemImage ? "" : "none";
   elements.practiceFeedback.className = "practice-feedback hidden";
+  elements.previousPracticeQuestion.hidden = false;
+  elements.previousPracticeQuestion.disabled = state.practiceIndex === 0;
   elements.nextPracticeQuestion.hidden = false;
+  elements.nextPracticeQuestion.disabled = false;
   elements.practiceAnswerImages.innerHTML = "";
 
   if (question.type === "填空题") {
@@ -1256,6 +1264,10 @@ function bindEvents() {
       submitPracticeAnswer();
     }
   });
+  elements.previousPracticeQuestion.addEventListener(
+    "click",
+    previousPracticeQuestion
+  );
   elements.nextPracticeQuestion.addEventListener("click", nextPracticeQuestion);
   elements.restartPractice.addEventListener("click", resetPractice);
   elements.shufflePractice.addEventListener("click", shufflePracticeQuestions);
