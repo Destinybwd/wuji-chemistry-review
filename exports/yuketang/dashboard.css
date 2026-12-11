@@ -1445,6 +1445,10 @@ h2 {
   background: var(--paper);
 }
 
+.portrait-required {
+  display: none;
+}
+
 .picker-header {
   display: flex;
   align-items: center;
@@ -2137,5 +2141,41 @@ h2 {
   .practice-card,
   .mistake-panel {
     padding: 13px;
+  }
+}
+
+@media (orientation: landscape) and (max-height: 520px) {
+  .portrait-required {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: grid;
+    place-content: center;
+    justify-items: center;
+    padding: 28px;
+    color: white;
+    background:
+      radial-gradient(circle at 50% 35%, rgba(184, 223, 134, 0.17), transparent 18rem),
+      #172820;
+    text-align: center;
+  }
+
+  .portrait-required-icon {
+    width: 34px;
+    height: 54px;
+    margin-bottom: 17px;
+    border: 2px solid var(--lime);
+    border-radius: 9px;
+    transform: rotate(90deg);
+  }
+
+  .portrait-required strong {
+    font-size: 19px;
+  }
+
+  .portrait-required p {
+    margin: 8px 0 0;
+    color: #b8c4bb;
+    font-size: 12px;
   }
 }
