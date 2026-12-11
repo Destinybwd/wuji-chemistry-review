@@ -31,10 +31,10 @@
         开始练习
         <span class="nav-count" id="nav-practice-count">140</span>
       </button>
-      <button class="nav-item" type="button" disabled>
+      <button class="nav-item" id="nav-mistakes" data-view="mistakes" type="button">
         <span class="nav-icon">!</span>
         错题记录
-        <span class="soon">即将加入</span>
+        <span class="nav-count" id="nav-mistake-count">0</span>
       </button>
     </nav>
 
@@ -221,6 +221,39 @@
         </header>
         <p class="picker-summary" id="picker-summary"></p>
         <div class="picker-grid" id="picker-grid"></div>
+      </dialog>
+    </section>
+
+    <section class="view" id="mistakes-view" hidden>
+      <header class="topbar question-topbar">
+        <div>
+          <p class="eyebrow">错题统计</p>
+          <h1>按答错次数从多到少排列</h1>
+          <p class="page-subtitle">每次答错都会累计；答对不会清除历史错误次数。统计数据保存在本机浏览器中。</p>
+        </div>
+        <button class="reset-mistakes" id="reset-mistakes" type="button">重置统计</button>
+      </header>
+
+      <section class="unique-stats" id="mistake-stats" aria-label="错题统计"></section>
+
+      <section class="mistake-panel">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">错题列表</p>
+            <h2>最需要复习的题目</h2>
+          </div>
+        </div>
+        <div class="mistake-list" id="mistake-list"></div>
+      </section>
+
+      <dialog class="confirm-dialog" id="reset-mistakes-dialog">
+        <p class="eyebrow">确认重置</p>
+        <h2>清空全部错题统计？</h2>
+        <p>所有题目的答错次数和排行记录都将被清空，此操作无法撤销。</p>
+        <div class="confirm-actions">
+          <button class="confirm-cancel" id="cancel-reset-mistakes" type="button">取消</button>
+          <button class="confirm-danger" id="confirm-reset-mistakes" type="button">确认重置</button>
+        </div>
       </dialog>
     </section>
   </main>

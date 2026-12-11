@@ -5,6 +5,8 @@ const statConfig = [
   ["manualReviewCount", "道已人工校对"]
 ];
 
+const WRONG_STATS_STORAGE_KEY = "yuketang-wrong-statistics-v1";
+
 const state = {
   bank: null,
   uniqueBank: null,
@@ -19,6 +21,7 @@ const state = {
   allQuestionResults: new Map(),
   allQuestionFillValues: new Map(),
   allQuestionTimers: new Map(),
+  wrongStats: new Map(),
   practiceQuestions: [],
   practiceIndex: 0,
   practiceSelected: new Set(),
@@ -33,11 +36,14 @@ const elements = {
   navOverview: document.querySelector("#nav-overview"),
   navQuestions: document.querySelector("#nav-questions"),
   navPractice: document.querySelector("#nav-practice"),
+  navMistakes: document.querySelector("#nav-mistakes"),
   navQuestionCount: document.querySelector("#nav-question-count"),
   navPracticeCount: document.querySelector("#nav-practice-count"),
+  navMistakeCount: document.querySelector("#nav-mistake-count"),
   overviewView: document.querySelector("#overview-view"),
   questionsView: document.querySelector("#questions-view"),
   practiceView: document.querySelector("#practice-view"),
+  mistakesView: document.querySelector("#mistakes-view"),
   stats: document.querySelector("#stats"),
   uniqueStats: document.querySelector("#unique-stats"),
   examGrid: document.querySelector("#exam-grid"),
@@ -76,6 +82,12 @@ const elements = {
   pickerCount: document.querySelector("#picker-count"),
   pickerSummary: document.querySelector("#picker-summary"),
   pickerGrid: document.querySelector("#picker-grid"),
+  mistakeStats: document.querySelector("#mistake-stats"),
+  mistakeList: document.querySelector("#mistake-list"),
+  resetMistakes: document.querySelector("#reset-mistakes"),
+  resetMistakesDialog: document.querySelector("#reset-mistakes-dialog"),
+  cancelResetMistakes: document.querySelector("#cancel-reset-mistakes"),
+  confirmResetMistakes: document.querySelector("#confirm-reset-mistakes"),
   previewExam: document.querySelector("#preview-exam"),
   questionCounter: document.querySelector("#question-counter"),
   questionType: document.querySelector("#question-type"),
@@ -107,14 +119,141 @@ function imagePath(relativePath) {
   return relativePath ? `./${relativePath}` : "";
 }
 
+function loadWrongStats() {
+  state.wrongStats = new Map();
+  try {
+    const stored = JSON.parse(
+      localStorage.getItem(WRONG_STATS_STORAGE_KEY) || "{}"
+    );
+    for (const [questionId, value] of Object.entries(stored)) {
+      if (value && Number.isFinite(Number(value.count))) {
+        state.wrongStats.set(questionId, {
+          count: Math.max(1, Number(value.count)),
+          lastWrongAt: Number(value.lastWrongAt) || 0
+        });
+      }
+    }
+  } catch {
+    state.wrongStats = new Map();
+  }
+  elements.navMistakeCount.textContent = String(state.wrongStats.size);
+}
+
+function saveWrongStats() {
+  try {
+    localStorage.setItem(
+      WRONG_STATS_STORAGE_KEY,
+      JSON.stringify(Object.fromEntries(state.wrongStats))
+    );
+  } catch {
+    // Statistics remain available for the current session if storage is blocked.
+  }
+}
+
+function recordWrongAnswer(question) {
+  const previous = state.wrongStats.get(question.id);
+  state.wrongStats.set(question.id, {
+    count: (previous?.count || 0) + 1,
+    lastWrongAt: Date.now()
+  });
+  elements.navMistakeCount.textContent = String(state.wrongStats.size);
+  saveWrongStats();
+}
+
+function sortedWrongStats() {
+  return [...state.wrongStats.entries()]
+    .map(([questionId, stats]) => ({
+      question: state.allQuestionsById.get(questionId),
+      stats
+    }))
+    .filter((item) => item.question)
+    .sort(
+      (left, right) =>
+        right.stats.count - left.stats.count ||
+        right.stats.lastWrongAt - left.stats.lastWrongAt ||
+        left.question.globalNumber - right.question.globalNumber
+    );
+}
+
+function renderMistakes() {
+  const records = sortedWrongStats();
+  const totalWrong = records.reduce((sum, item) => sum + item.stats.count, 0);
+  const highest = records[0]?.stats.count || 0;
+  const highestCount = records.filter((item) => item.stats.count === highest).length;
+
+  elements.navMistakeCount.textContent = String(records.length);
+  elements.resetMistakes.disabled = records.length === 0;
+  elements.mistakeStats.innerHTML = [
+    [records.length, "道错题"],
+    [totalWrong, "次累计答错"],
+    [highest, "单题最多次数"],
+    [highestCount, "道最高频题"]
+  ]
+    .map(([value, label]) => `
+      <article class="unique-stat">
+        <strong>${value}</strong>
+        <span>${label}</span>
+      </article>
+    `)
+    .join("");
+
+  if (!records.length) {
+    elements.mistakeList.innerHTML = `
+      <div class="mistake-empty">
+        还没有错题记录。在“全部题目”或“开始练习”中答错后，会自动统计到这里。
+      </div>
+    `;
+    return;
+  }
+
+  elements.mistakeList.innerHTML = records
+    .map(({ question, stats }, index) => {
+      const lastWrong = stats.lastWrongAt
+        ? new Date(stats.lastWrongAt).toLocaleString("zh-CN", {
+            month: "2-digit",
+            day: "2-digit",
+            hour: "2-digit",
+            minute: "2-digit"
+          })
+        : "";
+      const answer =
+        question.type === "填空题"
+          ? formatFillAnswer(question)
+          : question.answer;
+      return `
+        <article class="mistake-item">
+          <div class="mistake-rank">${index + 1}</div>
+          <div>
+            <div class="mistake-meta">
+              ${escapeHtml(question.type)} · ${escapeHtml(question.examTitle)} · 原第 ${question.number} 题
+              ${lastWrong ? ` · 最近 ${escapeHtml(lastWrong)}` : ""}
+            </div>
+            <h3 class="mistake-stem">${escapeHtml(question.stem || "题目图片")}</h3>
+            <p class="mistake-answer">正确答案：${escapeHtml(answer || "见答案图片")}</p>
+          </div>
+          <div class="mistake-actions">
+            <div class="mistake-count">${stats.count}<span>次错误</span></div>
+            <button class="mistake-retry" type="button" data-mistake-question="${escapeHtml(question.id)}">再做一次</button>
+          </div>
+        </article>
+      `;
+    })
+    .join("");
+}
+
 function setView(view) {
   state.view = view;
   elements.overviewView.hidden = view !== "overview";
   elements.questionsView.hidden = view !== "questions";
   elements.practiceView.hidden = view !== "practice";
+  elements.mistakesView.hidden = view !== "mistakes";
   elements.navOverview.classList.toggle("active", view === "overview");
   elements.navQuestions.classList.toggle("active", view === "questions");
   elements.navPractice.classList.toggle("active", view === "practice");
+  elements.navMistakes.classList.toggle("active", view === "mistakes");
+  if (view === "mistakes") {
+    renderMistakes();
+  }
 
   const nextHash = view === "overview" ? "" : `#${view}`;
   try {
@@ -376,6 +515,9 @@ function submitAllQuestionAnswer(questionId) {
   }
 
   state.allQuestionResults.set(questionId, correct ? "correct" : "wrong");
+  if (!correct) {
+    recordWrongAnswer(question);
+  }
   renderQuestionList();
 }
 
@@ -762,6 +904,7 @@ function submitPracticeAnswer() {
     state.practiceCorrect.add(question.id);
   } else {
     state.practiceWrong.add(question.id);
+    recordWrongAnswer(question);
   }
 
   const correctText =
@@ -790,7 +933,8 @@ function bindEvents() {
   for (const navButton of [
     elements.navOverview,
     elements.navQuestions,
-    elements.navPractice
+    elements.navPractice,
+    elements.navMistakes
   ]) {
     navButton.addEventListener("click", () => {
       setView(navButton.dataset.view);
@@ -992,6 +1136,48 @@ function bindEvents() {
     elements.questionPicker.close();
     renderPractice();
   });
+  elements.mistakeList.addEventListener("click", (event) => {
+    const button = event.target.closest("[data-mistake-question]");
+    if (!button) {
+      return;
+    }
+    const questionId = button.dataset.mistakeQuestion;
+    const practiceIndex = state.practiceQuestions.findIndex(
+      (question) => question.id === questionId
+    );
+    if (practiceIndex < 0) {
+      return;
+    }
+    clearPracticeAutoSubmit();
+    state.practiceIndex = practiceIndex;
+    state.practiceSelected = new Set();
+    state.practiceSubmitted = false;
+    setView("practice");
+    renderPractice();
+  });
+  elements.resetMistakes.addEventListener("click", () => {
+    if (state.wrongStats.size) {
+      elements.resetMistakesDialog.showModal();
+    }
+  });
+  elements.cancelResetMistakes.addEventListener("click", () => {
+    elements.resetMistakesDialog.close();
+  });
+  elements.resetMistakesDialog.addEventListener("click", (event) => {
+    if (event.target === elements.resetMistakesDialog) {
+      elements.resetMistakesDialog.close();
+    }
+  });
+  elements.confirmResetMistakes.addEventListener("click", () => {
+    state.wrongStats.clear();
+    try {
+      localStorage.removeItem(WRONG_STATS_STORAGE_KEY);
+    } catch {
+      // The in-memory statistics are still reset.
+    }
+    elements.resetMistakesDialog.close();
+    renderMistakes();
+  });
 }
 
 async function init() {
@@ -1006,16 +1192,22 @@ async function init() {
       exam.questions.map((question) => [question.id, question])
     )
   );
+  loadWrongStats();
   renderStats();
   renderExams();
   renderQuestion();
   renderUniqueStats();
   renderQuestionList();
+  renderMistakes();
   buildPracticeQuestions();
   resetPractice();
   bindEvents();
 
-  if (location.hash === "#questions" || location.hash === "#practice") {
+  if (
+    location.hash === "#questions" ||
+    location.hash === "#practice" ||
+    location.hash === "#mistakes"
+  ) {
     setView(location.hash.slice(1));
   }
 }
