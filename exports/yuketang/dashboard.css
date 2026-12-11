@@ -841,25 +841,6 @@ h2 {
   box-shadow: 0 0 0 3px rgba(44, 107, 77, 0.08);
 }
 
-.all-question-feedback {
-  margin-top: 15px;
-  padding: 11px 13px;
-  border-radius: 10px;
-  font-size: 12px;
-  font-weight: 700;
-  line-height: 1.65;
-}
-
-.all-question-feedback.correct {
-  color: #2f7b4f;
-  background: #edf8e9;
-}
-
-.all-question-feedback.wrong {
-  color: #ad4d40;
-  background: #fff0ec;
-}
-
 .all-answer {
   margin-top: 16px;
   border-top: 1px solid #eeeae1;

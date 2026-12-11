@@ -287,13 +287,6 @@ function renderAllQuestionCard(question) {
         ).join("")}
       </div>`
     : "";
-  const feedback = result
-    ? `<div class="all-question-feedback ${result}">
-        ${result === "correct" ? "回答正确" : `回答错误 · 正确答案：${escapeHtml(
-          question.type === "填空题" ? formatFillAnswer(question) : question.answer
-        )}`}
-      </div>`
-    : "";
   const answer = question.answer || "平台未提供答案";
   const explanation = question.explanation
     ? `<div>${escapeHtml(question.explanation)}</div>`
@@ -323,7 +316,6 @@ function renderAllQuestionCard(question) {
           : ""}
         ${optionsMarkup}
         ${fillMarkup}
-        ${feedback}
         <details class="all-answer" ${result ? "open" : ""}>
           <summary>查看答案与解析</summary>
           <div class="all-answer-content">
