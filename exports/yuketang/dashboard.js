@@ -88,6 +88,10 @@ const elements = {
   resetMistakesDialog: document.querySelector("#reset-mistakes-dialog"),
   cancelResetMistakes: document.querySelector("#cancel-reset-mistakes"),
   confirmResetMistakes: document.querySelector("#confirm-reset-mistakes"),
+  openPortraitMode: document.querySelector("#open-portrait-mode"),
+  closePortraitMode: document.querySelector("#close-portrait-mode"),
+  portraitDialog: document.querySelector("#portrait-dialog"),
+  portraitFrame: document.querySelector("#portrait-frame"),
   previewExam: document.querySelector("#preview-exam"),
   questionCounter: document.querySelector("#question-counter"),
   questionType: document.querySelector("#question-type"),
@@ -1161,6 +1165,19 @@ function bindEvents() {
   elements.resetMistakesDialog.addEventListener("click", (event) => {
     if (event.target === elements.resetMistakesDialog) {
       elements.resetMistakesDialog.close();
+    }
+  });
+  elements.openPortraitMode.addEventListener("click", () => {
+    elements.portraitFrame.src =
+      `${location.pathname}${location.search}${location.hash || "#overview"}`;
+    elements.portraitDialog.showModal();
+  });
+  elements.closePortraitMode.addEventListener("click", () => {
+    elements.portraitDialog.close();
+  });
+  elements.portraitDialog.addEventListener("click", (event) => {
+    if (event.target === elements.portraitDialog) {
+      elements.portraitDialog.close();
     }
   });
   elements.confirmResetMistakes.addEventListener("click", () => {

@@ -149,6 +149,87 @@ button {
   margin: 7px 0 0;
 }
 
+.portrait-mode-toggle {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  border: 1px solid rgba(184, 223, 134, 0.28);
+  border-radius: 13px;
+  color: white;
+  background: rgba(184, 223, 134, 0.08);
+  text-align: left;
+  transition:
+    border-color 160ms ease,
+    background 160ms ease,
+    transform 160ms ease;
+}
+
+.portrait-mode-toggle:hover {
+  border-color: rgba(184, 223, 134, 0.58);
+  background: rgba(184, 223, 134, 0.14);
+  transform: translateY(-1px);
+}
+
+.portrait-mode-icon {
+  position: relative;
+  width: 23px;
+  height: 34px;
+  flex: 0 0 auto;
+  border: 1.5px solid var(--lime);
+  border-radius: 7px;
+}
+
+.portrait-mode-icon::before {
+  position: absolute;
+  top: 5px;
+  right: 4px;
+  left: 4px;
+  height: 19px;
+  border-radius: 2px;
+  background: rgba(184, 223, 134, 0.28);
+  content: "";
+}
+
+.portrait-mode-icon::after {
+  position: absolute;
+  bottom: 4px;
+  left: 50%;
+  width: 4px;
+  height: 1.5px;
+  border-radius: 999px;
+  background: var(--lime);
+  content: "";
+  transform: translateX(-50%);
+}
+
+.portrait-mode-copy {
+  min-width: 0;
+}
+
+.portrait-mode-copy strong,
+.portrait-mode-copy small {
+  display: block;
+}
+
+.portrait-mode-copy strong {
+  font-size: 13px;
+}
+
+.portrait-mode-copy small {
+  margin-top: 3px;
+  color: #aebbb2;
+  font-size: 10px;
+}
+
+.portrait-mode-arrow {
+  margin-left: auto;
+  color: var(--lime);
+  font-size: 14px;
+}
+
 .note-dot {
   width: 8px;
   height: 8px;
@@ -1223,6 +1304,86 @@ h2 {
   backdrop-filter: blur(3px);
 }
 
+.portrait-dialog {
+  width: 100vw;
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  padding: 18px;
+  border: 0;
+  color: white;
+  background:
+    radial-gradient(circle at 50% 15%, rgba(184, 223, 134, 0.14), transparent 25rem),
+    #0f1b16;
+}
+
+.portrait-dialog[open] {
+  display: grid;
+  place-items: center;
+}
+
+.portrait-dialog::backdrop {
+  background: #0f1b16;
+}
+
+.portrait-dialog-shell {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 100%;
+}
+
+.portrait-dialog-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  width: min(410px, calc(100vw - 36px));
+}
+
+.portrait-dialog-header .eyebrow {
+  color: var(--lime);
+}
+
+.portrait-dialog-header h2 {
+  margin: 0;
+  font-size: 21px;
+}
+
+.portrait-dialog-close {
+  padding: 9px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-radius: 10px;
+  color: white;
+  background: rgba(255, 255, 255, 0.08);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.portrait-dialog-close:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.portrait-device {
+  width: min(410px, calc(100vw - 36px));
+  height: min(866px, calc(100dvh - 92px));
+  padding: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 31px;
+  background: #1a2a22;
+  box-shadow: 0 35px 100px rgba(0, 0, 0, 0.45);
+}
+
+.portrait-frame {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  border-radius: 21px;
+  background: var(--paper);
+}
+
 .picker-header {
   display: flex;
   align-items: center;
@@ -1509,7 +1670,8 @@ h2 {
   }
 
   .brand,
-  .sidebar-note {
+  .sidebar-note,
+  .portrait-mode-toggle {
     display: none;
   }
 

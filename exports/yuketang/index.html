@@ -39,6 +39,15 @@
       </button>
     </nav>
 
+    <button class="portrait-mode-toggle" id="open-portrait-mode" type="button">
+      <span class="portrait-mode-icon" aria-hidden="true"></span>
+      <span class="portrait-mode-copy">
+        <strong>手机竖屏</strong>
+        <small>切换到 390 × 844</small>
+      </span>
+      <span class="portrait-mode-arrow" aria-hidden="true">↗</span>
+    </button>
+
     <div class="sidebar-note">
       <span class="note-dot"></span>
       <p>原始题目图片已完整保留，制作练习时优先以图片为准。</p>
@@ -258,6 +267,28 @@
       </dialog>
     </section>
   </main>
+
+  <dialog class="portrait-dialog" id="portrait-dialog" aria-labelledby="portrait-dialog-title">
+    <div class="portrait-dialog-shell">
+      <header class="portrait-dialog-header">
+        <div>
+          <p class="eyebrow">手机预览</p>
+          <h2 id="portrait-dialog-title">竖屏做题模式</h2>
+        </div>
+        <button class="portrait-dialog-close" id="close-portrait-mode" type="button">
+          退出竖屏
+        </button>
+      </header>
+      <div class="portrait-device">
+        <iframe
+          class="portrait-frame"
+          id="portrait-frame"
+          title="题库手机竖屏版"
+          src="about:blank"
+        ></iframe>
+      </div>
+    </div>
+  </dialog>
 
   <script src="question_bank.js"></script>
   <script src="unique_question_bank.js"></script>
