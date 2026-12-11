@@ -1718,6 +1718,11 @@ h2 {
     padding: 20px 13px 34px;
   }
 
+  #overview-view > .topbar,
+  #overview-view > .stats {
+    display: none;
+  }
+
   .topbar,
   .question-topbar,
   .section-heading,
