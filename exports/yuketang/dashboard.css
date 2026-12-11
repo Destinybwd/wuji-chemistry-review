@@ -1372,13 +1372,6 @@ h2 {
   line-height: 1.65;
 }
 
-.mistake-answer {
-  margin: 6px 0 0;
-  color: var(--green);
-  font-size: 11px;
-  line-height: 1.6;
-}
-
 .mistake-actions {
   display: grid;
   justify-items: end;

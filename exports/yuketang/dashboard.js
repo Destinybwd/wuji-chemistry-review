@@ -216,10 +216,6 @@ function renderMistakes() {
             minute: "2-digit"
           })
         : "";
-      const answer =
-        question.type === "填空题"
-          ? formatFillAnswer(question)
-          : question.answer;
       return `
         <article class="mistake-item">
           <div class="mistake-rank">${index + 1}</div>
@@ -229,7 +225,6 @@ function renderMistakes() {
               ${lastWrong ? ` · 最近 ${escapeHtml(lastWrong)}` : ""}
             </div>
             <h3 class="mistake-stem">${escapeHtml(question.stem || "题目图片")}</h3>
-            <p class="mistake-answer">正确答案：${escapeHtml(answer || "见答案图片")}</p>
           </div>
           <div class="mistake-actions">
             <div class="mistake-count">${stats.count}<span>次错误</span></div>
