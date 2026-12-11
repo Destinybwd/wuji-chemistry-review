@@ -1,0 +1,129 @@
+﻿[
+    {
+        "file":  "q01_answer_01.png",
+        "width":  1524,
+        "height":  255,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q01_stem.png",
+        "width":  1590,
+        "height":  1725,
+        "text":  "[Cr(OH)(C204)(en) (H20)] 中\n铬 离 子 的 价 态 为 [ 填 空 1 ]\n配 位 数 为 [ 填 空 2 ]\n（ 填 阿\n拉 伯 数 字 ）",
+        "lines":  [
+                      "[Cr(OH)(C204)(en) (H20)] 中",
+                      "铬 离 子 的 价 态 为 [ 填 空 1 ]",
+                      "配 位 数 为 [ 填 空 2 ]",
+                      "（ 填 阿",
+                      "拉 伯 数 字 ）"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q02_answer_01.png",
+        "width":  1359,
+        "height":  255,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q02_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "[Co(NH3)5Cl]C12",
+        "lines":  [
+                      "[Co(NH3)5Cl]C12"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q02_option_B.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "[Co(NH3)3C13] ． 2NH3",
+        "lines":  [
+                      "[Co(NH3)3C13] ． 2NH3"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q02_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "[ Co(NH3 ） 5 （ H20 ） ] c13",
+        "lines":  [
+                      "[ Co(NH3 ） 5 （ H20 ） ] c13"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q02_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "[Co(NH3)4C12]Cl NH3",
+        "lines":  [
+                      "[Co(NH3)4C12]Cl NH3"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q02_stem.png",
+        "width":  1740,
+        "height":  1047,
+        "text":  "向 化 合 物 coc13 巧 NH3 溶 液 中 加\n入 AgN03 溶 液 ， 有 Agcl 沉 淀 生\n成 ， 过 滤 沉 淀 后 ， 在 滤 液 中 再\n加 入 AgN03 溶 液 并 加 热 至 沸 腾 ，\n又 有 Agc1 沉 淀 生 成 ， 其 重 量 为\n原 来 沉 淀 的 一 半 。 此 化 合 物 的\n结 构 式 为",
+        "lines":  [
+                      "向 化 合 物 coc13 巧 NH3 溶 液 中 加",
+                      "入 AgN03 溶 液 ， 有 Agcl 沉 淀 生",
+                      "成 ， 过 滤 沉 淀 后 ， 在 滤 液 中 再",
+                      "加 入 AgN03 溶 液 并 加 热 至 沸 腾 ，",
+                      "又 有 Agc1 沉 淀 生 成 ， 其 重 量 为",
+                      "原 来 沉 淀 的 一 半 。 此 化 合 物 的",
+                      "结 构 式 为"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q03_answer_expanded_01.png",
+        "width":  1149,
+        "height":  384,
+        "text":  "3d",
+        "lines":  [
+                      "3d"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q03_answer_expanded_02.png",
+        "width":  1101,
+        "height":  393,
+        "text":  "5d",
+        "lines":  [
+                      "5d"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q03_stem.png",
+        "width":  1761,
+        "height":  2043,
+        "text":  "已 知 下 列 配 合 物 的 磁 矩 ， 请 根 据 配\n合 物 价 键 理 论 ， 写 出 中 心 d 电 子 排\n布 、 中 心 轨 道 的 杂 化 方 式 、 配 位 单\n元 的 几 亻 可 构 型 。\n0 ） [ Co(NH3 ） 6 ] 2 +\n， ： 3 ． 9 B.M\n（ 2 ） [Pt(CN)4] 2 一\n， ： 0",
+        "lines":  [
+                      "已 知 下 列 配 合 物 的 磁 矩 ， 请 根 据 配",
+                      "合 物 价 键 理 论 ， 写 出 中 心 d 电 子 排",
+                      "布 、 中 心 轨 道 的 杂 化 方 式 、 配 位 单",
+                      "元 的 几 亻 可 构 型 。",
+                      "0 ） [ Co(NH3 ） 6 ] 2 +",
+                      "， ： 3 ． 9 B.M",
+                      "（ 2 ） [Pt(CN)4] 2 一",
+                      "， ： 0"
+                  ],
+        "error":  null
+    }
+]

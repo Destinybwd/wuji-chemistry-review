@@ -1,0 +1,83 @@
+[
+  {
+    "q": 1,
+    "role": "stem",
+    "label": "",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_2_3_20240318110853.png",
+    "name": "q01_stem.png",
+    "path": "images/q01_stem.png",
+    "size": 13279
+  },
+  {
+    "q": 1,
+    "role": "answer",
+    "label": "1",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_2_16_20240318110853.png",
+    "name": "q01_answer_01.png",
+    "path": "images/q01_answer_01.png",
+    "size": 186
+  },
+  {
+    "q": 2,
+    "role": "stem",
+    "label": "",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_3_8_20240318110853.png",
+    "name": "q02_stem.png",
+    "path": "images/q02_stem.png",
+    "size": 26043
+  },
+  {
+    "q": 2,
+    "role": "option",
+    "label": "A",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_3_22_20240318110853.png",
+    "name": "q02_option_A.png",
+    "path": "images/q02_option_A.png",
+    "size": 2146
+  },
+  {
+    "q": 2,
+    "role": "option",
+    "label": "B",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_3_24_20240318110853.png",
+    "name": "q02_option_B.png",
+    "path": "images/q02_option_B.png",
+    "size": 2539
+  },
+  {
+    "q": 2,
+    "role": "option",
+    "label": "C",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_3_26_20240318110853.png",
+    "name": "q02_option_C.png",
+    "path": "images/q02_option_C.png",
+    "size": 2537
+  },
+  {
+    "q": 2,
+    "role": "option",
+    "label": "D",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_3_28_20240318110853.png",
+    "name": "q02_option_D.png",
+    "path": "images/q02_option_D.png",
+    "size": 2572
+  },
+  {
+    "q": 2,
+    "role": "answer",
+    "label": "1",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_3_15_20240318110853.png",
+    "name": "q02_answer_01.png",
+    "path": "images/q02_answer_01.png",
+    "size": 183
+  },
+  {
+    "q": 3,
+    "role": "stem",
+    "label": "",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_4_3_20240318110853.png",
+    "name": "q03_stem.png",
+    "path": "images/q03_stem.png",
+    "size": 22439
+  }
+]

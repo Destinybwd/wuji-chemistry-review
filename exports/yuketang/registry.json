@@ -1,0 +1,117 @@
+{
+  "source": {
+    "platform": "雨课堂",
+    "course": "无机化学A（2）重修",
+    "semester": "2021秋",
+    "teacher": "林一婷",
+    "classroomId": 10042405,
+    "logUrl": "https://www.yuketang.cn/v2/web/studentLog/10042405"
+  },
+  "exams": [
+    {
+      "quizId": "4000428",
+      "title": "第19章 铜副族元素和锌副族元素 练习题(1)",
+      "questionCount": 16,
+      "score": 47,
+      "publishedAt": "2025-04-25 09:05"
+    },
+    {
+      "quizId": "4000425",
+      "title": "第17章 卤素 作业(1)",
+      "questionCount": 9,
+      "score": 24,
+      "publishedAt": "2025-04-25 09:04"
+    },
+    {
+      "quizId": "4000424",
+      "title": "第16章 氧族元素 作业(1)",
+      "questionCount": 15,
+      "score": 46,
+      "publishedAt": "2025-04-25 09:04"
+    },
+    {
+      "quizId": "4000418",
+      "title": "第15章 氮族元素 作业(1)",
+      "questionCount": 12,
+      "score": 48,
+      "publishedAt": "2025-04-25 09:03"
+    },
+    {
+      "quizId": "4000417",
+      "title": "第14章 碳族元素 作业",
+      "questionCount": 6,
+      "score": 41,
+      "publishedAt": "2025-04-25 09:03"
+    },
+    {
+      "quizId": "4000416",
+      "title": "第13章 硼族元素 作业 Al",
+      "questionCount": 2,
+      "score": 12,
+      "publishedAt": "2025-04-25 09:03"
+    },
+    {
+      "quizId": "4000415",
+      "title": "第13章 硼族元素 作业 B",
+      "questionCount": 9,
+      "score": 22,
+      "publishedAt": "2025-04-25 09:03"
+    },
+    {
+      "quizId": "4000412",
+      "title": "第11章 配位化学基础 作业2",
+      "questionCount": 5,
+      "score": 18,
+      "publishedAt": "2025-04-25 09:03"
+    },
+    {
+      "quizId": "4000409",
+      "title": "第11章 配位化学基础 作业1",
+      "questionCount": 3,
+      "score": 14,
+      "publishedAt": "2025-04-25 09:02"
+    },
+    {
+      "quizId": "3180027",
+      "title": "第17章 卤素 练习题(1)",
+      "questionCount": 16,
+      "score": 38,
+      "publishedAt": "2023-05-22 11:08"
+    },
+    {
+      "quizId": "3180026",
+      "title": "第16章 氧族元素 练习题(1)",
+      "questionCount": 22,
+      "score": 59,
+      "publishedAt": "2023-05-22 11:08"
+    },
+    {
+      "quizId": "3180025",
+      "title": "第15章 氮族元素 练习题(1)",
+      "questionCount": 25,
+      "score": 74,
+      "publishedAt": "2023-05-22 11:07"
+    },
+    {
+      "quizId": "3180024",
+      "title": "第14章 碳族元素 练习题(1)",
+      "questionCount": 18,
+      "score": 65,
+      "publishedAt": "2023-05-22 11:07"
+    },
+    {
+      "quizId": "3180023",
+      "title": "第13章 硼族元素 练习题(1)",
+      "questionCount": 12,
+      "score": 24,
+      "publishedAt": "2023-05-22 11:07"
+    },
+    {
+      "quizId": "3180021",
+      "title": "第12章 碱金属和碱土金属 练习题(1)",
+      "questionCount": 7,
+      "score": 11,
+      "publishedAt": "2023-05-22 11:07"
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>无机化学期末复习题库</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-mark">化</div>
+      <div>
+        <div class="brand-title">期末复习题库</div>
+        <div class="brand-subtitle">无机化学 A（2）</div>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <button class="nav-item active" id="nav-overview" data-view="overview" type="button">
+        <span class="nav-icon">□</span>
+        试卷总览
+      </button>
+      <button class="nav-item" id="nav-questions" data-view="questions" type="button">
+        <span class="nav-icon">≡</span>
+        全部题目
+        <span class="nav-count" id="nav-question-count">161</span>
+      </button>
+      <button class="nav-item" id="nav-practice" data-view="practice" type="button">
+        <span class="nav-icon">↻</span>
+        开始练习
+        <span class="nav-count" id="nav-practice-count">140</span>
+      </button>
+      <button class="nav-item" type="button" disabled>
+        <span class="nav-icon">!</span>
+        错题记录
+        <span class="soon">即将加入</span>
+      </button>
+    </nav>
+
+    <div class="sidebar-note">
+      <span class="note-dot"></span>
+      <p>原始题目图片已完整保留，制作练习时优先以图片为准。</p>
+    </div>
+  </aside>
+
+  <main class="main">
+    <section class="view is-active" id="overview-view">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">雨课堂导出成果</p>
+          <h1>15 份试卷，已经整理成一套题库</h1>
+        </div>
+        <div class="sync-status">
+          <span></span>
+          177 题答案已补齐
+        </div>
+      </header>
+
+      <section class="stats" id="stats" aria-label="题库统计"></section>
+
+      <section class="workspace">
+        <section class="exam-panel">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">试卷目录</p>
+              <h2>按章节浏览</h2>
+            </div>
+            <label class="search">
+              <span>⌕</span>
+              <input id="search-input" type="search" placeholder="搜索章节或试卷">
+            </label>
+          </div>
+          <div class="exam-grid" id="exam-grid"></div>
+        </section>
+
+        <aside class="preview-panel">
+          <div class="preview-header">
+            <div>
+              <p class="eyebrow">题目预览</p>
+              <h2 id="preview-exam">正在读取…</h2>
+            </div>
+            <span class="question-counter" id="question-counter"></span>
+          </div>
+
+          <article class="question-card" id="question-card">
+            <div class="question-meta">
+              <span class="type-badge" id="question-type"></span>
+              <span id="question-score"></span>
+            </div>
+            <h3 id="question-stem"></h3>
+            <img class="stem-image" id="stem-image" alt="题目图片">
+            <div class="options" id="options"></div>
+
+            <div class="answer-box hidden" id="answer-box">
+              <p class="answer-label">正确答案</p>
+              <div class="answer-value" id="answer-value"></div>
+              <div class="answer-images" id="answer-images"></div>
+              <p class="explanation" id="explanation"></p>
+            </div>
+
+            <button class="reveal-button" id="reveal-button" type="button">查看答案</button>
+          </article>
+
+          <div class="preview-nav">
+            <button id="prev-question" type="button">上一题</button>
+            <div class="progress-track"><span id="question-progress"></span></div>
+            <button id="next-question" type="button">下一题</button>
+          </div>
+
+          <p class="quality-note" id="quality-note"></p>
+        </aside>
+      </section>
+    </section>
+
+    <section class="view" id="questions-view" hidden>
+      <header class="topbar question-topbar">
+        <div>
+          <p class="eyebrow">去重题库</p>
+          <h1>全部题目，按原顺序放在一起</h1>
+          <p class="page-subtitle">已移除 16 道重复副本，保留 4 组变式题；19 道隐藏答案解析已从平台“展开”区域补齐。</p>
+        </div>
+        <div class="dedupe-summary">
+          <strong>161</strong>
+          <span>道不重复题目</span>
+        </div>
+      </header>
+
+      <section class="unique-stats" id="unique-stats" aria-label="去重题库统计"></section>
+
+      <section class="question-list-shell">
+        <div class="list-toolbar">
+          <div class="type-filters" id="type-filters">
+            <button class="type-filter active" type="button" data-type="all">全部</button>
+            <button class="type-filter" type="button" data-type="单选题">单选</button>
+            <button class="type-filter" type="button" data-type="多选题">多选</button>
+            <button class="type-filter" type="button" data-type="填空题">填空</button>
+            <button class="type-filter" type="button" data-type="主观题">主观</button>
+          </div>
+          <label class="search list-search">
+            <span>⌕</span>
+            <input id="question-search" type="search" placeholder="搜索题目或试卷">
+          </label>
+        </div>
+
+        <div class="list-heading">
+          <div>
+            <p class="eyebrow">题目清单</p>
+            <h2 id="list-title">从第 1 题开始</h2>
+          </div>
+          <span class="list-result-count" id="list-result-count"></span>
+        </div>
+        <div class="all-question-list" id="all-question-list"></div>
+      </section>
+    </section>
+
+    <section class="view" id="practice-view" hidden>
+      <header class="topbar question-topbar">
+        <div>
+          <p class="eyebrow">即时判题练习</p>
+          <h1>做一题，马上知道对不对</h1>
+          <p class="page-subtitle">覆盖全部去重后的单选题、多选题和填空题。选择或填写后自动显示正确答案和解析。</p>
+        </div>
+        <div class="practice-status-chip">
+          <span id="practice-status-dot"></span>
+          <strong id="practice-progress-label">准备开始</strong>
+        </div>
+      </header>
+
+      <section class="practice-stats" id="practice-stats" aria-label="练习统计"></section>
+
+      <section class="practice-layout">
+        <aside class="practice-side">
+          <p class="eyebrow">本轮进度</p>
+          <div class="progress-ring" id="progress-ring">
+            <div>
+              <strong id="practice-completed">0</strong>
+              <span>已作答</span>
+            </div>
+          </div>
+          <dl class="practice-facts">
+            <div><dt>正确</dt><dd id="practice-correct">0</dd></div>
+            <div><dt>错误</dt><dd id="practice-wrong">0</dd></div>
+            <div><dt>正确率</dt><dd id="practice-rate">0%</dd></div>
+          </dl>
+          <button class="browse-questions" id="open-question-picker" type="button">
+            浏览全部题目
+            <span id="picker-count">140</span>
+          </button>
+          <button class="restart-button" id="restart-practice" type="button">重新开始</button>
+        </aside>
+
+        <section class="practice-card" id="practice-card">
+          <div class="practice-question-meta">
+            <span class="type-badge" id="practice-type"></span>
+            <span id="practice-number"></span>
+            <span id="practice-source"></span>
+            <button class="next-question-button" id="next-practice-question" type="button" hidden>下一题</button>
+          </div>
+          <h2 id="practice-stem">正在加载题目…</h2>
+          <img class="practice-stem-image" id="practice-stem-image" alt="练习题目图片">
+          <div class="practice-options" id="practice-options"></div>
+          <div class="fill-answer hidden" id="fill-answer"></div>
+
+          <section class="practice-feedback hidden" id="practice-feedback">
+            <div class="feedback-title" id="feedback-title"></div>
+            <div class="feedback-answer" id="feedback-answer"></div>
+            <p class="feedback-explanation" id="feedback-explanation"></p>
+            <div class="answer-images" id="practice-answer-images"></div>
+          </section>
+        </section>
+      </section>
+
+      <dialog class="question-picker" id="question-picker">
+        <header class="picker-header">
+          <div>
+            <p class="eyebrow">题目预览</p>
+            <h2>选择任意一道题</h2>
+          </div>
+          <button class="picker-close" id="close-question-picker" type="button" aria-label="关闭题目预览">×</button>
+        </header>
+        <p class="picker-summary" id="picker-summary"></p>
+        <div class="picker-grid" id="picker-grid"></div>
+      </dialog>
+    </section>
+  </main>
+
+  <script src="question_bank.js"></script>
+  <script src="unique_question_bank.js"></script>
+  <script src="dashboard.js"></script>
+</body>
+</html>

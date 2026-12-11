@@ -1,0 +1,666 @@
+﻿[
+    {
+        "file":  "q01_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "SP",
+        "lines":  [
+                      "SP"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q01_option_B.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q01_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q01_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "以 上 均 可",
+        "lines":  [
+                      "以 上 均 可"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q01_stem.png",
+        "width":  1548,
+        "height":  294,
+        "text":  "B2H6 中 的 B 采 取 的 杂 化 方 式 为",
+        "lines":  [
+                      "B2H6 中 的 B 采 取 的 杂 化 方 式 为"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q02_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q02_option_B.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q02_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q02_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "PH3",
+        "lines":  [
+                      "PH3"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q02_stem.png",
+        "width":  1554,
+        "height":  423,
+        "text":  "下 列 物 质 中 水 解 并 能 放 出 氢 气\n的 是",
+        "lines":  [
+                      "下 列 物 质 中 水 解 并 能 放 出 氢 气",
+                      "的 是"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q03_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "常 温 下 为 液 体",
+        "lines":  [
+                      "常 温 下 为 液 体"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q03_option_B.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "为 路 易 斯 酸",
+        "lines":  [
+                      "为 路 易 斯 酸"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q03_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "易 形 成 二 聚 体",
+        "lines":  [
+                      "易 形 成 二 聚 体"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q03_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "为 离 召 七 合 物",
+        "lines":  [
+                      "为 离 召 七 合 物"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q03_stem.png",
+        "width":  1548,
+        "height":  423,
+        "text":  "下 列 关 于 BF3 的 论 述 中 ， 正 确",
+        "lines":  [
+                      "下 列 关 于 BF3 的 论 述 中 ， 正 确"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q04_answer_01.png",
+        "width":  1524,
+        "height":  168,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q04_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "HF 和 B (OH)3",
+        "lines":  [
+                      "HF 和 B (OH)3"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q04_option_B.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "H[BF4] 和 B(OH)3",
+        "lines":  [
+                      "H[BF4] 和 B(OH)3"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q04_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "NaF 和 Na [B （ OH ） 4 ]",
+        "lines":  [
+                      "NaF 和 Na [B （ OH ） 4 ]"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q04_option_D.png",
+        "width":  1332,
+        "height":  297,
+        "text":  "Na[BF4] 和 Na[B (OH)4]",
+        "lines":  [
+                      "Na[BF4] 和 Na[B (OH)4]"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q04_stem.png",
+        "width":  1584,
+        "height":  423,
+        "text":  "BF3 通 入 过 量 的 Na2C03 溶 液\n得 到 的 产 物 是",
+        "lines":  [
+                      "BF3 通 入 过 量 的 Na2C03 溶 液",
+                      "得 到 的 产 物 是"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q05_answer_01.png",
+        "width":  1524,
+        "height":  168,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q05_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "HCI 和 B(OH)3",
+        "lines":  [
+                      "HCI 和 B(OH)3"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q05_option_B.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "H[BC14] 和 B(OH)3",
+        "lines":  [
+                      "H[BC14] 和 B(OH)3"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q05_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "Nacl 和 Na[B (OH)4]",
+        "lines":  [
+                      "Nacl 和 Na[B (OH)4]"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q05_option_D.png",
+        "width":  1332,
+        "height":  297,
+        "text":  "Na[B c14] 和 Na [B （ OH ） 4 ]",
+        "lines":  [
+                      "Na[B c14] 和 Na [B （ OH ） 4 ]"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q05_stem.png",
+        "width":  1584,
+        "height":  423,
+        "text":  "Bc13 通 入 过 量 的 Na2C03 溶 液\n得 到 的 产 物 是",
+        "lines":  [
+                      "Bc13 通 入 过 量 的 Na2C03 溶 液",
+                      "得 到 的 产 物 是"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q06_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "硼 酸",
+        "lines":  [
+                      "硼 酸"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q06_option_B.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "碳 酸",
+        "lines":  [
+                      "碳 酸"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q06_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "磷 酸",
+        "lines":  [
+                      "磷 酸"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q06_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "草 酸",
+        "lines":  [
+                      "草 酸"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q06_stem.png",
+        "width":  1554,
+        "height":  423,
+        "text":  "下 列 各 对 含 氧 酸 中 ， 是 一 元 酸",
+        "lines":  [
+                      "下 列 各 对 含 氧 酸 中 ， 是 一 元 酸"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q07_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "硼 酸 是 一 个 三 元 弱 酸",
+        "lines":  [
+                      "硼 酸 是 一 个 三 元 弱 酸"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q07_option_B.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "卤 化 硼 具 有 水 解 性",
+        "lines":  [
+                      "卤 化 硼 具 有 水 解 性"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q07_option_C.png",
+        "width":  1242,
+        "height":  423,
+        "text":  "室 温 下 ， 最 简 单 的 硼 烷\n是 BH3",
+        "lines":  [
+                      "室 温 下 ， 最 简 单 的 硼 烷",
+                      "是 BH3"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q07_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "乙 硼 烷 中 存 在 B · B 键",
+        "lines":  [
+                      "乙 硼 烷 中 存 在 B · B 键"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q07_stem.png",
+        "width":  1554,
+        "height":  423,
+        "text":  "关 于 硼 化 合 物 的 下 列 说 法 中 正\n确 的 是",
+        "lines":  [
+                      "关 于 硼 化 合 物 的 下 列 说 法 中 正",
+                      "确 的 是"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q08_answer_01.png",
+        "width":  792,
+        "height":  198,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q08_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "硼 原 子 半 径 小",
+        "lines":  [
+                      "硼 原 子 半 径 小"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q08_option_B.png",
+        "width":  1368,
+        "height":  297,
+        "text":  "硼 与 配 位 原 子 电 负 性 差 小",
+        "lines":  [
+                      "硼 与 配 位 原 子 电 负 性 差 小"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q08_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "配 亻 立 原 子 半 径 大",
+        "lines":  [
+                      "配 亻 立 原 子 半 径 大"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q08_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "硼 原 子 无 价 层 d 轨 道",
+        "lines":  [
+                      "硼 原 子 无 价 层 d 轨 道"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q08_stem.png",
+        "width":  1554,
+        "height":  423,
+        "text":  "在 硼 的 化 合 物 中 ， 硼 原 子 的 最\n高 配 亻 攵 不 超 过 4 ， 这 是 因 为",
+        "lines":  [
+                      "在 硼 的 化 合 物 中 ， 硼 原 子 的 最",
+                      "高 配 亻 攵 不 超 过 4 ， 这 是 因 为"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q09_answer_01.png",
+        "width":  1545,
+        "height":  246,
+        "text":  "只 有 AIF3 是 离 子 晶 体 。",
+        "lines":  [
+                      "只 有 AIF3 是 离 子 晶 体 。"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q09_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "AlF3",
+        "lines":  [
+                      "AlF3"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q09_option_B.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q09_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "孓 3",
+        "lines":  [
+                      "孓 3"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q09_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "A113",
+        "lines":  [
+                      "A113"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q09_stem.png",
+        "width":  1554,
+        "height":  423,
+        "text":  "下 列 铝 的 卤 化 物 中 / 在 气 相 以\n单 分 子 存 在 的 是",
+        "lines":  [
+                      "下 列 铝 的 卤 化 物 中 / 在 气 相 以",
+                      "单 分 子 存 在 的 是"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q10_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "sp 2 ， II 4",
+        "lines":  [
+                      "sp 2 ， II 4"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q10_option_B.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "sp2 II 3",
+        "lines":  [
+                      "sp2 II 3"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q10_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "sp3 ， II 4",
+        "lines":  [
+                      "sp3 ， II 4"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q10_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "sp 3 / II 3",
+        "lines":  [
+                      "sp 3 / II 3"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q10_stem.png",
+        "width":  1584,
+        "height":  672,
+        "text":  "三 氯 化 铝 经 常 以 （ A ℃ 13 ） 2 形 式 存\n在 。 在 （ A ℃ 13 ） 2 分 子 中 AI 的 原\n子 轨 道 的 杂 化 方 式 和\nAI 1 一 AI 键 的 类 型 分 另 刂 为",
+        "lines":  [
+                      "三 氯 化 铝 经 常 以 （ A ℃ 13 ） 2 形 式 存",
+                      "在 。 在 （ A ℃ 13 ） 2 分 子 中 AI 的 原",
+                      "子 轨 道 的 杂 化 方 式 和",
+                      "AI 1 一 AI 键 的 类 型 分 另 刂 为"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q11_option_A.png",
+        "width":  1551,
+        "height":  297,
+        "text":  "前 者 缺 电 子 ， 后 者 有 多 中 心 键",
+        "lines":  [
+                      "前 者 缺 电 子 ， 后 者 有 多 中 心 键"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q11_option_B.png",
+        "width":  1506,
+        "height":  297,
+        "text":  "前 者 有 配 位 键 ， 后 者 缺 电 子",
+        "lines":  [
+                      "前 者 有 配 位 键 ， 后 者 缺 电 子"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q11_option_C.png",
+        "width":  1548,
+        "height":  297,
+        "text":  "前 者 形 成 大 兀 键 ， 后 者 缺 电 子",
+        "lines":  [
+                      "前 者 形 成 大 兀 键 ， 后 者 缺 电 子"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q11_option_D.png",
+        "width":  1587,
+        "height":  546,
+        "text":  "前 者 通 过 大 兀 键 、 多 中 心 键 、\n配 位 键 补 偿 了 缺 电 子 ， 后 者\n缺 电 子",
+        "lines":  [
+                      "前 者 通 过 大 兀 键 、 多 中 心 键 、",
+                      "配 位 键 补 偿 了 缺 电 子 ， 后 者",
+                      "缺 电 子"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q11_stem.png",
+        "width":  1575,
+        "height":  549,
+        "text":  "BF3 、 B2H6 、 A12 c 16 都 是 稳 定 的\n化 合 物 ， BH3 、 A ℃ 13 则 相 对 不\n稳 定 ， 其 原 因 是",
+        "lines":  [
+                      "BF3 、 B2H6 、 A12 c 16 都 是 稳 定 的",
+                      "化 合 物 ， BH3 、 A ℃ 13 则 相 对 不",
+                      "稳 定 ， 其 原 因 是"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q12_answer_01.png",
+        "width":  1524,
+        "height":  198,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q12_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q12_option_B.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q12_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "A113",
+        "lines":  [
+                      "A113"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q12_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "P13",
+        "lines":  [
+                      "P13"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q12_stem.png",
+        "width":  1656,
+        "height":  294,
+        "text":  "下 列 化 合 物 中 不 能 稳 定 存 在 的 是",
+        "lines":  [
+                      "下 列 化 合 物 中 不 能 稳 定 存 在 的 是"
+                  ],
+        "error":  null
+    }
+]

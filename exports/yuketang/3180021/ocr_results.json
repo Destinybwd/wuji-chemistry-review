@@ -1,0 +1,366 @@
+﻿[
+    {
+        "file":  "q01_answer_01.png",
+        "width":  1524,
+        "height":  198,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q01_option_A.png",
+        "width":  270,
+        "height":  297,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q01_option_B.png",
+        "width":  279,
+        "height":  297,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q01_stem.png",
+        "width":  1632,
+        "height":  294,
+        "text":  "Li 保 存 在 煤 氵 由 中 。",
+        "lines":  [
+                      "Li 保 存 在 煤 氵 由 中 。"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q02_answer_01.png",
+        "width":  1524,
+        "height":  198,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q02_option_A.png",
+        "width":  270,
+        "height":  297,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q02_option_B.png",
+        "width":  279,
+        "height":  297,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q02_stem.png",
+        "width":  1668,
+        "height":  492,
+        "text":  "钾 在 空 气 中 燃 烧 形 成 的 氧 化 物 是\n过 氧 化 钾 。",
+        "lines":  [
+                      "钾 在 空 气 中 燃 烧 形 成 的 氧 化 物 是",
+                      "过 氧 化 钾 。"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q03_answer_01.png",
+        "width":  1545,
+        "height":  246,
+        "text":  "B 与 水 蒸 气 都 不 反 应 。",
+        "lines":  [
+                      "B 与 水 蒸 气 都 不 反 应 。"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q03_option_A.png",
+        "width":  270,
+        "height":  297,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q03_option_B.png",
+        "width":  279,
+        "height":  297,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q03_stem.png",
+        "width":  1878,
+        "height":  294,
+        "text":  "碱 金 属 与 碱 土 金 属 均 可 以 与 水 反 应 。",
+        "lines":  [
+                      "碱 金 属 与 碱 土 金 属 均 可 以 与 水 反 应 。"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q04_answer_01.png",
+        "width":  1524,
+        "height":  198,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q04_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "MOH 和 H20",
+        "lines":  [
+                      "MOH 和 H20"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q04_option_B.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "0 和 H",
+        "lines":  [
+                      "0 和 H"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q04_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "MOH 和 H2",
+        "lines":  [
+                      "MOH 和 H2"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q04_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "M (a 劬 / OH (aq) 和 H2",
+        "lines":  [
+                      "M (a 劬 / OH (aq) 和 H2"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q04_stem.png",
+        "width":  1560,
+        "height":  492,
+        "text":  "IA 族 的 金 属 与 过 量 水 反 应 的 产\n物 ， 最 好 的 表 示 是",
+        "lines":  [
+                      "IA 族 的 金 属 与 过 量 水 反 应 的 产",
+                      "物 ， 最 好 的 表 示 是"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q05_answer_01.png",
+        "width":  1545,
+        "height":  408,
+        "text":  "氢 氧 化 物 酸 碱 性 规 律 要 看 金 属 离 子 的 吸\n电 子 能 力 （ RO H 规 贝 刂 ） 。",
+        "lines":  [
+                      "氢 氧 化 物 酸 碱 性 规 律 要 看 金 属 离 子 的 吸",
+                      "电 子 能 力 （ RO H 规 贝 刂 ） 。"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q05_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "Ba(OH)2",
+        "lines":  [
+                      "Ba(OH)2"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q05_option_B.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "Ca(OH)2",
+        "lines":  [
+                      "Ca(OH)2"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q05_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "Mg(OH)2",
+        "lines":  [
+                      "Mg(OH)2"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q05_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "Be(OH)2",
+        "lines":  [
+                      "Be(OH)2"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q05_stem.png",
+        "width":  1554,
+        "height":  294,
+        "text":  "下 列 氢 氧 化 物 中 酸 性 最 强 的 是",
+        "lines":  [
+                      "下 列 氢 氧 化 物 中 酸 性 最 强 的 是"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q06_answer_01.png",
+        "width":  1524,
+        "height":  231,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q06_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "B aCO 3",
+        "lines":  [
+                      "B aCO 3"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q06_option_B.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "CaC03",
+        "lines":  [
+                      "CaC03"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q06_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "K2C03",
+        "lines":  [
+                      "K2C03"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q06_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "Na2C03",
+        "lines":  [
+                      "Na2C03"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q06_stem.png",
+        "width":  1554,
+        "height":  492,
+        "text":  "下 列 碳 酸 盐 中 ， 热 稳 定 性 最 差",
+        "lines":  [
+                      "下 列 碳 酸 盐 中 ， 热 稳 定 性 最 差"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q07_answer_01.png",
+        "width":  1524,
+        "height":  198,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q07_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "B e 和 Mg",
+        "lines":  [
+                      "B e 和 Mg"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q07_option_B.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "Mg 和 AI",
+        "lines":  [
+                      "Mg 和 AI"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q07_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "Li 和 Be",
+        "lines":  [
+                      "Li 和 Be"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q07_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "B e 和 AI",
+        "lines":  [
+                      "B e 和 AI"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q07_stem.png",
+        "width":  1554,
+        "height":  423,
+        "text":  "下 列 各 对 元 素 中 ， 化 学 忄 生 质 最\n相 似 的 是",
+        "lines":  [
+                      "下 列 各 对 元 素 中 ， 化 学 忄 生 质 最",
+                      "相 似 的 是"
+                  ],
+        "error":  null
+    }
+]

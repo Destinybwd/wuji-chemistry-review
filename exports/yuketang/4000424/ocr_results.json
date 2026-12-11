@@ -1,0 +1,830 @@
+﻿[
+    {
+        "file":  "q01_answer_01.png",
+        "width":  1524,
+        "height":  198,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q01_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "ZnS ， MnS ， Sb2S3",
+        "lines":  [
+                      "ZnS ， MnS ， Sb2S3"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q01_option_B.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "AgS, HgS ， SnS",
+        "lines":  [
+                      "AgS, HgS ， SnS"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q01_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "CdS ， AS2S3 ， Sb2S3",
+        "lines":  [
+                      "CdS ， AS2S3 ， Sb2S3"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q01_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "PbS, CuS ， Bi2S3",
+        "lines":  [
+                      "PbS, CuS ， Bi2S3"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q01_stem.png",
+        "width":  1719,
+        "height":  423,
+        "text":  "下 列 各 组 硫 化 物 中 ， 颜 色 基 本 上\n相 同 的 是",
+        "lines":  [
+                      "下 列 各 组 硫 化 物 中 ， 颜 色 基 本 上",
+                      "相 同 的 是"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q02_answer_01.png",
+        "width":  1524,
+        "height":  198,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q02_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "AgS, Sb2S5 ， Bi2S3",
+        "lines":  [
+                      "AgS, Sb2S5 ， Bi2S3"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q02_option_B.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "CdS ， SeS2, AS2S 3",
+        "lines":  [
+                      "CdS ， SeS2, AS2S 3"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q02_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "ZnS ， MnS ， FeS",
+        "lines":  [
+                      "ZnS ， MnS ， FeS"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q02_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "SnS ，\nPbS, AS2S5",
+        "lines":  [
+                      "SnS ，",
+                      "PbS, AS2S5"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q02_stem.png",
+        "width":  1719,
+        "height":  423,
+        "text":  "下 列 各 组 硫 化 物 中 ， 颜 色 基 本 相\n同 的 是",
+        "lines":  [
+                      "下 列 各 组 硫 化 物 中 ， 颜 色 基 本 相",
+                      "同 的 是"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q03_answer_01.png",
+        "width":  1524,
+        "height":  198,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q03_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "Zn S",
+        "lines":  [
+                      "Zn S"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q03_option_B.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "AS2S 3",
+        "lines":  [
+                      "AS2S 3"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q03_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "Hg S",
+        "lines":  [
+                      "Hg S"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q03_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "Cu S",
+        "lines":  [
+                      "Cu S"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q03_stem.png",
+        "width":  1719,
+        "height":  423,
+        "text":  "下 列 硫 化 物 中 ， 既 能 溶 于 硫 化 钠\n溶 液 又 能 溶 于 过 硫 化 钠 溶 液 的 是",
+        "lines":  [
+                      "下 列 硫 化 物 中 ， 既 能 溶 于 硫 化 钠",
+                      "溶 液 又 能 溶 于 过 硫 化 钠 溶 液 的 是"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q04_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "Hg S",
+        "lines":  [
+                      "Hg S"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q04_option_B.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "AS2S 3",
+        "lines":  [
+                      "AS2S 3"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q04_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "Zn S",
+        "lines":  [
+                      "Zn S"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q04_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q04_stem.png",
+        "width":  1719,
+        "height":  423,
+        "text":  "下 列 硫 化 物 中 ， 溶 于 硫 化 钠 溶 液\n但 不 溶 于 Na0H 溶 液 的 是",
+        "lines":  [
+                      "下 列 硫 化 物 中 ， 溶 于 硫 化 钠 溶 液",
+                      "但 不 溶 于 Na0H 溶 液 的 是"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q05_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "AS2S 3",
+        "lines":  [
+                      "AS2S 3"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q05_option_B.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "SnS",
+        "lines":  [
+                      "SnS"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q05_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "Hg S",
+        "lines":  [
+                      "Hg S"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q05_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q05_stem.png",
+        "width":  1719,
+        "height":  423,
+        "text":  "下 列 硫 化 物 中 ， 不 溶 于 硫 化 钠 溶\n液 的 是",
+        "lines":  [
+                      "下 列 硫 化 物 中 ， 不 溶 于 硫 化 钠 溶",
+                      "液 的 是"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q06_answer_01.png",
+        "width":  1545,
+        "height":  630,
+        "text":  "A ： 硫 化 银 和 三 硫 化 二 铋 都 不 氵 容 于 浓 盐\n酸 ，\nB ： 硫 化 钴 溶 于 稀 盐 酸 ，\nc ： 硫 化 镍 溶 于 稀 盐 酸 ， 三 硫 化 二 砷 不\n溶 于 浓 盐 酸 。",
+        "lines":  [
+                      "A ： 硫 化 银 和 三 硫 化 二 铋 都 不 氵 容 于 浓 盐",
+                      "酸 ，",
+                      "B ： 硫 化 钴 溶 于 稀 盐 酸 ，",
+                      "c ： 硫 化 镍 溶 于 稀 盐 酸 ， 三 硫 化 二 砷 不",
+                      "溶 于 浓 盐 酸 。"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q06_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "Ag2S$CIBi2S3",
+        "lines":  [
+                      "Ag2S$CIBi2S3"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q06_option_B.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "CoS 不 QPbs",
+        "lines":  [
+                      "CoS 不 QPbs"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q06_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "AS2S 和 Ni S",
+        "lines":  [
+                      "AS2S 和 Ni S"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q06_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "Sb2S3 和 CdS",
+        "lines":  [
+                      "Sb2S3 和 CdS"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q06_stem.png",
+        "width":  1719,
+        "height":  423,
+        "text":  "下 列 各 组 硫 化 物 中 ， 难 溶 于 稀 盐\n酸 但 可 溶 于 浓 盐 酸 的 是",
+        "lines":  [
+                      "下 列 各 组 硫 化 物 中 ， 难 溶 于 稀 盐",
+                      "酸 但 可 溶 于 浓 盐 酸 的 是"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q07_answer_01.png",
+        "width":  1524,
+        "height":  198,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q07_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "双 氧 水",
+        "lines":  [
+                      "双 氧 水"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q07_option_B.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "溴 化 钠",
+        "lines":  [
+                      "溴 化 钠"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q07_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "氢 氧 化 钾",
+        "lines":  [
+                      "氢 氧 化 钾"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q07_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "溴 水",
+        "lines":  [
+                      "溴 水"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q07_stem.png",
+        "width":  1719,
+        "height":  423,
+        "text":  "某 未 知 液 中 含 有 硫 酸 钾 或 亚 硫 酸\n钾 ， 下 列 试 剂 中 能 鉴 另 刂 它 们 的 是",
+        "lines":  [
+                      "某 未 知 液 中 含 有 硫 酸 钾 或 亚 硫 酸",
+                      "钾 ， 下 列 试 剂 中 能 鉴 另 刂 它 们 的 是"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q08_answer_01.png",
+        "width":  1524,
+        "height":  198,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q08_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "3 ％ 双 氧 水 溶 液",
+        "lines":  [
+                      "3 ％ 双 氧 水 溶 液"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q08_option_B.png",
+        "width":  1395,
+        "height":  297,
+        "text":  "1 mo I/L 的 硫 代 硫 酸 钠 溶 液",
+        "lines":  [
+                      "1 mo I/L 的 硫 代 硫 酸 钠 溶 液"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q08_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "1 m01/L 的 HI 溶 液",
+        "lines":  [
+                      "1 m01/L 的 HI 溶 液"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q08_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "1 mol / L 的 硫 化 钠 溶 液",
+        "lines":  [
+                      "1 mol / L 的 硫 化 钠 溶 液"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q08_stem.png",
+        "width":  1686,
+        "height":  672,
+        "text":  "分 别 向 下 列 四 种 溶 液 中 滴 加 1 ～ 2\n滴 0 彐 mol / L 的 硝 酸 银 溶 液 ， 充 分\n振 荡 后 ， 既 无 气 体 放 出 ， 又 无 沉\n淀 析 出 的 是",
+        "lines":  [
+                      "分 别 向 下 列 四 种 溶 液 中 滴 加 1 ～ 2",
+                      "滴 0 彐 mol / L 的 硝 酸 银 溶 液 ， 充 分",
+                      "振 荡 后 ， 既 无 气 体 放 出 ， 又 无 沉",
+                      "淀 析 出 的 是"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q09_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "硫 代 硫 酸 钅 内",
+        "lines":  [
+                      "硫 代 硫 酸 钅 内"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q09_option_B.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "过 二 硫 酸 钠",
+        "lines":  [
+                      "过 二 硫 酸 钠"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q09_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "连 二 硫 酸 钠",
+        "lines":  [
+                      "连 二 硫 酸 钠"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q09_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "隹 硫 酸 钠",
+        "lines":  [
+                      "隹 硫 酸 钠"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q09_stem.png",
+        "width":  1686,
+        "height":  294,
+        "text":  "Na2 S206 的 名 称 是",
+        "lines":  [
+                      "Na2 S206 的 名 称 是"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q10_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "硫 酸 钅 同",
+        "lines":  [
+                      "硫 酸 钅 同"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q10_option_B.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "硫 酸 钙",
+        "lines":  [
+                      "硫 酸 钙"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q10_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "二 水 合 硫 酸 钙",
+        "lines":  [
+                      "二 水 合 硫 酸 钙"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q10_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "五 水 合 硫 酸 铜",
+        "lines":  [
+                      "五 水 合 硫 酸 铜"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q10_stem.png",
+        "width":  1686,
+        "height":  294,
+        "text":  "俗 称 石 膏 的 是",
+        "lines":  [
+                      "俗 称 石 膏 的 是"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q11_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "隹 硫 酸 钠",
+        "lines":  [
+                      "隹 硫 酸 钠"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q11_option_B.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "硫 代 硫 酸 钅 内",
+        "lines":  [
+                      "硫 代 硫 酸 钅 内"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q11_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "过 二 硫 酸 钾",
+        "lines":  [
+                      "过 二 硫 酸 钾"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q11_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "连 二 亚 硫 酸 钅 内",
+        "lines":  [
+                      "连 二 亚 硫 酸 钅 内"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q11_stem.png",
+        "width":  1686,
+        "height":  294,
+        "text":  "俗 称 保 险 粉 的 是",
+        "lines":  [
+                      "俗 称 保 险 粉 的 是"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q12_answer_01.png",
+        "width":  1524,
+        "height":  198,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q12_option_A.png",
+        "width":  1344,
+        "height":  297,
+        "text":  "有 硫 单 质 、 二 氧 化 硫 生 成",
+        "lines":  [
+                      "有 硫 单 质 、 二 氧 化 硫 生 成"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q12_option_B.png",
+        "width":  1449,
+        "height":  297,
+        "text":  "没 有 硫 单 质 、 二 氧 化 硫 生 成",
+        "lines":  [
+                      "没 有 硫 单 质 、 二 氧 化 硫 生 成"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q12_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "只 有 硫 单 质 生 成",
+        "lines":  [
+                      "只 有 硫 单 质 生 成"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q12_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "只 有 二 氧 化 硫 生 成",
+        "lines":  [
+                      "只 有 二 氧 化 硫 生 成"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q12_stem.png",
+        "width":  1686,
+        "height":  294,
+        "text":  "大 苏 打 与 盐 酸 反 应",
+        "lines":  [
+                      "大 苏 打 与 盐 酸 反 应"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q13_answer_01.png",
+        "width":  1524,
+        "height":  198,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q13_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "硝 酸 银 溶 液",
+        "lines":  [
+                      "硝 酸 银 溶 液"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q13_option_B.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "稀 硝 酸",
+        "lines":  [
+                      "稀 硝 酸"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q13_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "氯 化 钡 氵 容 液",
+        "lines":  [
+                      "氯 化 钡 氵 容 液"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q13_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "稀 盐 酸",
+        "lines":  [
+                      "稀 盐 酸"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q13_stem.png",
+        "width":  1824,
+        "height":  795,
+        "text":  "有 7 种 未 知 溶 液 ： Na2 s 、 Na 0\n2 2 3 、\nNa2 S 04 、 Na2S03 、 Na3As S3\nNaSbS3 、 N 与 s ℃ 3 ， 分 别 加 入 同\n一 种 试 剂 就 可 使 它 们 初 步 鉴 别 ，\n这 种 试 剂 是",
+        "lines":  [
+                      "有 7 种 未 知 溶 液 ： Na2 s 、 Na 0",
+                      "2 2 3 、",
+                      "Na2 S 04 、 Na2S03 、 Na3As S3",
+                      "NaSbS3 、 N 与 s ℃ 3 ， 分 别 加 入 同",
+                      "一 种 试 剂 就 可 使 它 们 初 步 鉴 别 ，",
+                      "这 种 试 剂 是"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q14_answer_expanded_01.png",
+        "width":  1671,
+        "height":  885,
+        "text":  "Zn2+\nAgCl\n沉 淀\n待 分 离 离 子\nCu2+ ， Ag 一\n所 用 试 剂\n溶 解 物\nZn2+ ， Cu2+ 一\nCuS\nH2S\nZn2+",
+        "lines":  [
+                      "Zn2+",
+                      "AgCl",
+                      "沉 淀",
+                      "待 分 离 离 子",
+                      "Cu2+ ， Ag 一",
+                      "所 用 试 剂",
+                      "溶 解 物",
+                      "Zn2+ ， Cu2+ 一",
+                      "CuS",
+                      "H2S",
+                      "Zn2+"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q14_stem.png",
+        "width":  1554,
+        "height":  1296,
+        "text":  "某 酸 性 溶 液 中 含 有 cu2 +\nzn2+ ， Ag + 三 种 离 子 ， 试 将\n其 分 离 （ 需 用 到 硫 的 化 合\n物 ） ， 请 写 清 操 作 与 反 应 方\n程 式 。",
+        "lines":  [
+                      "某 酸 性 溶 液 中 含 有 cu2 +",
+                      "zn2+ ， Ag + 三 种 离 子 ， 试 将",
+                      "其 分 离 （ 需 用 到 硫 的 化 合",
+                      "物 ） ， 请 写 清 操 作 与 反 应 方",
+                      "程 式 。"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q15_answer_expanded_01.png",
+        "width":  1662,
+        "height":  1164,
+        "text":  "用 试 管 中 分 别 取 少 许 四 种 无 色 溶 液 ， 向 其 中 加 人 少 许 盐 酸\n0\n． 有 臭 鸡 蛋 气 味 气 体 放 出 并 能 使 醖 酸 铅 试 纸 变 黑 的 是 NaS 溶 液 ：\nS2- + 2H\nPb(Ac)2 + 112S\nH2S t\nPbS ！ （ 黑 ） + 2HAc\n0 有 刺 激 性 气 体 放 出 并 有 乳 白 色 （ 或 很 淡 黄 色 ） 沉 淀 析 出 的 是 Na020 ， 溶\n液 ； 气 体 可 使 湿 润 的 品 红 试 纸 退 色 可 进 一 步 确 证 生 成 气 体 为 s02 ：\nS20 《 + 2H\ns02 + S ！ + H 0\n放 出 刺 激 性 且 能 使 KMn04 退 色 （ 或 使 蓝 色 石 蕊 试 纸 变 红 ） 的 气 体 ， 且 无\n沉 淀 或 浑 浊 现 象 的 是 Na2S()3 溶 液 ：\nSO 了 + 2 H\n5S02 + 2Mn04 + 2H20\nS02 + H20\n5S04 · + 2Mn · + 4H\n@ 无 反 应 现 象 的 是 Na2S()4 溶 液 ， 再 加 人 BaC12 溶 液 有 不 溶 于 硝 酸 的 白 色 沉\n淀 析 出 则 可 确 证 ：\nBa · + S04\nBaS04 ！ （ 白 ）",
+        "lines":  [
+                      "用 试 管 中 分 别 取 少 许 四 种 无 色 溶 液 ， 向 其 中 加 人 少 许 盐 酸",
+                      "0",
+                      "． 有 臭 鸡 蛋 气 味 气 体 放 出 并 能 使 醖 酸 铅 试 纸 变 黑 的 是 NaS 溶 液 ：",
+                      "S2- + 2H",
+                      "Pb(Ac)2 + 112S",
+                      "H2S t",
+                      "PbS ！ （ 黑 ） + 2HAc",
+                      "0 有 刺 激 性 气 体 放 出 并 有 乳 白 色 （ 或 很 淡 黄 色 ） 沉 淀 析 出 的 是 Na020 ， 溶",
+                      "液 ； 气 体 可 使 湿 润 的 品 红 试 纸 退 色 可 进 一 步 确 证 生 成 气 体 为 s02 ：",
+                      "S20 《 + 2H",
+                      "s02 + S ！ + H 0",
+                      "放 出 刺 激 性 且 能 使 KMn04 退 色 （ 或 使 蓝 色 石 蕊 试 纸 变 红 ） 的 气 体 ， 且 无",
+                      "沉 淀 或 浑 浊 现 象 的 是 Na2S()3 溶 液 ：",
+                      "SO 了 + 2 H",
+                      "5S02 + 2Mn04 + 2H20",
+                      "S02 + H20",
+                      "5S04 · + 2Mn · + 4H",
+                      "@ 无 反 应 现 象 的 是 Na2S()4 溶 液 ， 再 加 人 BaC12 溶 液 有 不 溶 于 硝 酸 的 白 色 沉",
+                      "淀 析 出 则 可 确 证 ：",
+                      "Ba · + S04",
+                      "BaS04 ！ （ 白 ）"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q15_stem.png",
+        "width":  1554,
+        "height":  1476,
+        "text":  "现 有 4 瓶 无 标 签 无 色 溶 液 ，\n分 另 刂 是 硫 化 钅 内 、 亚 硫 酸 钅 内 、\n硫 代 硫 酸 钠 和 硫 酸 钠 溶 液 ，\n试 用 最 少 的 试 剂 鉴 另 刂 ， 并 写\n出 反 应 方 程 式 。",
+        "lines":  [
+                      "现 有 4 瓶 无 标 签 无 色 溶 液 ，",
+                      "分 另 刂 是 硫 化 钅 内 、 亚 硫 酸 钅 内 、",
+                      "硫 代 硫 酸 钠 和 硫 酸 钠 溶 液 ，",
+                      "试 用 最 少 的 试 剂 鉴 另 刂 ， 并 写",
+                      "出 反 应 方 程 式 。"
+                  ],
+        "error":  null
+    }
+]

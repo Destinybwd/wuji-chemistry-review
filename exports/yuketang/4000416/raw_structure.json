@@ -1,0 +1,24 @@
+[
+  {
+    "answerImageUrls": [],
+    "answerText": "",
+    "html": "<div class=\"problem_item ShortAnswer \" id=\"answersheet_link1\" style=\"height: 600px;\">\n\t\n\t\n\t\t<div class=\"problem_type_box \">\n\t\t\t<div class=\"graybg\"></div>\n\t\t\t<div class=\"bluebox\"></div>\n\t\t\t<div class=\"ptype\">\n\t\t\t\t\n\t\t\t\t\t<!-- 主观题 -->主观题\n        \n\t\t\t\t&nbsp;&nbsp;<span><!-- 第题 -->第1题</span>\n\t\t\t\t&nbsp;&nbsp;<span><!-- 6分 -->6分</span>\n\t\t\t\t\n\t\t\t</div>\n\t\t</div>\n\t\n\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 80%; height: 61.22862916666667%; z-index: 1; left: 10%; top: 6.944444444444445%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_2_3_20240318111840.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n\n\t\n\t\t\n\t\n\n</div>",
+    "index": 1,
+    "optionLabels": [],
+    "optionUrls": [],
+    "rawText": "主观题   第1题   6分",
+    "stemUrl": "https://rain-public-qn.yuketang.cn/public/3745182/slide_2_3_20240318111840.png",
+    "typeText": "主观题 第1题 6分"
+  },
+  {
+    "answerImageUrls": [],
+    "answerText": "",
+    "html": "<div class=\"problem_item ShortAnswer \" id=\"answersheet_link2\" style=\"height: 600px;\">\n\t\n\t\n\t\t<div class=\"problem_type_box \">\n\t\t\t<div class=\"graybg\"></div>\n\t\t\t<div class=\"bluebox\"></div>\n\t\t\t<div class=\"ptype\">\n\t\t\t\t\n\t\t\t\t\t<!-- 主观题 -->主观题\n        \n\t\t\t\t&nbsp;&nbsp;<span><!-- 第题 -->第2题</span>\n\t\t\t\t&nbsp;&nbsp;<span><!-- 6分 -->6分</span>\n\t\t\t\t\n\t\t\t</div>\n\t\t</div>\n\t\n\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 80%; height: 61.22862916666667%; z-index: 1; left: 10%; top: 6.944444444444445%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_3_3_20240318111840.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n\n\t\n\t\t\n\t\n\n</div>",
+    "index": 2,
+    "optionLabels": [],
+    "optionUrls": [],
+    "rawText": "主观题   第2题   6分",
+    "stemUrl": "https://rain-public-qn.yuketang.cn/public/3745182/slide_3_3_20240318111840.png",
+    "typeText": "主观题 第2题 6分"
+  }
+]

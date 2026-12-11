@@ -1,0 +1,351 @@
+﻿[
+    {
+        "file":  "q01_answer_01.png",
+        "width":  1524,
+        "height":  198,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q01_option_A.png",
+        "width":  1383,
+        "height":  297,
+        "text":  "铬 酸 铅",
+        "lines":  [
+                      "铬 酸 铅"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q01_option_B.png",
+        "width":  1383,
+        "height":  297,
+        "text":  "铬 酸 银",
+        "lines":  [
+                      "铬 酸 银"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q01_option_C.png",
+        "width":  1383,
+        "height":  297,
+        "text":  "铬 酸 钡",
+        "lines":  [
+                      "铬 酸 钡"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q01_option_D.png",
+        "width":  1350,
+        "height":  297,
+        "text":  "铬 酸 钙",
+        "lines":  [
+                      "铬 酸 钙"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q01_stem.png",
+        "width":  1638,
+        "height":  423,
+        "text":  "下 列 化 合 物 中 ， 在 Na0H 溶 液 中\n溶 解 度 最 大 的 是",
+        "lines":  [
+                      "下 列 化 合 物 中 ， 在 Na0H 溶 液 中",
+                      "溶 解 度 最 大 的 是"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q02_option_A.png",
+        "width":  1404,
+        "height":  423,
+        "text":  "Fec13 溶 液 ： 将 Fec13 溶 于 稀\n± 卜 会",
+        "lines":  [
+                      "Fec13 溶 液 ： 将 Fec13 溶 于 稀",
+                      "± 卜 会"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q02_option_B.png",
+        "width":  1383,
+        "height":  423,
+        "text":  "FeS04 溶 液 ： 丬 GFeS 04 溶 于\n稀 硫 酸 后 加 入 铁 钉",
+        "lines":  [
+                      "FeS04 溶 液 ： 丬 GFeS 04 溶 于",
+                      "稀 硫 酸 后 加 入 铁 钉"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q02_option_C.png",
+        "width":  1416,
+        "height":  423,
+        "text":  "SnC12 溶 液 ： 丬 SnC12 溶 于 盐\n酸 后 加 锡 粒",
+        "lines":  [
+                      "SnC12 溶 液 ： 丬 SnC12 溶 于 盐",
+                      "酸 后 加 锡 粒"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q02_option_D.png",
+        "width":  1440,
+        "height":  423,
+        "text":  "Hg003 ） 2 溶 液 ： 将 Hg(N03 ） 2\n溶 于 稀 硝 酸 后 加 入 少 量 Hg",
+        "lines":  [
+                      "Hg003 ） 2 溶 液 ： 将 Hg(N03 ） 2",
+                      "溶 于 稀 硝 酸 后 加 入 少 量 Hg"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q02_stem.png",
+        "width":  1602,
+        "height":  294,
+        "text":  "下 列 配 制 溶 液 的 方 法 错 误 的 是",
+        "lines":  [
+                      "下 列 配 制 溶 液 的 方 法 错 误 的 是"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q03_answer_01.png",
+        "width":  1524,
+        "height":  198,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q03_option_A.png",
+        "width":  1383,
+        "height":  297,
+        "text":  "四 氯 化 铅",
+        "lines":  [
+                      "四 氯 化 铅"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q03_option_B.png",
+        "width":  1383,
+        "height":  297,
+        "text":  "四 氯 化 锡",
+        "lines":  [
+                      "四 氯 化 锡"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q03_option_C.png",
+        "width":  1383,
+        "height":  297,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q03_option_D.png",
+        "width":  1350,
+        "height":  297,
+        "text":  "二 氯 化 铅",
+        "lines":  [
+                      "二 氯 化 铅"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q03_stem.png",
+        "width":  1602,
+        "height":  294,
+        "text":  "下 列 氯 化 物 中 最 不 稳 定 的 是",
+        "lines":  [
+                      "下 列 氯 化 物 中 最 不 稳 定 的 是"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q04_answer_01.png",
+        "width":  1524,
+        "height":  198,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q04_option_A.png",
+        "width":  1383,
+        "height":  297,
+        "text":  "氯 化 汞",
+        "lines":  [
+                      "氯 化 汞"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q04_option_B.png",
+        "width":  1383,
+        "height":  297,
+        "text":  "硫 化 铵",
+        "lines":  [
+                      "硫 化 铵"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q04_option_C.png",
+        "width":  1383,
+        "height":  297,
+        "text":  "氢 氧 化 钠",
+        "lines":  [
+                      "氢 氧 化 钠"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q04_option_D.png",
+        "width":  1350,
+        "height":  297,
+        "text":  "溴 水",
+        "lines":  [
+                      "溴 水"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q04_stem.png",
+        "width":  1638,
+        "height":  423,
+        "text":  "下 列 试 剂 不 能 鉴 别 二 氯 化 锡 和\n四 氯 化 锡 溶 液 的 是",
+        "lines":  [
+                      "下 列 试 剂 不 能 鉴 别 二 氯 化 锡 和",
+                      "四 氯 化 锡 溶 液 的 是"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q05_answer_expanded_01.png",
+        "width":  1686,
+        "height":  831,
+        "text":  "(A) ； (B) NaS 3 ； (c) H2 ； (D) cu ； (E) s 2 ； (F) s 正 4 ；\n(G) H2Si03 ； (H) HF 或 H2(s 正\n相 关 反 应 方 程 式 ：\nSi + ． 2NaOH + H20 = ． Na2Si03 + 2H2 新 \u0027\n高 温\nH2 + CuO\nCu + H 0\n高 温\nSi + 02\nS102 料\nSi02 + 4HF = ． S 正 4 +2H20 或 Si02 + 4 HF (aq)\nS 正 4 + 3H20 ． = H2S 03 《 + 4HF ． 或 ． 3S 正 4 + 3 H20\nH2S 03 + 2NaOH = Na2S 03 + 2H20\nS 正 4 《 + 2H20 \u0027\nH2S 03 《 + H2 [ S 正 6 ]",
+        "lines":  [
+                      "(A) ； (B) NaS 3 ； (c) H2 ； (D) cu ； (E) s 2 ； (F) s 正 4 ；",
+                      "(G) H2Si03 ； (H) HF 或 H2(s 正",
+                      "相 关 反 应 方 程 式 ：",
+                      "Si + ． 2NaOH + H20 = ． Na2Si03 + 2H2 新 \u0027",
+                      "高 温",
+                      "H2 + CuO",
+                      "Cu + H 0",
+                      "高 温",
+                      "Si + 02",
+                      "S102 料",
+                      "Si02 + 4HF = ． S 正 4 +2H20 或 Si02 + 4 HF (aq)",
+                      "S 正 4 + 3H20 ． = H2S 03 《 + 4HF ． 或 ． 3S 正 4 + 3 H20",
+                      "H2S 03 + 2NaOH = Na2S 03 + 2H20",
+                      "S 正 4 《 + 2H20 \u0027",
+                      "H2S 03 《 + H2 [ S 正 6 ]"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q05_stem.png",
+        "width":  1614,
+        "height":  2622,
+        "text":  "04 分 ） 灰 黑 色 固 体 单 质\n(A) ， 在 常 温 下 不 与 酸 反\n应 ， 与 Na0H 浓 溶 液 作 用 时\n生 成 无 色 溶 液 (B) 和 气 体\n(c) 。 气 体 (c) 在 灼 热 的\n条 件 下 可 以 将 一 黑 色 的 氧 化\n物 还 原 成 红 色 金 属 (D) 。\n(A) 在 很 高 的 温 度 下 与 氧\n气 作 用 的 产 物 为 白 色 固 体\n(E) 与 氢 氟 酸 作 用\n时 能 产 生 一 无 色 气 体 (F) 。\n(F) 通 入 水 中 日 寸 能 生 成 白\n色 沉 淀 (G) 及 溶 液 (H)\n(G) 用 适 量 Na0H 溶 液 处 理\n又 得 到 溶 液 (B) 。 试 给 出\n(A) - (H) 所 代 表 的 物 质\n的 的 化 学 式 ， 并 写 出 所 有 过\n程 的 化 学 反 应 方 程 式 。",
+        "lines":  [
+                      "04 分 ） 灰 黑 色 固 体 单 质",
+                      "(A) ， 在 常 温 下 不 与 酸 反",
+                      "应 ， 与 Na0H 浓 溶 液 作 用 时",
+                      "生 成 无 色 溶 液 (B) 和 气 体",
+                      "(c) 。 气 体 (c) 在 灼 热 的",
+                      "条 件 下 可 以 将 一 黑 色 的 氧 化",
+                      "物 还 原 成 红 色 金 属 (D) 。",
+                      "(A) 在 很 高 的 温 度 下 与 氧",
+                      "气 作 用 的 产 物 为 白 色 固 体",
+                      "(E) 与 氢 氟 酸 作 用",
+                      "时 能 产 生 一 无 色 气 体 (F) 。",
+                      "(F) 通 入 水 中 日 寸 能 生 成 白",
+                      "色 沉 淀 (G) 及 溶 液 (H)",
+                      "(G) 用 适 量 Na0H 溶 液 处 理",
+                      "又 得 到 溶 液 (B) 。 试 给 出",
+                      "(A) - (H) 所 代 表 的 物 质",
+                      "的 的 化 学 式 ， 并 写 出 所 有 过",
+                      "程 的 化 学 反 应 方 程 式 。"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q06_answer_expanded_01.png",
+        "width":  1680,
+        "height":  1275,
+        "text":  "(A) Pb304 ； (B) PbO ； (c) Pb(N03)2 ； (D) Pb(OH)2 ；\n(E) Na[Pb(OH)31 ；\n(F) Pb02 ； (G) PbC12 ； (H) C12 ； (I) Pb12\n相 关 反 应 方 程 式 ：\nPbC12 + C12 + 2H20\n2P 圬 ()4\nPbO + 2HN03\nPb2• + 20H\nPb(OH)2+ OH\n6PbO + 02\nPb( N03 ） 2 + H20\nPb(OH)21\n[Pb(()II)bJ + CIO\nPb()2 ！ + CI- + OH\n3Pb02\nPb304 + 0\nPb304 + 4HN03\nPb02 + 4HCl\n2Pb （ N03 ） 2 + Pb()2 + 2H20\nC12+ 21\nPbC12 + 2KI\n12+2Cl\nPb12 + 2KCl",
+        "lines":  [
+                      "(A) Pb304 ； (B) PbO ； (c) Pb(N03)2 ； (D) Pb(OH)2 ；",
+                      "(E) Na[Pb(OH)31 ；",
+                      "(F) Pb02 ； (G) PbC12 ； (H) C12 ； (I) Pb12",
+                      "相 关 反 应 方 程 式 ：",
+                      "PbC12 + C12 + 2H20",
+                      "2P 圬 ()4",
+                      "PbO + 2HN03",
+                      "Pb2• + 20H",
+                      "Pb(OH)2+ OH",
+                      "6PbO + 02",
+                      "Pb( N03 ） 2 + H20",
+                      "Pb(OH)21",
+                      "[Pb(()II)bJ + CIO",
+                      "Pb()2 ！ + CI- + OH",
+                      "3Pb02",
+                      "Pb304 + 0",
+                      "Pb304 + 4HN03",
+                      "Pb02 + 4HCl",
+                      "2Pb （ N03 ） 2 + Pb()2 + 2H20",
+                      "C12+ 21",
+                      "PbC12 + 2KI",
+                      "12+2Cl",
+                      "Pb12 + 2KCl"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q06_stem.png",
+        "width":  1602,
+        "height":  2565,
+        "text":  "09 分 ） 化 合 物 (A) 为 红 色 固\n体 粉 末 ， 将 (A) 在 高 温 下 加 热\n最 终 得 到 黄 色 固 体 (B) 。\n(B)\n溶 于 硝 酸 得 到 无 色 溶 液 (c) 。\n向 (c) 中 滴 加 适 量 INa0H 溶 液 得\n白 色 沉 淀 (D) ， 加 入 过 量 Na0H\n溶 液 时 ， (D) 溶 解 得 无 色 溶 液\n(E) 。 向 (E) 中 加 入 Nac ℃ 溶\n液 并 微 热 ， 有 棕 黑 色 沉 淀 (F)\n生 成 。 将 (F) 洗 冫 争 后 在 一 定 温\n度 下 加 热 又 得 (A) 。 用 硝 酸 处\n理 (A) 得 沉 淀 (F) 和 溶 液\n(c) 。 向 (F) 中 加 入 盐 酸 有 白\n色 沉 淀 (G) 和 气 体 (H) 生 成\n(H) 可 使 淀 粉 碘 化 钾 试 纸 变 蓝 。\n将 (G) 和 溶 液 共 热 ， 冷 却 后\n有 黄 色 沉 淀 (1) 生 成 。 试 给 出\n(A) _ (1) 所 代 表 的 物 质 的 的 化\n学 式 ， 并 写 出 所 有 过 程 的 化 学 反\n应 方 程 式 。",
+        "lines":  [
+                      "09 分 ） 化 合 物 (A) 为 红 色 固",
+                      "体 粉 末 ， 将 (A) 在 高 温 下 加 热",
+                      "最 终 得 到 黄 色 固 体 (B) 。",
+                      "(B)",
+                      "溶 于 硝 酸 得 到 无 色 溶 液 (c) 。",
+                      "向 (c) 中 滴 加 适 量 INa0H 溶 液 得",
+                      "白 色 沉 淀 (D) ， 加 入 过 量 Na0H",
+                      "溶 液 时 ， (D) 溶 解 得 无 色 溶 液",
+                      "(E) 。 向 (E) 中 加 入 Nac ℃ 溶",
+                      "液 并 微 热 ， 有 棕 黑 色 沉 淀 (F)",
+                      "生 成 。 将 (F) 洗 冫 争 后 在 一 定 温",
+                      "度 下 加 热 又 得 (A) 。 用 硝 酸 处",
+                      "理 (A) 得 沉 淀 (F) 和 溶 液",
+                      "(c) 。 向 (F) 中 加 入 盐 酸 有 白",
+                      "色 沉 淀 (G) 和 气 体 (H) 生 成",
+                      "(H) 可 使 淀 粉 碘 化 钾 试 纸 变 蓝 。",
+                      "将 (G) 和 溶 液 共 热 ， 冷 却 后",
+                      "有 黄 色 沉 淀 (1) 生 成 。 试 给 出",
+                      "(A) _ (1) 所 代 表 的 物 质 的 的 化",
+                      "学 式 ， 并 写 出 所 有 过 程 的 化 学 反",
+                      "应 方 程 式 。"
+                  ],
+        "error":  null
+    }
+]

@@ -1,0 +1,785 @@
+[
+  {
+    "q": 1,
+    "role": "stem",
+    "label": "",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_2_8_20230416173751.png",
+    "name": "q01_stem.png",
+    "path": "images/q01_stem.png",
+    "size": 2004
+  },
+  {
+    "q": 1,
+    "role": "option",
+    "label": "A",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_2_22_20230416173751.png",
+    "name": "q01_option_A.png",
+    "path": "images/q01_option_A.png",
+    "size": 520
+  },
+  {
+    "q": 1,
+    "role": "option",
+    "label": "B",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_2_24_20230416173751.png",
+    "name": "q01_option_B.png",
+    "path": "images/q01_option_B.png",
+    "size": 618
+  },
+  {
+    "q": 1,
+    "role": "option",
+    "label": "C",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_2_26_20230416173751.png",
+    "name": "q01_option_C.png",
+    "path": "images/q01_option_C.png",
+    "size": 524
+  },
+  {
+    "q": 1,
+    "role": "option",
+    "label": "D",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_2_28_20230416173751.png",
+    "name": "q01_option_D.png",
+    "path": "images/q01_option_D.png",
+    "size": 520
+  },
+  {
+    "q": 2,
+    "role": "stem",
+    "label": "",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_3_8_20230416173751.png",
+    "name": "q02_stem.png",
+    "path": "images/q02_stem.png",
+    "size": 2061
+  },
+  {
+    "q": 2,
+    "role": "option",
+    "label": "A",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_3_22_20230416173751.png",
+    "name": "q02_option_A.png",
+    "path": "images/q02_option_A.png",
+    "size": 712
+  },
+  {
+    "q": 2,
+    "role": "option",
+    "label": "B",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_3_24_20230416173751.png",
+    "name": "q02_option_B.png",
+    "path": "images/q02_option_B.png",
+    "size": 536
+  },
+  {
+    "q": 2,
+    "role": "option",
+    "label": "C",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_3_26_20230416173751.png",
+    "name": "q02_option_C.png",
+    "path": "images/q02_option_C.png",
+    "size": 644
+  },
+  {
+    "q": 2,
+    "role": "option",
+    "label": "D",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_3_28_20230416173751.png",
+    "name": "q02_option_D.png",
+    "path": "images/q02_option_D.png",
+    "size": 843
+  },
+  {
+    "q": 2,
+    "role": "answer",
+    "label": "1",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_3_37_20230416173751.png",
+    "name": "q02_answer_01.png",
+    "path": "images/q02_answer_01.png",
+    "size": 191
+  },
+  {
+    "q": 3,
+    "role": "stem",
+    "label": "",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_4_8_20230416173751.png",
+    "name": "q03_stem.png",
+    "path": "images/q03_stem.png",
+    "size": 2628
+  },
+  {
+    "q": 3,
+    "role": "option",
+    "label": "A",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_4_22_20230416173751.png",
+    "name": "q03_option_A.png",
+    "path": "images/q03_option_A.png",
+    "size": 1037
+  },
+  {
+    "q": 3,
+    "role": "option",
+    "label": "B",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_4_24_20230416173751.png",
+    "name": "q03_option_B.png",
+    "path": "images/q03_option_B.png",
+    "size": 931
+  },
+  {
+    "q": 3,
+    "role": "option",
+    "label": "C",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_4_26_20230416173751.png",
+    "name": "q03_option_C.png",
+    "path": "images/q03_option_C.png",
+    "size": 665
+  },
+  {
+    "q": 3,
+    "role": "option",
+    "label": "D",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_4_28_20230416173751.png",
+    "name": "q03_option_D.png",
+    "path": "images/q03_option_D.png",
+    "size": 717
+  },
+  {
+    "q": 3,
+    "role": "answer",
+    "label": "1",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_4_32_20230416173751.png",
+    "name": "q03_answer_01.png",
+    "path": "images/q03_answer_01.png",
+    "size": 190
+  },
+  {
+    "q": 4,
+    "role": "stem",
+    "label": "",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_5_8_20230416173751.png",
+    "name": "q04_stem.png",
+    "path": "images/q04_stem.png",
+    "size": 4804
+  },
+  {
+    "q": 4,
+    "role": "option",
+    "label": "A",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_5_22_20230416173751.png",
+    "name": "q04_option_A.png",
+    "path": "images/q04_option_A.png",
+    "size": 1223
+  },
+  {
+    "q": 4,
+    "role": "option",
+    "label": "B",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_5_24_20230416173751.png",
+    "name": "q04_option_B.png",
+    "path": "images/q04_option_B.png",
+    "size": 1065
+  },
+  {
+    "q": 4,
+    "role": "option",
+    "label": "C",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_5_26_20230416173751.png",
+    "name": "q04_option_C.png",
+    "path": "images/q04_option_C.png",
+    "size": 1046
+  },
+  {
+    "q": 4,
+    "role": "option",
+    "label": "D",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_5_28_20230416173751.png",
+    "name": "q04_option_D.png",
+    "path": "images/q04_option_D.png",
+    "size": 1453
+  },
+  {
+    "q": 5,
+    "role": "stem",
+    "label": "",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_6_8_20230416173751.png",
+    "name": "q05_stem.png",
+    "path": "images/q05_stem.png",
+    "size": 2655
+  },
+  {
+    "q": 5,
+    "role": "option",
+    "label": "A",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_6_22_20230416173751.png",
+    "name": "q05_option_A.png",
+    "path": "images/q05_option_A.png",
+    "size": 1490
+  },
+  {
+    "q": 5,
+    "role": "option",
+    "label": "B",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_6_24_20230416173751.png",
+    "name": "q05_option_B.png",
+    "path": "images/q05_option_B.png",
+    "size": 1274
+  },
+  {
+    "q": 5,
+    "role": "option",
+    "label": "C",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_6_26_20230416173751.png",
+    "name": "q05_option_C.png",
+    "path": "images/q05_option_C.png",
+    "size": 1812
+  },
+  {
+    "q": 5,
+    "role": "option",
+    "label": "D",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_6_28_20230416173751.png",
+    "name": "q05_option_D.png",
+    "path": "images/q05_option_D.png",
+    "size": 1450
+  },
+  {
+    "q": 5,
+    "role": "answer",
+    "label": "1",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_6_37_20230416173751.png",
+    "name": "q05_answer_01.png",
+    "path": "images/q05_answer_01.png",
+    "size": 191
+  },
+  {
+    "q": 6,
+    "role": "stem",
+    "label": "",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_7_8_20230416173751.png",
+    "name": "q06_stem.png",
+    "path": "images/q06_stem.png",
+    "size": 3926
+  },
+  {
+    "q": 6,
+    "role": "option",
+    "label": "A",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_7_22_20230416173751.png",
+    "name": "q06_option_A.png",
+    "path": "images/q06_option_A.png",
+    "size": 779
+  },
+  {
+    "q": 6,
+    "role": "option",
+    "label": "B",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_7_24_20230416173751.png",
+    "name": "q06_option_B.png",
+    "path": "images/q06_option_B.png",
+    "size": 771
+  },
+  {
+    "q": 6,
+    "role": "option",
+    "label": "C",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_7_26_20230416173751.png",
+    "name": "q06_option_C.png",
+    "path": "images/q06_option_C.png",
+    "size": 649
+  },
+  {
+    "q": 6,
+    "role": "option",
+    "label": "D",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_7_28_20230416173751.png",
+    "name": "q06_option_D.png",
+    "path": "images/q06_option_D.png",
+    "size": 796
+  },
+  {
+    "q": 7,
+    "role": "stem",
+    "label": "",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_8_8_20230416173751.png",
+    "name": "q07_stem.png",
+    "path": "images/q07_stem.png",
+    "size": 4096
+  },
+  {
+    "q": 7,
+    "role": "option",
+    "label": "A",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_8_22_20230416173751.png",
+    "name": "q07_option_A.png",
+    "path": "images/q07_option_A.png",
+    "size": 520
+  },
+  {
+    "q": 7,
+    "role": "option",
+    "label": "B",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_8_24_20230416173751.png",
+    "name": "q07_option_B.png",
+    "path": "images/q07_option_B.png",
+    "size": 520
+  },
+  {
+    "q": 7,
+    "role": "option",
+    "label": "C",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_8_26_20230416173751.png",
+    "name": "q07_option_C.png",
+    "path": "images/q07_option_C.png",
+    "size": 723
+  },
+  {
+    "q": 7,
+    "role": "option",
+    "label": "D",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_8_28_20230416173751.png",
+    "name": "q07_option_D.png",
+    "path": "images/q07_option_D.png",
+    "size": 659
+  },
+  {
+    "q": 7,
+    "role": "answer",
+    "label": "1",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_8_52_20230416173751.png",
+    "name": "q07_answer_01.png",
+    "path": "images/q07_answer_01.png",
+    "size": 191
+  },
+  {
+    "q": 8,
+    "role": "stem",
+    "label": "",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_9_8_20230416173751.png",
+    "name": "q08_stem.png",
+    "path": "images/q08_stem.png",
+    "size": 3003
+  },
+  {
+    "q": 8,
+    "role": "option",
+    "label": "A",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_9_22_20230416173751.png",
+    "name": "q08_option_A.png",
+    "path": "images/q08_option_A.png",
+    "size": 520
+  },
+  {
+    "q": 8,
+    "role": "option",
+    "label": "B",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_9_24_20230416173751.png",
+    "name": "q08_option_B.png",
+    "path": "images/q08_option_B.png",
+    "size": 572
+  },
+  {
+    "q": 8,
+    "role": "option",
+    "label": "C",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_9_26_20230416173751.png",
+    "name": "q08_option_C.png",
+    "path": "images/q08_option_C.png",
+    "size": 520
+  },
+  {
+    "q": 8,
+    "role": "option",
+    "label": "D",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_9_28_20230416173751.png",
+    "name": "q08_option_D.png",
+    "path": "images/q08_option_D.png",
+    "size": 512
+  },
+  {
+    "q": 8,
+    "role": "answer",
+    "label": "1",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_9_37_20230416173751.png",
+    "name": "q08_answer_01.png",
+    "path": "images/q08_answer_01.png",
+    "size": 191
+  },
+  {
+    "q": 9,
+    "role": "stem",
+    "label": "",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_10_8_20230416173751.png",
+    "name": "q09_stem.png",
+    "path": "images/q09_stem.png",
+    "size": 4116
+  },
+  {
+    "q": 9,
+    "role": "option",
+    "label": "A",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_10_22_20230416173751.png",
+    "name": "q09_option_A.png",
+    "path": "images/q09_option_A.png",
+    "size": 936
+  },
+  {
+    "q": 9,
+    "role": "option",
+    "label": "B",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_10_24_20230416173751.png",
+    "name": "q09_option_B.png",
+    "path": "images/q09_option_B.png",
+    "size": 975
+  },
+  {
+    "q": 9,
+    "role": "option",
+    "label": "C",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_10_26_20230416173751.png",
+    "name": "q09_option_C.png",
+    "path": "images/q09_option_C.png",
+    "size": 815
+  },
+  {
+    "q": 9,
+    "role": "option",
+    "label": "D",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_10_28_20230416173751.png",
+    "name": "q09_option_D.png",
+    "path": "images/q09_option_D.png",
+    "size": 666
+  },
+  {
+    "q": 9,
+    "role": "answer",
+    "label": "1",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_10_37_20230416173751.png",
+    "name": "q09_answer_01.png",
+    "path": "images/q09_answer_01.png",
+    "size": 3524
+  },
+  {
+    "q": 10,
+    "role": "stem",
+    "label": "",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_11_8_20230416173752.png",
+    "name": "q10_stem.png",
+    "path": "images/q10_stem.png",
+    "size": 3172
+  },
+  {
+    "q": 10,
+    "role": "option",
+    "label": "A",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_11_22_20230416173752.png",
+    "name": "q10_option_A.png",
+    "path": "images/q10_option_A.png",
+    "size": 741
+  },
+  {
+    "q": 10,
+    "role": "option",
+    "label": "B",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_11_24_20230416173752.png",
+    "name": "q10_option_B.png",
+    "path": "images/q10_option_B.png",
+    "size": 801
+  },
+  {
+    "q": 10,
+    "role": "option",
+    "label": "C",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_11_26_20230416173752.png",
+    "name": "q10_option_C.png",
+    "path": "images/q10_option_C.png",
+    "size": 748
+  },
+  {
+    "q": 10,
+    "role": "option",
+    "label": "D",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_11_28_20230416173752.png",
+    "name": "q10_option_D.png",
+    "path": "images/q10_option_D.png",
+    "size": 836
+  },
+  {
+    "q": 10,
+    "role": "answer",
+    "label": "1",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_11_37_20230416173752.png",
+    "name": "q10_answer_01.png",
+    "path": "images/q10_answer_01.png",
+    "size": 189
+  },
+  {
+    "q": 11,
+    "role": "stem",
+    "label": "",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_12_8_20230416173752.png",
+    "name": "q11_stem.png",
+    "path": "images/q11_stem.png",
+    "size": 6945
+  },
+  {
+    "q": 11,
+    "role": "option",
+    "label": "A",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_12_9_20230416173752.png",
+    "name": "q11_option_A.png",
+    "path": "images/q11_option_A.png",
+    "size": 361
+  },
+  {
+    "q": 11,
+    "role": "option",
+    "label": "B",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_12_11_20230416173752.png",
+    "name": "q11_option_B.png",
+    "path": "images/q11_option_B.png",
+    "size": 264
+  },
+  {
+    "q": 12,
+    "role": "stem",
+    "label": "",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_13_8_20230416173752.png",
+    "name": "q12_stem.png",
+    "path": "images/q12_stem.png",
+    "size": 4197
+  },
+  {
+    "q": 12,
+    "role": "option",
+    "label": "A",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_13_22_20230416173752.png",
+    "name": "q12_option_A.png",
+    "path": "images/q12_option_A.png",
+    "size": 779
+  },
+  {
+    "q": 12,
+    "role": "option",
+    "label": "B",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_13_24_20230416173752.png",
+    "name": "q12_option_B.png",
+    "path": "images/q12_option_B.png",
+    "size": 991
+  },
+  {
+    "q": 12,
+    "role": "option",
+    "label": "C",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_13_26_20230416173752.png",
+    "name": "q12_option_C.png",
+    "path": "images/q12_option_C.png",
+    "size": 743
+  },
+  {
+    "q": 12,
+    "role": "option",
+    "label": "D",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_13_28_20230416173752.png",
+    "name": "q12_option_D.png",
+    "path": "images/q12_option_D.png",
+    "size": 717
+  },
+  {
+    "q": 12,
+    "role": "answer",
+    "label": "1",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_13_37_20230416173752.png",
+    "name": "q12_answer_01.png",
+    "path": "images/q12_answer_01.png",
+    "size": 191
+  },
+  {
+    "q": 13,
+    "role": "stem",
+    "label": "",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_14_8_20230416173752.png",
+    "name": "q13_stem.png",
+    "path": "images/q13_stem.png",
+    "size": 2291
+  },
+  {
+    "q": 13,
+    "role": "option",
+    "label": "A",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_14_22_20230416173752.png",
+    "name": "q13_option_A.png",
+    "path": "images/q13_option_A.png",
+    "size": 711
+  },
+  {
+    "q": 13,
+    "role": "option",
+    "label": "B",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_14_24_20230416173752.png",
+    "name": "q13_option_B.png",
+    "path": "images/q13_option_B.png",
+    "size": 707
+  },
+  {
+    "q": 13,
+    "role": "option",
+    "label": "C",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_14_26_20230416173752.png",
+    "name": "q13_option_C.png",
+    "path": "images/q13_option_C.png",
+    "size": 713
+  },
+  {
+    "q": 13,
+    "role": "option",
+    "label": "D",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_14_28_20230416173752.png",
+    "name": "q13_option_D.png",
+    "path": "images/q13_option_D.png",
+    "size": 796
+  },
+  {
+    "q": 13,
+    "role": "answer",
+    "label": "1",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_14_37_20230416173752.png",
+    "name": "q13_answer_01.png",
+    "path": "images/q13_answer_01.png",
+    "size": 191
+  },
+  {
+    "q": 14,
+    "role": "stem",
+    "label": "",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_15_8_20230416173752.png",
+    "name": "q14_stem.png",
+    "path": "images/q14_stem.png",
+    "size": 3553
+  },
+  {
+    "q": 14,
+    "role": "option",
+    "label": "A",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_15_22_20230416173752.png",
+    "name": "q14_option_A.png",
+    "path": "images/q14_option_A.png",
+    "size": 704
+  },
+  {
+    "q": 14,
+    "role": "option",
+    "label": "B",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_15_24_20230416173752.png",
+    "name": "q14_option_B.png",
+    "path": "images/q14_option_B.png",
+    "size": 666
+  },
+  {
+    "q": 14,
+    "role": "option",
+    "label": "C",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_15_26_20230416173752.png",
+    "name": "q14_option_C.png",
+    "path": "images/q14_option_C.png",
+    "size": 512
+  },
+  {
+    "q": 14,
+    "role": "option",
+    "label": "D",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_15_28_20230416173752.png",
+    "name": "q14_option_D.png",
+    "path": "images/q14_option_D.png",
+    "size": 914
+  },
+  {
+    "q": 14,
+    "role": "answer",
+    "label": "1",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_15_39_20230416173752.png",
+    "name": "q14_answer_01.png",
+    "path": "images/q14_answer_01.png",
+    "size": 191
+  },
+  {
+    "q": 15,
+    "role": "stem",
+    "label": "",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_16_3_20230416173752.png",
+    "name": "q15_stem.png",
+    "path": "images/q15_stem.png",
+    "size": 22661
+  },
+  {
+    "q": 15,
+    "role": "answer",
+    "label": "1",
+    "url": "https://qn-sfe.yuketang.cn/o_1blhdgr0c1veio50tosi9k1k4da.png",
+    "name": "q15_answer_01.png",
+    "path": "images/q15_answer_01.png",
+    "size": 3352
+  },
+  {
+    "q": 15,
+    "role": "answer",
+    "label": "2",
+    "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGQAAABkCAYAAABw4pVUAAAAAXNSR0IArs4c6QAACMJJREFUeAHtnVtsFUUYxzmHXogiNEQQkSoBEi+VVoHSGo00GBQQvJBITMQbAr6QGE0wJhpBAw8a70aNfTBRwWuiIYAoIbYkmkBpUwpWahp5KRYFUqwtlBZo/X2H3bI9nHM6bDo7u4eZZJnZ3W8u+//1m9tuaWwYYdeuXRNjsdjrJCv6+vqulms2BKMAuh+mpmp0f768vPxQTGBwoYFjTDBNsLWkUaCN6yU54hnQERjbOFYKpTQZ7GUNCjgOUUnR84VFbPfu3a1ON1VoYWhQXKFIB0qLdF9xd8ywMBSU02Tiai8s4prqsMX6VMAC8SmcrmwWiC5lfZZrgfgUTlc2C0SXsj7LtUB8CqcrmwWiS1mf5VogPoXTlc0C0aWsz3ItEJ/C6cpmgehS1me5FohP4XRls0B0KeuzXAvEp3C6slkgupT1Wa4F4lM4XdksEF3K+izXAvEpnK5sFoguZX2Wa4H4FE5XNgtEl7I+y7VAfAqnK5sFoktZn+VaID6F05UtR1fBYSi3trZ2ytmzZx/lA7R5fBU4mTaNJn2U+Pd4PL51xIgRnxUXFx8PQ1vdNmSlhwDiMj7P/ODMmTNNAFjDw5YRj+XII30Nx9ze3t53urq6DvIp7XOuGGGIs85D5DtZvGIz4t4iAuMZtURfEtcB5F+Oqzi/g+Mx0tcRvwmU8pEjRy4tKirq4dxoyCogNTU1hYgsv2sh3VMH3dKKWbNmfZ1C4e2NjY3rOjo6XgDUGuwfIt2J3bIUtoFeypouKwnGkZycnNvTwEgILN7AR86vAuRxR/EnKWNJoOqnqCwrgCTDwDPmzJw5c3+K573gEtA2cPFDucG4sh5vMaqJ0covUMfHBQdGFUJOJvsRgYHIjRdTVF5e3lo8pZs8U5kQ3HYxeYfaNtJAZAAHhIwZUxDGFwwRdPr06TIVrpI0Zd0tsakQWSACg5/qxABOfNSPZySJvk/O6bauTboe6GkkZ1keGFNcGKWlpQO6KWxGoeS73G8qKyt7bTBVsevAO8TsisFsdd6PnIekgfGbVyTGgdGcb+d4gmMlx6ABGBMco38GNdZoECkgKjDEM1ih/4RmZfzUn0To5Sr6YVchdnR9A+Cq5B1Km8gAUYWBOOIZLoyFrDUSg3Um0Zipzeb+jQDsYwyRVb6xEAkgOmHIvhcQ3hMCeMk37m/EmiISeiA6YQAgh32vLxC/mKOD1f2LpkC49YZ6liUwaGgVwnlnUwP6eGxkNtXfTZFepNJN4Rm5bCp+hf39dFW9HI+wuv+Tc6MhtB6yd+9e2SaX/n8qYiXWGUxtM8IA3EKmuD8Ppqh4BgO/wFgsMIiXsbo3Ona4bQ4lEIFx6tSpahqpDANbJc8QGHiG7AD3wwDip5yHIoSuy0qGMXz48LvoSjJ6BkouUvWMMMOQn4hQeUgaGAN2bZPHjIvppsIOQ4CExkOSYBxzPCMjDNqv1E3JAM5aQ7qpB90xI7mbqq+vn9TT03MP9X6OR54UcUyEUABpaGi4nPfb8v91yZghMC54n5HsGdgqdVMCwxnA08IAVlF3d7dMBsaxJukk3shhJISiy2IA/4SnnwaMdk0w0g7gAgMICRjUf5CtE9l2MRaMA6Fff4BxYAliyFbr0uQ3fUPgGWlhUPZNXhi0oYL6jxmjQcVGgQAixvGKI0Al/foWrxi6YVCXrHPGiWcIDNYiLd76TaSNAtmzZ8+dPHQxYnQDZp1XgKamJnkvMWAFrjK1lTGD7ZCM6wzppig7dDDk+Y0O6kBYII0g7Eje1Gtvb1/L9cSuLfGQDeCpuqkweAbPmAhGPQQgFU47fnTiRCRTUBKr5ATveXqoPENgUGQoPUOeVYJRD0HsCUCRl0J/nGvOuX+Zgt5LKo/79fz0bvDeS5VWmdpGAYY8m1EPof6x0gigyFcf/QEQk52Tmv6LaRIqY0ZUYMgjmgYiizABMuDDAoD0ynWCbK2nDa5nkD/toi9KMORBjQJByFZHbXnv0R+4/qucEM9B0JRQss0z3Ic3CgRPSHwLRWPmuA2SGBCychZY8qX6x83NzfnE/UG2WmRqi13WeIb7cKaBuC+FFvI1ep7bKKbA/7GFstw5f7itra2OFf2zrFvuI17NVsuBbIQhz2sUCNsW2/CSdsQd39nZudIFIjFvB7cx+1pK8jj3izjewis2EcsfDyjkuvyf9YuTd22jNmbIs3qDUSDiCQB5w2nQy7IF720cU96NfAh9Mzbrub6Do5n0VuI1BQUFN5B/k9c+6jDkWYyuQ6QB+fn5b7P1/hQ/7ZNYf3zf0tIyu7CwsEvuSeBDaBlLXkqcZPgnedcWcKHYm8rQ5JS3jHqItKikpOREbm6ufPlxAiilra2tO5M9JWXLPRcZWxaQ9xcuhWqj0NNE5aRxINLSGTNm7GO8kC34BBQ8pZ7Be5V3oE/1RHRRE7H7iLFoC0AKsDkQVc9wn0/+5JG8hxhGfxxzL5qK6+rqik+fPi3jwiRpA+L+jdCbiauYdbUgfCfpKxncryeeh8lc7iemxJx/yy9uLuNX1RKLTckfpeByMD6GeEUTT8ErpjHjeobrqxF7PPEK4hW8hvWaylrFPd+Pd61lAvCdeyHKcaiAiJDOT/h6fmLeR+j5CC8bjbdyCJxRnMu+1194xE7u/8Abvp2k++lwL9IhdEBcNWVKTFpeNMlxyYRQDOqXjNoKD2qBKIgUpIkFEqTaCnVZIAoiBWligQSptkJdFoiCSEGaWCBBqq1QlwWiIFKQJhZIkGor1GWBKIgUpIkFEqTaCnVZIAoiBWligQSptkJdFoiCSEGaWCBBqq1QlwWiIFKQJhZIkGor1GWBKIgUpIkFEqTaCnVZIAoiBWligQSptkJdFoiCSEGaWCBBqq1QlwWiIFKQJnG++jssFcqHy0FWbOs6r4CrvbAQD6l2blW6N86b2pRuBRzNK516quXrd/GMBo4xuiu35WdUoI27JXG+oT0kCdxF/k5TovvKmM3eHFIFRHPRXhgIi/8B9YRrB/WSD3EAAAAASUVORK5CYII=",
+    "name": "q15_answer_02.png",
+    "path": "images/q15_answer_02.png",
+    "size": 2312
+  },
+  {
+    "q": 15,
+    "role": "answer",
+    "label": "3",
+    "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAApCAYAAABHomvIAAAAAXNSR0IArs4c6QAABFZJREFUWAntmE1oFFkQx191xpDE1YMjJsbDsupNBEFZESE6SVaQGFkFR6LizCrsJsRcPXjQxoMHrzGaFZbMiBiSwCq6QTQ4YwTxAzx58KIHWYzjkvGgmRiSTJdVPfPatu3065k0GHT70t3vVf3ef+p9VPUIEeC1vT3RH2lPXAkQKUJBwgAxEiSPWVrQwKB5C15goFOMAiaDjqCrwH36YGU286ElrFWPDJ2PTvgdtCIEB/3aSru43lf18g00La+tGRnSo9OyXd5BPtjvzR3J5lnDGKHOR1WVi3bc7D70zt4f1HOrfqPm/evsP0JgBDTYlb4QH3ayXdfg6g3rRkHAMAqxeWp65vbOrstLnY7zfbeLEwLSP9biHTem6xRf/GPTDE3z3vHXk3+jwJapmZmr5NzkBOg6aqOZ5BYBokUgrqWB6gs2OCYAngsUw9vqYg90HQyn70Qm28+RY3FLVoZ3JfTWKacNv7tOsTTktTieyfUJhNr0n/Fmq31wsGI8PXmUBJxExFWyHUCYQhA/HV8A8IpGOb08UvPXUDSal7aR9j6KGEz8UBduu6G3zrm5PAVKmP3e2JVYY0wjR3Q9ORMYBkjONUB4Em6szrBtNvWhDgE3ktxfKUr7aanUUPNTrRL2pLrjL9jG71WSQEpjW2kqr9OAyyhayVCo6sTIubYxr8F+OdZfPzs7dYaiGqPB3tLU7073xu97+dj7fAvkyOE0PkaApSSuk3bcRTtI9RzpSPxOInsoHb6DSvjZbyRdd7FzsH205nhai5ErWRzz+AfxD2MGs5jpHMft3ZdAc0PwmqNpLTVy9kGLIpPUtr7ItHe7PisF8lHCu5XWwiSvOVdKCY3MYBYzTbbCVymQz7nCUQIDqg2hGMvsLjBggJnmGapwUgo0D2GG0FGiYPnvliw+4BWXWqCZIei0o3NOwfLdbbGKbC/HEJ3og7QeGiwjEDkQWluqN/a40Ab1AGiYh3CvZTWvB2aNp3KUdWRqFKKxM9Fg5EWSjqFqC67BLXUELeuv8xBK9/4W9R4axzi3cvoiu1fetv56zVRITJoZKwuleuL3yPsnJ0EdQa5K6DJzq9O7zHeLVWR7YdQCqWQyAWbi90KV0CdZku3hqhTI9ZxZMlFVwonfg+Wrq8DA/cxktspJKdAsNqme45KJqxIVUNVvVjZcfhHTrZB1+isFsgMXm3R7yiUTVyVOiN/3YkUTY1aRqXT1JZArYS42KYe+5ZKpHJFWuUUMZtmray+VNKb/a0EXrPJnLOiSX4rU9XRo9M3LI/P5aJIs1b2kKXbC5vPZ6WT9//7dRqDsNdjUmQxj3ugyABZ7RU9DzEGF1n2nJ5b1spurz/W/mbmM7e15FM20i0/Rh7y9+Yvnwn8h4hl1DHzR6aOhbIHbVxweuvff5X8hLzwjiBUi17Di0MO7gjPcN3iVvQZlLCIdlw4INM7SVH8+GwCzArTj6QuHr0jbcu6+ioVywEH5fARQR98MRKcILgAAAABJRU5ErkJggg==",
+    "name": "q15_answer_03.png",
+    "path": "images/q15_answer_03.png",
+    "size": 1180
+  },
+  {
+    "q": 15,
+    "role": "answer",
+    "label": "4",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_16_16_20230416173752.png",
+    "name": "q15_answer_04.png",
+    "path": "images/q15_answer_04.png",
+    "size": 27113
+  },
+  {
+    "q": 16,
+    "role": "stem",
+    "label": "",
+    "url": "https://rain-public-qn.yuketang.cn/public/3745182/slide_17_3_20230416173752.png",
+    "name": "q16_stem.png",
+    "path": "images/q16_stem.png",
+    "size": 7937
+  },
+  {
+    "q": 16,
+    "role": "answer",
+    "label": "1",
+    "url": "https://qn-sfe.yuketang.cn/o_1blhdgr0c1veio50tosi9k1k4da.png",
+    "name": "q16_answer_01.png",
+    "path": "images/q16_answer_01.png",
+    "size": 3352
+  },
+  {
+    "q": 16,
+    "role": "answer",
+    "label": "2",
+    "url": "data:image/png;base64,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",
+    "name": "q16_answer_02.png",
+    "path": "images/q16_answer_02.png",
+    "size": 2312
+  },
+  {
+    "q": 16,
+    "role": "answer",
+    "label": "3",
+    "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAApCAYAAABHomvIAAAAAXNSR0IArs4c6QAABFZJREFUWAntmE1oFFkQx191xpDE1YMjJsbDsupNBEFZESE6SVaQGFkFR6LizCrsJsRcPXjQxoMHrzGaFZbMiBiSwCq6QTQ4YwTxAzx58KIHWYzjkvGgmRiSTJdVPfPatu3065k0GHT70t3vVf3ef+p9VPUIEeC1vT3RH2lPXAkQKUJBwgAxEiSPWVrQwKB5C15goFOMAiaDjqCrwH36YGU286ElrFWPDJ2PTvgdtCIEB/3aSru43lf18g00La+tGRnSo9OyXd5BPtjvzR3J5lnDGKHOR1WVi3bc7D70zt4f1HOrfqPm/evsP0JgBDTYlb4QH3ayXdfg6g3rRkHAMAqxeWp65vbOrstLnY7zfbeLEwLSP9biHTem6xRf/GPTDE3z3vHXk3+jwJapmZmr5NzkBOg6aqOZ5BYBokUgrqWB6gs2OCYAngsUw9vqYg90HQyn70Qm28+RY3FLVoZ3JfTWKacNv7tOsTTktTieyfUJhNr0n/Fmq31wsGI8PXmUBJxExFWyHUCYQhA/HV8A8IpGOb08UvPXUDSal7aR9j6KGEz8UBduu6G3zrm5PAVKmP3e2JVYY0wjR3Q9ORMYBkjONUB4Em6szrBtNvWhDgE3ktxfKUr7aanUUPNTrRL2pLrjL9jG71WSQEpjW2kqr9OAyyhayVCo6sTIubYxr8F+OdZfPzs7dYaiGqPB3tLU7073xu97+dj7fAvkyOE0PkaApSSuk3bcRTtI9RzpSPxOInsoHb6DSvjZbyRdd7FzsH205nhai5ErWRzz+AfxD2MGs5jpHMft3ZdAc0PwmqNpLTVy9kGLIpPUtr7ItHe7PisF8lHCu5XWwiSvOVdKCY3MYBYzTbbCVymQz7nCUQIDqg2hGMvsLjBggJnmGapwUgo0D2GG0FGiYPnvliw+4BWXWqCZIei0o3NOwfLdbbGKbC/HEJ3og7QeGiwjEDkQWluqN/a40Ab1AGiYh3CvZTWvB2aNp3KUdWRqFKKxM9Fg5EWSjqFqC67BLXUELeuv8xBK9/4W9R4axzi3cvoiu1fetv56zVRITJoZKwuleuL3yPsnJ0EdQa5K6DJzq9O7zHeLVWR7YdQCqWQyAWbi90KV0CdZku3hqhTI9ZxZMlFVwonfg+Wrq8DA/cxktspJKdAsNqme45KJqxIVUNVvVjZcfhHTrZB1+isFsgMXm3R7yiUTVyVOiN/3YkUTY1aRqXT1JZArYS42KYe+5ZKpHJFWuUUMZtmray+VNKb/a0EXrPJnLOiSX4rU9XRo9M3LI/P5aJIs1b2kKXbC5vPZ6WT9//7dRqDsNdjUmQxj3ugyABZ7RU9DzEGF1n2nJ5b1spurz/W/mbmM7e15FM20i0/Rh7y9+Yvnwn8h4hl1DHzR6aOhbIHbVxweuvff5X8hLzwjiBUi17Di0MO7gjPcN3iVvQZlLCIdlw4INM7SVH8+GwCzArTj6QuHr0jbcu6+ioVywEH5fARQR98MRKcILgAAAABJRU5ErkJggg==",
+    "name": "q16_answer_03.png",
+    "path": "images/q16_answer_03.png",
+    "size": 1180
+  }
+]

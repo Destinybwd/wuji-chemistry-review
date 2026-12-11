@@ -1,0 +1,264 @@
+[
+  {
+    "answerImageUrls": [],
+    "answerText": "正确答案： C",
+    "html": "<div class=\"problem_item MultipleChoice \" id=\"answersheet_link1\" style=\"height: 600px;\">\n\t\n\t\n\t\t<div class=\"problem_type_box \">\n\t\t\t<div class=\"graybg\"></div>\n\t\t\t<div class=\"bluebox\"></div>\n\t\t\t<div class=\"ptype\">\n\t\t\t\t\n\t\t\t\t\t<!-- 单选题 -->单选题\n\t\t\t\t\n\t\t\t\t&nbsp;&nbsp;<span><!-- 第题 -->第1题</span>\n\t\t\t\t&nbsp;&nbsp;<span><!-- 2分 -->2分</span>\n\t\t\t\t\n\t\t\t</div>\n\t\t</div>\n\t\n\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 80%; height: 5.385422222222222%; z-index: 2; left: 10%; top: 22.793416666666666%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_2_8_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 61.297302222222214%; height: 5.385422222222222%; z-index: 3; left: 19.999982222222222%; top: 45.536448194444446%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_2_22_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 61.297302222222214%; height: 5.385422222222222%; z-index: 5; left: 19.999982222222222%; top: 58.036448194444446%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_2_24_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 61.297302222222214%; height: 5.385422222222222%; z-index: 7; left: 19.999982222222222%; top: 70.53646083333334%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_2_26_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 61.297302222222214%; height: 5.385422222222222%; z-index: 9; left: 19.999982222222222%; top: 83.03644444444444%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_2_28_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n\n\t\n\t\t\n\t\t\n\t\t<div class=\"problembullet pptimg calclh \" style=\"width: 9.6%; height: 6%; left: 9.44%; top: 45.2292%; z-index: 1000; line-height: 34px; font-size: 18px;\">A</div>\n\t\t\n\t\t\n\t\t<div class=\"problembullet pptimg calclh \" style=\"width: 9.6%; height: 6%; left: 9.44%; top: 57.7292%; z-index: 1000; line-height: 34px; font-size: 18px;\">B</div>\n\t\t\n\t\t\n\t\t<div class=\"problembullet pptimg calclh chosen\" style=\"width: 9.6%; height: 6%; left: 9.44%; top: 70.2292%; z-index: 1000; line-height: 34px; font-size: 18px;\">C</div>\n\t\t\n\t\t\n\t\t<div class=\"problembullet pptimg calclh \" style=\"width: 9.6%; height: 6%; left: 9.44%; top: 82.7292%; z-index: 1000; line-height: 34px; font-size: 18px;\">D</div>\n\t\t\n\t\n\n</div>",
+    "index": 1,
+    "optionLabels": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "optionUrls": [
+      "https://rain-public-qn.yuketang.cn/public/3745182/slide_2_22_20230307233549.png",
+      "https://rain-public-qn.yuketang.cn/public/3745182/slide_2_24_20230307233549.png",
+      "https://rain-public-qn.yuketang.cn/public/3745182/slide_2_26_20230307233549.png",
+      "https://rain-public-qn.yuketang.cn/public/3745182/slide_2_28_20230307233549.png"
+    ],
+    "rawText": "单选题   第1题   2分\nA\nB\nC\nD",
+    "stemUrl": "https://rain-public-qn.yuketang.cn/public/3745182/slide_2_8_20230307233549.png",
+    "typeText": "单选题 第1题 2分"
+  },
+  {
+    "answerImageUrls": [],
+    "answerText": "正确答案： C",
+    "html": "<div class=\"problem_item MultipleChoice \" id=\"answersheet_link2\" style=\"height: 600px;\">\n\t\n\t\n\t\t<div class=\"problem_type_box \">\n\t\t\t<div class=\"graybg\"></div>\n\t\t\t<div class=\"bluebox\"></div>\n\t\t\t<div class=\"ptype\">\n\t\t\t\t\n\t\t\t\t\t<!-- 单选题 -->单选题\n\t\t\t\t\n\t\t\t\t&nbsp;&nbsp;<span><!-- 第题 -->第2题</span>\n\t\t\t\t&nbsp;&nbsp;<span><!-- 2分 -->2分</span>\n\t\t\t\t\n\t\t\t</div>\n\t\t</div>\n\t\n\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 80%; height: 9.7610675%; z-index: 2; left: 10%; top: 20.605587361111112%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_3_8_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 61.297302222222214%; height: 5.385422222222222%; z-index: 3; left: 19.999982222222222%; top: 45.536448194444446%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_3_22_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 61.297302222222214%; height: 5.385422222222222%; z-index: 5; left: 19.999982222222222%; top: 58.036448194444446%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_3_24_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 61.297302222222214%; height: 5.385422222222222%; z-index: 7; left: 19.999982222222222%; top: 70.53646083333334%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_3_26_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 61.297302222222214%; height: 5.385422222222222%; z-index: 9; left: 19.999982222222222%; top: 83.03644444444444%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_3_28_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n\n\t\n\t\t\n\t\t\n\t\t<div class=\"problembullet pptimg calclh \" style=\"width: 9.6%; height: 6%; left: 9.44%; top: 45.2292%; z-index: 1000; line-height: 34px; font-size: 18px;\">A</div>\n\t\t\n\t\t\n\t\t<div class=\"problembullet pptimg calclh \" style=\"width: 9.6%; height: 6%; left: 9.44%; top: 57.7292%; z-index: 1000; line-height: 34px; font-size: 18px;\">B</div>\n\t\t\n\t\t\n\t\t<div class=\"problembullet pptimg calclh chosen\" style=\"width: 9.6%; height: 6%; left: 9.44%; top: 70.2292%; z-index: 1000; line-height: 34px; font-size: 18px;\">C</div>\n\t\t\n\t\t\n\t\t<div class=\"problembullet pptimg calclh \" style=\"width: 9.6%; height: 6%; left: 9.44%; top: 82.7292%; z-index: 1000; line-height: 34px; font-size: 18px;\">D</div>\n\t\t\n\t\n\n</div>",
+    "index": 2,
+    "optionLabels": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "optionUrls": [
+      "https://rain-public-qn.yuketang.cn/public/3745182/slide_3_22_20230307233549.png",
+      "https://rain-public-qn.yuketang.cn/public/3745182/slide_3_24_20230307233549.png",
+      "https://rain-public-qn.yuketang.cn/public/3745182/slide_3_26_20230307233549.png",
+      "https://rain-public-qn.yuketang.cn/public/3745182/slide_3_28_20230307233549.png"
+    ],
+    "rawText": "单选题   第2题   2分\nA\nB\nC\nD",
+    "stemUrl": "https://rain-public-qn.yuketang.cn/public/3745182/slide_3_8_20230307233549.png",
+    "typeText": "单选题 第2题 2分"
+  },
+  {
+    "answerImageUrls": [],
+    "answerText": "正确答案： B",
+    "html": "<div class=\"problem_item MultipleChoice \" id=\"answersheet_link3\" style=\"height: 600px;\">\n\t\n\t\n\t\t<div class=\"problem_type_box \">\n\t\t\t<div class=\"graybg\"></div>\n\t\t\t<div class=\"bluebox\"></div>\n\t\t\t<div class=\"ptype\">\n\t\t\t\t\n\t\t\t\t\t<!-- 单选题 -->单选题\n\t\t\t\t\n\t\t\t\t&nbsp;&nbsp;<span><!-- 第题 -->第3题</span>\n\t\t\t\t&nbsp;&nbsp;<span><!-- 2分 -->2分</span>\n\t\t\t\t\n\t\t\t</div>\n\t\t</div>\n\t\n\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 80%; height: 9.7610675%; z-index: 2; left: 10%; top: 20.605587361111112%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_4_8_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 61.297302222222214%; height: 5.385422222222222%; z-index: 3; left: 19.999982222222222%; top: 45.536448194444446%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_4_22_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 61.297302222222214%; height: 5.385422222222222%; z-index: 5; left: 19.999982222222222%; top: 58.036448194444446%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_4_24_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 61.297302222222214%; height: 5.385422222222222%; z-index: 7; left: 19.999982222222222%; top: 70.53646083333334%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_4_26_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 61.297302222222214%; height: 5.385422222222222%; z-index: 9; left: 19.999982222222222%; top: 83.03644444444444%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_4_28_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n\n\t\n\t\t\n\t\t\n\t\t<div class=\"problembullet pptimg calclh \" style=\"width: 9.6%; height: 6%; left: 9.44%; top: 45.2292%; z-index: 1000; line-height: 34px; font-size: 18px;\">A</div>\n\t\t\n\t\t\n\t\t<div class=\"problembullet pptimg calclh chosen\" style=\"width: 9.6%; height: 6%; left: 9.44%; top: 57.7292%; z-index: 1000; line-height: 34px; font-size: 18px;\">B</div>\n\t\t\n\t\t\n\t\t<div class=\"problembullet pptimg calclh \" style=\"width: 9.6%; height: 6%; left: 9.44%; top: 70.2292%; z-index: 1000; line-height: 34px; font-size: 18px;\">C</div>\n\t\t\n\t\t\n\t\t<div class=\"problembullet pptimg calclh \" style=\"width: 9.6%; height: 6%; left: 9.44%; top: 82.7292%; z-index: 1000; line-height: 34px; font-size: 18px;\">D</div>\n\t\t\n\t\n\n</div>",
+    "index": 3,
+    "optionLabels": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "optionUrls": [
+      "https://rain-public-qn.yuketang.cn/public/3745182/slide_4_22_20230307233549.png",
+      "https://rain-public-qn.yuketang.cn/public/3745182/slide_4_24_20230307233549.png",
+      "https://rain-public-qn.yuketang.cn/public/3745182/slide_4_26_20230307233549.png",
+      "https://rain-public-qn.yuketang.cn/public/3745182/slide_4_28_20230307233549.png"
+    ],
+    "rawText": "单选题   第3题   2分\nA\nB\nC\nD",
+    "stemUrl": "https://rain-public-qn.yuketang.cn/public/3745182/slide_4_8_20230307233549.png",
+    "typeText": "单选题 第3题 2分"
+  },
+  {
+    "answerImageUrls": [
+      "https://rain-public-qn.yuketang.cn/public/3745182/slide_5_37_20230307233549.png"
+    ],
+    "answerText": "正确答案： D\n\n答案解析:\n\nHF中氟离子易于氟化硼配位形成氟硼酸\n\n根；而其他卤化硼不会。\n\n4BF3 + 2Na2CO3 + 2H2O = 3Na[BF4] +\n\nNa[B(OH)4] + 2CO2",
+    "html": "<div class=\"problem_item MultipleChoice \" id=\"answersheet_link4\" style=\"height: 600px;\">\n\t\n\t\n\t\t<div class=\"problem_type_box \">\n\t\t\t<div class=\"graybg\"></div>\n\t\t\t<div class=\"bluebox\"></div>\n\t\t\t<div class=\"ptype\">\n\t\t\t\t\n\t\t\t\t\t<!-- 单选题 -->单选题\n\t\t\t\t\n\t\t\t\t&nbsp;&nbsp;<span><!-- 第题 -->第4题</span>\n\t\t\t\t&nbsp;&nbsp;<span><!-- 2分 -->2分</span>\n\t\t\t\t\n\t\t\t</div>\n\t\t</div>\n\t\n\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 80%; height: 9.7610675%; z-index: 4; left: 10%; top: 20.605587361111112%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_5_8_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 61.297302222222214%; height: 5.385422222222222%; z-index: 5; left: 19.999982222222222%; top: 45.536448194444446%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_5_22_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 61.297302222222214%; height: 5.385422222222222%; z-index: 7; left: 19.999982222222222%; top: 58.036448194444446%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_5_24_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 61.297302222222214%; height: 5.385422222222222%; z-index: 9; left: 19.999982222222222%; top: 70.53646083333334%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_5_26_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 67.92890755555557%; height: 5.385422222222222%; z-index: 11; left: 19.999982222222222%; top: 83.03646513888889%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_5_28_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n\n\t\n\t\t\n\t\t\n\t\t<div class=\"problembullet pptimg calclh \" style=\"width: 9.6%; height: 6%; left: 9.44%; top: 45.2292%; z-index: 1000; line-height: 34px; font-size: 18px;\">A</div>\n\t\t\n\t\t\n\t\t<div class=\"problembullet pptimg calclh \" style=\"width: 9.6%; height: 6%; left: 9.44%; top: 57.7292%; z-index: 1000; line-height: 34px; font-size: 18px;\">B</div>\n\t\t\n\t\t\n\t\t<div class=\"problembullet pptimg calclh \" style=\"width: 9.6%; height: 6%; left: 9.44%; top: 70.2292%; z-index: 1000; line-height: 34px; font-size: 18px;\">C</div>\n\t\t\n\t\t\n\t\t<div class=\"problembullet pptimg calclh chosen\" style=\"width: 9.6%; height: 6%; left: 9.44%; top: 82.7292%; z-index: 1000; line-height: 34px; font-size: 18px;\">D</div>\n\t\t\n\t\n\n</div>",
+    "index": 4,
+    "optionLabels": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "optionUrls": [
+      "https://rain-public-qn.yuketang.cn/public/3745182/slide_5_22_20230307233549.png",
+      "https://rain-public-qn.yuketang.cn/public/3745182/slide_5_24_20230307233549.png",
+      "https://rain-public-qn.yuketang.cn/public/3745182/slide_5_26_20230307233549.png",
+      "https://rain-public-qn.yuketang.cn/public/3745182/slide_5_28_20230307233549.png"
+    ],
+    "rawText": "单选题   第4题   2分\nA\nB\nC\nD",
+    "stemUrl": "https://rain-public-qn.yuketang.cn/public/3745182/slide_5_8_20230307233549.png",
+    "typeText": "单选题 第4题 2分"
+  },
+  {
+    "answerImageUrls": [
+      "https://rain-public-qn.yuketang.cn/public/3745182/slide_6_37_20230307233549.png"
+    ],
+    "answerText": "正确答案： C\n\n答案解析:\n\nHF中氟离子易于氟化硼配位形成氟硼酸\n\n根；而其他卤化硼不会。\n\nBCl3 + 2Na2CO3 + 2H2O = 3NaCl +\n\nNa[B(OH)4] + 2CO2",
+    "html": "<div class=\"problem_item MultipleChoice \" id=\"answersheet_link5\" style=\"height: 600px;\">\n\t\n\t\n\t\t<div class=\"problem_type_box \">\n\t\t\t<div class=\"graybg\"></div>\n\t\t\t<div class=\"bluebox\"></div>\n\t\t\t<div class=\"ptype\">\n\t\t\t\t\n\t\t\t\t\t<!-- 单选题 -->单选题\n\t\t\t\t\n\t\t\t\t&nbsp;&nbsp;<span><!-- 第题 -->第5题</span>\n\t\t\t\t&nbsp;&nbsp;<span><!-- 2分 -->2分</span>\n\t\t\t\t\n\t\t\t</div>\n\t\t</div>\n\t\n\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 80%; height: 9.7610675%; z-index: 4; left: 10%; top: 20.605587361111112%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_6_8_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 61.297302222222214%; height: 5.385422222222222%; z-index: 5; left: 19.999982222222222%; top: 45.536448194444446%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_6_22_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 61.297302222222214%; height: 5.385422222222222%; z-index: 7; left: 19.999982222222222%; top: 58.036448194444446%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_6_24_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 61.297302222222214%; height: 5.385422222222222%; z-index: 9; left: 19.999982222222222%; top: 70.53646083333334%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_6_26_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 67.92890755555557%; height: 5.385422222222222%; z-index: 11; left: 19.999982222222222%; top: 83.03646513888889%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_6_28_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n\n\t\n\t\t\n\t\t\n\t\t<div class=\"problembullet pptimg calclh \" style=\"width: 9.6%; height: 6%; left: 9.44%; top: 45.2292%; z-index: 1000; line-height: 34px; font-size: 18px;\">A</div>\n\t\t\n\t\t\n\t\t<div class=\"problembullet pptimg calclh \" style=\"width: 9.6%; height: 6%; left: 9.44%; top: 57.7292%; z-index: 1000; line-height: 34px; font-size: 18px;\">B</div>\n\t\t\n\t\t\n\t\t<div class=\"problembullet pptimg calclh chosen\" style=\"width: 9.6%; height: 6%; left: 9.44%; top: 70.2292%; z-index: 1000; line-height: 34px; font-size: 18px;\">C</div>\n\t\t\n\t\t\n\t\t<div class=\"problembullet pptimg calclh \" style=\"width: 9.6%; height: 6%; left: 9.44%; top: 82.7292%; z-index: 1000; line-height: 34px; font-size: 18px;\">D</div>\n\t\t\n\t\n\n</div>",
+    "index": 5,
+    "optionLabels": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "optionUrls": [
+      "https://rain-public-qn.yuketang.cn/public/3745182/slide_6_22_20230307233549.png",
+      "https://rain-public-qn.yuketang.cn/public/3745182/slide_6_24_20230307233549.png",
+      "https://rain-public-qn.yuketang.cn/public/3745182/slide_6_26_20230307233549.png",
+      "https://rain-public-qn.yuketang.cn/public/3745182/slide_6_28_20230307233549.png"
+    ],
+    "rawText": "单选题   第5题   2分\nA\nB\nC\nD",
+    "stemUrl": "https://rain-public-qn.yuketang.cn/public/3745182/slide_6_8_20230307233549.png",
+    "typeText": "单选题 第5题 2分"
+  },
+  {
+    "answerImageUrls": [],
+    "answerText": "正确答案： A",
+    "html": "<div class=\"problem_item MultipleChoice \" id=\"answersheet_link6\" style=\"height: 600px;\">\n\t\n\t\n\t\t<div class=\"problem_type_box \">\n\t\t\t<div class=\"graybg\"></div>\n\t\t\t<div class=\"bluebox\"></div>\n\t\t\t<div class=\"ptype\">\n\t\t\t\t\n\t\t\t\t\t<!-- 单选题 -->单选题\n\t\t\t\t\n\t\t\t\t&nbsp;&nbsp;<span><!-- 第题 -->第6题</span>\n\t\t\t\t&nbsp;&nbsp;<span><!-- 2分 -->2分</span>\n\t\t\t\t\n\t\t\t</div>\n\t\t</div>\n\t\n\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 80%; height: 9.7610675%; z-index: 2; left: 10%; top: 20.605587361111112%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_7_8_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 61.297302222222214%; height: 5.385422222222222%; z-index: 3; left: 19.999982222222222%; top: 45.536448194444446%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_7_22_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 61.297302222222214%; height: 5.385422222222222%; z-index: 5; left: 19.999982222222222%; top: 58.036448194444446%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_7_24_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 61.297302222222214%; height: 5.385422222222222%; z-index: 7; left: 19.999982222222222%; top: 70.53646083333334%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_7_26_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 61.297302222222214%; height: 5.385422222222222%; z-index: 9; left: 19.999982222222222%; top: 83.03644444444444%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_7_28_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n\n\t\n\t\t\n\t\t\n\t\t<div class=\"problembullet pptimg calclh chosen\" style=\"width: 9.6%; height: 6%; left: 9.44%; top: 45.2292%; z-index: 1000; line-height: 34px; font-size: 18px;\">A</div>\n\t\t\n\t\t\n\t\t<div class=\"problembullet pptimg calclh \" style=\"width: 9.6%; height: 6%; left: 9.44%; top: 57.7292%; z-index: 1000; line-height: 34px; font-size: 18px;\">B</div>\n\t\t\n\t\t\n\t\t<div class=\"problembullet pptimg calclh \" style=\"width: 9.6%; height: 6%; left: 9.44%; top: 70.2292%; z-index: 1000; line-height: 34px; font-size: 18px;\">C</div>\n\t\t\n\t\t\n\t\t<div class=\"problembullet pptimg calclh \" style=\"width: 9.6%; height: 6%; left: 9.44%; top: 82.7292%; z-index: 1000; line-height: 34px; font-size: 18px;\">D</div>\n\t\t\n\t\n\n</div>",
+    "index": 6,
+    "optionLabels": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "optionUrls": [
+      "https://rain-public-qn.yuketang.cn/public/3745182/slide_7_22_20230307233549.png",
+      "https://rain-public-qn.yuketang.cn/public/3745182/slide_7_24_20230307233549.png",
+      "https://rain-public-qn.yuketang.cn/public/3745182/slide_7_26_20230307233549.png",
+      "https://rain-public-qn.yuketang.cn/public/3745182/slide_7_28_20230307233549.png"
+    ],
+    "rawText": "单选题   第6题   2分\nA\nB\nC\nD",
+    "stemUrl": "https://rain-public-qn.yuketang.cn/public/3745182/slide_7_8_20230307233549.png",
+    "typeText": "单选题 第6题 2分"
+  },
+  {
+    "answerImageUrls": [],
+    "answerText": "正确答案： B",
+    "html": "<div class=\"problem_item MultipleChoice \" id=\"answersheet_link7\" style=\"height: 600px;\">\n\t\n\t\n\t\t<div class=\"problem_type_box \">\n\t\t\t<div class=\"graybg\"></div>\n\t\t\t<div class=\"bluebox\"></div>\n\t\t\t<div class=\"ptype\">\n\t\t\t\t\n\t\t\t\t\t<!-- 单选题 -->单选题\n\t\t\t\t\n\t\t\t\t&nbsp;&nbsp;<span><!-- 第题 -->第7题</span>\n\t\t\t\t&nbsp;&nbsp;<span><!-- 2分 -->2分</span>\n\t\t\t\t\n\t\t\t</div>\n\t\t</div>\n\t\n\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 80%; height: 9.7610675%; z-index: 2; left: 10%; top: 20.605587361111112%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_8_8_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 61.297302222222214%; height: 5.385422222222222%; z-index: 3; left: 19.999982222222222%; top: 45.536448194444446%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_8_22_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 61.297302222222214%; height: 5.385422222222222%; z-index: 5; left: 19.999982222222222%; top: 58.036448194444446%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_8_24_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 61.297302222222214%; height: 9.7610675%; z-index: 7; left: 19.999982222222222%; top: 68.34864291666666%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_8_26_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 61.297302222222214%; height: 5.385422222222222%; z-index: 9; left: 19.999982222222222%; top: 83.03644444444444%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_8_28_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n\n\t\n\t\t\n\t\t\n\t\t<div class=\"problembullet pptimg calclh \" style=\"width: 9.6%; height: 6%; left: 9.44%; top: 45.2292%; z-index: 1000; line-height: 34px; font-size: 18px;\">A</div>\n\t\t\n\t\t\n\t\t<div class=\"problembullet pptimg calclh chosen\" style=\"width: 9.6%; height: 6%; left: 9.44%; top: 57.7292%; z-index: 1000; line-height: 34px; font-size: 18px;\">B</div>\n\t\t\n\t\t\n\t\t<div class=\"problembullet pptimg calclh \" style=\"width: 9.6%; height: 6%; left: 9.44%; top: 70.2292%; z-index: 1000; line-height: 34px; font-size: 18px;\">C</div>\n\t\t\n\t\t\n\t\t<div class=\"problembullet pptimg calclh \" style=\"width: 9.6%; height: 6%; left: 9.44%; top: 82.7292%; z-index: 1000; line-height: 34px; font-size: 18px;\">D</div>\n\t\t\n\t\n\n</div>",
+    "index": 7,
+    "optionLabels": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "optionUrls": [
+      "https://rain-public-qn.yuketang.cn/public/3745182/slide_8_22_20230307233549.png",
+      "https://rain-public-qn.yuketang.cn/public/3745182/slide_8_24_20230307233549.png",
+      "https://rain-public-qn.yuketang.cn/public/3745182/slide_8_26_20230307233549.png",
+      "https://rain-public-qn.yuketang.cn/public/3745182/slide_8_28_20230307233549.png"
+    ],
+    "rawText": "单选题   第7题   2分\nA\nB\nC\nD",
+    "stemUrl": "https://rain-public-qn.yuketang.cn/public/3745182/slide_8_8_20230307233549.png",
+    "typeText": "单选题 第7题 2分"
+  },
+  {
+    "answerImageUrls": [
+      "https://rain-public-qn.yuketang.cn/public/3745182/slide_9_32_20230307233549.png"
+    ],
+    "answerText": "正确答案： D\n\n答案解析:\n\n本质原因。",
+    "html": "<div class=\"problem_item MultipleChoice \" id=\"answersheet_link8\" style=\"height: 600px;\">\n\t\n\t\n\t\t<div class=\"problem_type_box \">\n\t\t\t<div class=\"graybg\"></div>\n\t\t\t<div class=\"bluebox\"></div>\n\t\t\t<div class=\"ptype\">\n\t\t\t\t\n\t\t\t\t\t<!-- 单选题 -->单选题\n\t\t\t\t\n\t\t\t\t&nbsp;&nbsp;<span><!-- 第题 -->第8题</span>\n\t\t\t\t&nbsp;&nbsp;<span><!-- 2分 -->2分</span>\n\t\t\t\t\n\t\t\t</div>\n\t\t</div>\n\t\n\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 80%; height: 9.7610675%; z-index: 3; left: 10%; top: 20.605587361111112%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_9_8_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 61.297302222222214%; height: 5.385422222222222%; z-index: 4; left: 19.999982222222222%; top: 45.536448194444446%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_9_22_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 70.00002222222221%; height: 5.385422222222222%; z-index: 6; left: 19.999982222222222%; top: 58.03646083333334%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_9_24_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 61.297302222222214%; height: 5.385422222222222%; z-index: 8; left: 19.999982222222222%; top: 70.53646083333334%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_9_26_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 61.297302222222214%; height: 5.385422222222222%; z-index: 10; left: 19.999982222222222%; top: 83.03644444444444%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_9_28_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n\n\t\n\t\t\n\t\t\n\t\t<div class=\"problembullet pptimg calclh \" style=\"width: 9.6%; height: 6%; left: 9.44%; top: 45.2292%; z-index: 1000; line-height: 34px; font-size: 18px;\">A</div>\n\t\t\n\t\t\n\t\t<div class=\"problembullet pptimg calclh \" style=\"width: 9.6%; height: 6%; left: 9.44%; top: 57.7292%; z-index: 1000; line-height: 34px; font-size: 18px;\">B</div>\n\t\t\n\t\t\n\t\t<div class=\"problembullet pptimg calclh \" style=\"width: 9.6%; height: 6%; left: 9.44%; top: 70.2292%; z-index: 1000; line-height: 34px; font-size: 18px;\">C</div>\n\t\t\n\t\t\n\t\t<div class=\"problembullet pptimg calclh chosen\" style=\"width: 9.6%; height: 6%; left: 9.44%; top: 82.7292%; z-index: 1000; line-height: 34px; font-size: 18px;\">D</div>\n\t\t\n\t\n\n</div>",
+    "index": 8,
+    "optionLabels": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "optionUrls": [
+      "https://rain-public-qn.yuketang.cn/public/3745182/slide_9_22_20230307233549.png",
+      "https://rain-public-qn.yuketang.cn/public/3745182/slide_9_24_20230307233549.png",
+      "https://rain-public-qn.yuketang.cn/public/3745182/slide_9_26_20230307233549.png",
+      "https://rain-public-qn.yuketang.cn/public/3745182/slide_9_28_20230307233549.png"
+    ],
+    "rawText": "单选题   第8题   2分\nA\nB\nC\nD",
+    "stemUrl": "https://rain-public-qn.yuketang.cn/public/3745182/slide_9_8_20230307233549.png",
+    "typeText": "单选题 第8题 2分"
+  },
+  {
+    "answerImageUrls": [
+      "https://rain-public-qn.yuketang.cn/public/3745182/slide_10_32_20230307233549.png"
+    ],
+    "answerText": "正确答案： A\n\n答案解析:",
+    "html": "<div class=\"problem_item MultipleChoice \" id=\"answersheet_link9\" style=\"height: 600px;\">\n\t\n\t\n\t\t<div class=\"problem_type_box \">\n\t\t\t<div class=\"graybg\"></div>\n\t\t\t<div class=\"bluebox\"></div>\n\t\t\t<div class=\"ptype\">\n\t\t\t\t\n\t\t\t\t\t<!-- 单选题 -->单选题\n\t\t\t\t\n\t\t\t\t&nbsp;&nbsp;<span><!-- 第题 -->第9题</span>\n\t\t\t\t&nbsp;&nbsp;<span><!-- 2分 -->2分</span>\n\t\t\t\t\n\t\t\t</div>\n\t\t</div>\n\t\n\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 80%; height: 9.7610675%; z-index: 3; left: 10%; top: 20.605587361111112%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_10_8_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 61.297302222222214%; height: 5.385422222222222%; z-index: 4; left: 19.999982222222222%; top: 45.536448194444446%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_10_22_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 61.297302222222214%; height: 5.385422222222222%; z-index: 6; left: 19.999982222222222%; top: 58.036448194444446%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_10_24_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 61.297302222222214%; height: 5.385422222222222%; z-index: 8; left: 19.999982222222222%; top: 70.53646083333334%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_10_26_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 61.297302222222214%; height: 5.385422222222222%; z-index: 10; left: 19.999982222222222%; top: 83.03644444444444%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_10_28_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n\n\t\n\t\t\n\t\t\n\t\t<div class=\"problembullet pptimg calclh chosen\" style=\"width: 9.6%; height: 6%; left: 9.44%; top: 45.2292%; z-index: 1000; line-height: 34px; font-size: 18px;\">A</div>\n\t\t\n\t\t\n\t\t<div class=\"problembullet pptimg calclh \" style=\"width: 9.6%; height: 6%; left: 9.44%; top: 57.7292%; z-index: 1000; line-height: 34px; font-size: 18px;\">B</div>\n\t\t\n\t\t\n\t\t<div class=\"problembullet pptimg calclh \" style=\"width: 9.6%; height: 6%; left: 9.44%; top: 70.2292%; z-index: 1000; line-height: 34px; font-size: 18px;\">C</div>\n\t\t\n\t\t\n\t\t<div class=\"problembullet pptimg calclh \" style=\"width: 9.6%; height: 6%; left: 9.44%; top: 82.7292%; z-index: 1000; line-height: 34px; font-size: 18px;\">D</div>\n\t\t\n\t\n\n</div>",
+    "index": 9,
+    "optionLabels": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "optionUrls": [
+      "https://rain-public-qn.yuketang.cn/public/3745182/slide_10_22_20230307233549.png",
+      "https://rain-public-qn.yuketang.cn/public/3745182/slide_10_24_20230307233549.png",
+      "https://rain-public-qn.yuketang.cn/public/3745182/slide_10_26_20230307233549.png",
+      "https://rain-public-qn.yuketang.cn/public/3745182/slide_10_28_20230307233549.png"
+    ],
+    "rawText": "单选题   第9题   2分\nA\nB\nC\nD",
+    "stemUrl": "https://rain-public-qn.yuketang.cn/public/3745182/slide_10_8_20230307233549.png",
+    "typeText": "单选题 第9题 2分"
+  },
+  {
+    "answerImageUrls": [],
+    "answerText": "正确答案： C",
+    "html": "<div class=\"problem_item MultipleChoice \" id=\"answersheet_link10\" style=\"height: 600px;\">\n\t\n\t\n\t\t<div class=\"problem_type_box \">\n\t\t\t<div class=\"graybg\"></div>\n\t\t\t<div class=\"bluebox\"></div>\n\t\t\t<div class=\"ptype\">\n\t\t\t\t\n\t\t\t\t\t<!-- 单选题 -->单选题\n\t\t\t\t\n\t\t\t\t&nbsp;&nbsp;<span><!-- 第题 -->第10题</span>\n\t\t\t\t&nbsp;&nbsp;<span><!-- 2分 -->2分</span>\n\t\t\t\t\n\t\t\t</div>\n\t\t</div>\n\t\n\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 80%; height: 18.51236986111111%; z-index: 3; left: 10%; top: 16.229943194444445%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_11_8_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 61.297302222222214%; height: 5.385422222222222%; z-index: 4; left: 19.999982222222222%; top: 45.536448194444446%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_11_22_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 61.297302222222214%; height: 5.385422222222222%; z-index: 6; left: 19.999982222222222%; top: 58.036448194444446%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_11_24_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 61.297302222222214%; height: 5.385422222222222%; z-index: 8; left: 19.999982222222222%; top: 70.53646083333334%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_11_26_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 61.297302222222214%; height: 5.385422222222222%; z-index: 10; left: 19.999982222222222%; top: 83.03644444444444%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_11_28_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n\n\t\n\t\t\n\t\t\n\t\t<div class=\"problembullet pptimg calclh \" style=\"width: 9.6%; height: 6%; left: 9.44%; top: 45.2292%; z-index: 1000; line-height: 34px; font-size: 18px;\">A</div>\n\t\t\n\t\t\n\t\t<div class=\"problembullet pptimg calclh \" style=\"width: 9.6%; height: 6%; left: 9.44%; top: 57.7292%; z-index: 1000; line-height: 34px; font-size: 18px;\">B</div>\n\t\t\n\t\t\n\t\t<div class=\"problembullet pptimg calclh chosen\" style=\"width: 9.6%; height: 6%; left: 9.44%; top: 70.2292%; z-index: 1000; line-height: 34px; font-size: 18px;\">C</div>\n\t\t\n\t\t\n\t\t<div class=\"problembullet pptimg calclh \" style=\"width: 9.6%; height: 6%; left: 9.44%; top: 82.7292%; z-index: 1000; line-height: 34px; font-size: 18px;\">D</div>\n\t\t\n\t\n\n</div>",
+    "index": 10,
+    "optionLabels": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "optionUrls": [
+      "https://rain-public-qn.yuketang.cn/public/3745182/slide_11_22_20230307233549.png",
+      "https://rain-public-qn.yuketang.cn/public/3745182/slide_11_24_20230307233549.png",
+      "https://rain-public-qn.yuketang.cn/public/3745182/slide_11_26_20230307233549.png",
+      "https://rain-public-qn.yuketang.cn/public/3745182/slide_11_28_20230307233549.png"
+    ],
+    "rawText": "单选题   第10题   2分\nA\nB\nC\nD",
+    "stemUrl": "https://rain-public-qn.yuketang.cn/public/3745182/slide_11_8_20230307233549.png",
+    "typeText": "单选题 第10题 2分"
+  },
+  {
+    "answerImageUrls": [],
+    "answerText": "正确答案： D",
+    "html": "<div class=\"problem_item MultipleChoice \" id=\"answersheet_link11\" style=\"height: 600px;\">\n\t\n\t\n\t\t<div class=\"problem_type_box \">\n\t\t\t<div class=\"graybg\"></div>\n\t\t\t<div class=\"bluebox\"></div>\n\t\t\t<div class=\"ptype\">\n\t\t\t\t\n\t\t\t\t\t<!-- 单选题 -->单选题\n\t\t\t\t\n\t\t\t\t&nbsp;&nbsp;<span><!-- 第题 -->第11题</span>\n\t\t\t\t&nbsp;&nbsp;<span><!-- 2分 -->2分</span>\n\t\t\t\t\n\t\t\t</div>\n\t\t</div>\n\t\n\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 80%; height: 14.13672347222222%; z-index: 3; left: 10%; top: 18.417761111111112%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_12_8_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 80.00002222222221%; height: 5.385422222222222%; z-index: 4; left: 16.759457777777776%; top: 45.53646083333334%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_12_22_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 77.7778%; height: 5.385422222222222%; z-index: 6; left: 16.759457777777776%; top: 58.03646083333334%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_12_24_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 80.00002222222221%; height: 5.385422222222222%; z-index: 8; left: 16.759457777777776%; top: 70.53647222222223%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_12_26_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 74.58228888888888%; height: 14.13672347222222%; z-index: 10; left: 16.759457777777776%; top: 78.66080555555556%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_12_28_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n\n\t\n\t\t\n\t\t\n\t\t<div class=\"problembullet pptimg calclh \" style=\"width: 9.6%; height: 6%; left: 6.19948%; top: 45.2292%; z-index: 1000; line-height: 34px; font-size: 18px;\">A</div>\n\t\t\n\t\t\n\t\t<div class=\"problembullet pptimg calclh \" style=\"width: 9.6%; height: 6%; left: 6.19948%; top: 57.7292%; z-index: 1000; line-height: 34px; font-size: 18px;\">B</div>\n\t\t\n\t\t\n\t\t<div class=\"problembullet pptimg calclh \" style=\"width: 9.6%; height: 6%; left: 6.19948%; top: 70.2292%; z-index: 1000; line-height: 34px; font-size: 18px;\">C</div>\n\t\t\n\t\t\n\t\t<div class=\"problembullet pptimg calclh chosen\" style=\"width: 9.6%; height: 6%; left: 6.19948%; top: 82.7292%; z-index: 1000; line-height: 34px; font-size: 18px;\">D</div>\n\t\t\n\t\n\n</div>",
+    "index": 11,
+    "optionLabels": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "optionUrls": [
+      "https://rain-public-qn.yuketang.cn/public/3745182/slide_12_22_20230307233549.png",
+      "https://rain-public-qn.yuketang.cn/public/3745182/slide_12_24_20230307233549.png",
+      "https://rain-public-qn.yuketang.cn/public/3745182/slide_12_26_20230307233549.png",
+      "https://rain-public-qn.yuketang.cn/public/3745182/slide_12_28_20230307233549.png"
+    ],
+    "rawText": "单选题   第11题   2分\nA\nB\nC\nD",
+    "stemUrl": "https://rain-public-qn.yuketang.cn/public/3745182/slide_12_8_20230307233549.png",
+    "typeText": "单选题 第11题 2分"
+  },
+  {
+    "answerImageUrls": [
+      "https://rain-public-qn.yuketang.cn/public/3745182/slide_13_32_20230307233549.png"
+    ],
+    "answerText": "正确答案： B\n\n答案解析:\n\n惰性电子对效应，导致第6周期元素高\n\n价态有强氧化性，而碘离子有还原性。",
+    "html": "<div class=\"problem_item MultipleChoice \" id=\"answersheet_link12\" style=\"height: 600px;\">\n\t\n\t\n\t\t<div class=\"problem_type_box \">\n\t\t\t<div class=\"graybg\"></div>\n\t\t\t<div class=\"bluebox\"></div>\n\t\t\t<div class=\"ptype\">\n\t\t\t\t\n\t\t\t\t\t<!-- 单选题 -->单选题\n\t\t\t\t\n\t\t\t\t&nbsp;&nbsp;<span><!-- 第题 -->第12题</span>\n\t\t\t\t&nbsp;&nbsp;<span><!-- 2分 -->2分</span>\n\t\t\t\t\n\t\t\t</div>\n\t\t</div>\n\t\n\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 84.37975555555556%; height: 5.385422222222222%; z-index: 3; left: 9.999982222222222%; top: 22.793416666666666%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_13_8_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 61.297302222222214%; height: 5.385422222222222%; z-index: 4; left: 19.999982222222222%; top: 45.536448194444446%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_13_22_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 61.297302222222214%; height: 5.385422222222222%; z-index: 6; left: 19.999982222222222%; top: 58.036448194444446%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_13_24_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 61.297302222222214%; height: 5.385422222222222%; z-index: 8; left: 19.999982222222222%; top: 70.53646083333334%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_13_26_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n    \n\t\t\t<div class=\"pptimg\" style=\"width: 61.297302222222214%; height: 5.385422222222222%; z-index: 10; left: 19.999982222222222%; top: 83.03644444444444%; background: url(https://rain-public-qn.yuketang.cn/public/3745182/slide_13_28_20230307233549.png) 0 center no-repeat; background-size: 100% ;transform: rotate(0deg);-webkit-transform: rotate(0deg);\"></div>\n\t\t\n\t\n\t\n\n\t\n\t\t\n\t\t\n\t\t<div class=\"problembullet pptimg calclh \" style=\"width: 9.6%; height: 6%; left: 9.44%; top: 45.2292%; z-index: 1000; line-height: 34px; font-size: 18px;\">A</div>\n\t\t\n\t\t\n\t\t<div class=\"problembullet pptimg calclh chosen\" style=\"width: 9.6%; height: 6%; left: 9.44%; top: 57.7292%; z-index: 1000; line-height: 34px; font-size: 18px;\">B</div>\n\t\t\n\t\t\n\t\t<div class=\"problembullet pptimg calclh \" style=\"width: 9.6%; height: 6%; left: 9.44%; top: 70.2292%; z-index: 1000; line-height: 34px; font-size: 18px;\">C</div>\n\t\t\n\t\t\n\t\t<div class=\"problembullet pptimg calclh \" style=\"width: 9.6%; height: 6%; left: 9.44%; top: 82.7292%; z-index: 1000; line-height: 34px; font-size: 18px;\">D</div>\n\t\t\n\t\n\n</div>",
+    "index": 12,
+    "optionLabels": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "optionUrls": [
+      "https://rain-public-qn.yuketang.cn/public/3745182/slide_13_22_20230307233549.png",
+      "https://rain-public-qn.yuketang.cn/public/3745182/slide_13_24_20230307233549.png",
+      "https://rain-public-qn.yuketang.cn/public/3745182/slide_13_26_20230307233549.png",
+      "https://rain-public-qn.yuketang.cn/public/3745182/slide_13_28_20230307233549.png"
+    ],
+    "rawText": "单选题   第12题   2分\nA\nB\nC\nD",
+    "stemUrl": "https://rain-public-qn.yuketang.cn/public/3745182/slide_13_8_20230307233549.png",
+    "typeText": "单选题 第12题 2分"
+  }
+]

@@ -1,0 +1,1958 @@
+{
+  "summary": {
+    "questionCount": 177,
+    "uniqueStemImageCount": 163,
+    "exactStemDuplicateGroups": 14,
+    "redundantStemCopies": 14,
+    "exactFullDuplicateGroups": 10,
+    "redundantFullQuestionCopies": 10,
+    "exactTextDuplicateGroups": 38,
+    "nearDuplicatePairs": 10,
+    "confirmedNearFullDuplicatePairs": 6,
+    "likelyFullDuplicatePairs": 16,
+    "redundantLikelyFullDuplicateCopies": 16,
+    "estimatedUniqueQuestions": 161,
+    "sameStemDifferentContentPairs": 4,
+    "nearTextPairsNeedingReview": 4,
+    "nearDuplicateThreshold": 0.9
+  },
+  "exactStemGroups": [
+    {
+      "reason": "stem_image_sha256",
+      "count": 2,
+      "title": "Na2 S206 的名称是",
+      "questions": [
+        {
+          "id": "4000424-09",
+          "quizId": "4000424",
+          "examTitle": "第16章 氧族元素 作业(1)",
+          "number": 9,
+          "type": "单选题",
+          "answer": "C",
+          "stemImage": "4000424/images/q09_stem.png"
+        },
+        {
+          "id": "3180026-15",
+          "quizId": "3180026",
+          "examTitle": "第16章 氧族元素 练习题(1)",
+          "number": 15,
+          "type": "单选题",
+          "answer": "C",
+          "stemImage": "3180026/images/q15_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "stem_image_sha256",
+      "count": 2,
+      "title": "俗称石膏的是",
+      "questions": [
+        {
+          "id": "4000424-10",
+          "quizId": "4000424",
+          "examTitle": "第16章 氧族元素 作业(1)",
+          "number": 10,
+          "type": "单选题",
+          "answer": "C",
+          "stemImage": "4000424/images/q10_stem.png"
+        },
+        {
+          "id": "3180026-16",
+          "quizId": "3180026",
+          "examTitle": "第16章 氧族元素 练习题(1)",
+          "number": 16,
+          "type": "单选题",
+          "answer": "C",
+          "stemImage": "3180026/images/q16_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "stem_image_sha256",
+      "count": 2,
+      "title": "俗称保险粉的是",
+      "questions": [
+        {
+          "id": "4000424-11",
+          "quizId": "4000424",
+          "examTitle": "第16章 氧族元素 作业(1)",
+          "number": 11,
+          "type": "单选题",
+          "answer": "D",
+          "stemImage": "4000424/images/q11_stem.png"
+        },
+        {
+          "id": "3180026-17",
+          "quizId": "3180026",
+          "examTitle": "第16章 氧族元素 练习题(1)",
+          "number": 17,
+          "type": "单选题",
+          "answer": "D",
+          "stemImage": "3180026/images/q17_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "stem_image_sha256",
+      "count": 2,
+      "title": "大苏打与盐酸反应",
+      "questions": [
+        {
+          "id": "4000424-12",
+          "quizId": "4000424",
+          "examTitle": "第16章 氧族元素 作业(1)",
+          "number": 12,
+          "type": "单选题",
+          "answer": "A",
+          "stemImage": "4000424/images/q12_stem.png"
+        },
+        {
+          "id": "3180026-18",
+          "quizId": "3180026",
+          "examTitle": "第16章 氧族元素 练习题(1)",
+          "number": 18,
+          "type": "单选题",
+          "answer": "A",
+          "stemImage": "3180026/images/q18_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "stem_image_sha256",
+      "count": 2,
+      "title": "下列酸中为一元酸的是",
+      "questions": [
+        {
+          "id": "4000418-05",
+          "quizId": "4000418",
+          "examTitle": "第15章 氮族元素 作业(1)",
+          "number": 5,
+          "type": "单选题",
+          "answer": "B",
+          "stemImage": "4000418/images/q05_stem.png"
+        },
+        {
+          "id": "3180025-10",
+          "quizId": "3180025",
+          "examTitle": "第15章 氮族元素 练习题(1)",
+          "number": 10,
+          "type": "单选题",
+          "answer": "B",
+          "stemImage": "3180025/images/q10_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "stem_image_sha256",
+      "count": 2,
+      "title": "与硝酸银溶液作用能观察到白色沉淀的是",
+      "questions": [
+        {
+          "id": "4000418-06",
+          "quizId": "4000418",
+          "examTitle": "第15章 氮族元素 作业(1)",
+          "number": 6,
+          "type": "单选题",
+          "answer": "A",
+          "stemImage": "4000418/images/q06_stem.png"
+        },
+        {
+          "id": "3180025-15",
+          "quizId": "3180025",
+          "examTitle": "第15章 氮族元素 练习题(1)",
+          "number": 15,
+          "type": "单选题",
+          "answer": "A",
+          "stemImage": "3180025/images/q15_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "stem_image_sha256",
+      "count": 2,
+      "title": "三氯化氮和五氯化磷的水解产物分别是",
+      "questions": [
+        {
+          "id": "4000418-07",
+          "quizId": "4000418",
+          "examTitle": "第15章 氮族元素 作业(1)",
+          "number": 7,
+          "type": "单选题",
+          "answer": "A",
+          "stemImage": "4000418/images/q07_stem.png"
+        },
+        {
+          "id": "3180025-16",
+          "quizId": "3180025",
+          "examTitle": "第15章 氮族元素 练习题(1)",
+          "number": 16,
+          "type": "单选题",
+          "answer": "A",
+          "stemImage": "3180025/images/q16_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "stem_image_sha256",
+      "count": 2,
+      "title": "下列物质是黄色的是",
+      "questions": [
+        {
+          "id": "4000418-08",
+          "quizId": "4000418",
+          "examTitle": "第15章 氮族元素 作业(1)",
+          "number": 8,
+          "type": "多选题",
+          "answer": "ADE",
+          "stemImage": "4000418/images/q08_stem.png"
+        },
+        {
+          "id": "3180025-19",
+          "quizId": "3180025",
+          "examTitle": "第15章 氮族元素 练习题(1)",
+          "number": 19,
+          "type": "多选题",
+          "answer": "ADE",
+          "stemImage": "3180025/images/q19_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "stem_image_sha256",
+      "count": 2,
+      "title": "下列配制溶液的方法错误的是",
+      "questions": [
+        {
+          "id": "4000417-02",
+          "quizId": "4000417",
+          "examTitle": "第14章 碳族元素 作业",
+          "number": 2,
+          "type": "单选题",
+          "answer": "D",
+          "stemImage": "4000417/images/q02_stem.png"
+        },
+        {
+          "id": "3180024-13",
+          "quizId": "3180024",
+          "examTitle": "第14章 碳族元素 练习题(1)",
+          "number": 13,
+          "type": "单选题",
+          "answer": "D",
+          "stemImage": "3180024/images/q13_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "stem_image_sha256",
+      "count": 2,
+      "title": "下列氯化物中最不稳定的是",
+      "questions": [
+        {
+          "id": "4000417-03",
+          "quizId": "4000417",
+          "examTitle": "第14章 碳族元素 作业",
+          "number": 3,
+          "type": "单选题",
+          "answer": "A",
+          "stemImage": "4000417/images/q03_stem.png"
+        },
+        {
+          "id": "3180024-14",
+          "quizId": "3180024",
+          "examTitle": "第14章 碳族元素 练习题(1)",
+          "number": 14,
+          "type": "单选题",
+          "answer": "A",
+          "stemImage": "3180024/images/q14_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "stem_image_sha256",
+      "count": 2,
+      "title": "下列试剂不能鉴别二氯化锡和四氯化锡溶液的是",
+      "questions": [
+        {
+          "id": "4000417-04",
+          "quizId": "4000417",
+          "examTitle": "第14章 碳族元素 作业",
+          "number": 4,
+          "type": "单选题",
+          "answer": "C",
+          "stemImage": "4000417/images/q04_stem.png"
+        },
+        {
+          "id": "3180024-15",
+          "quizId": "3180024",
+          "examTitle": "第14章 碳族元素 练习题(1)",
+          "number": 15,
+          "type": "单选题",
+          "answer": "C",
+          "stemImage": "3180024/images/q15_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "stem_image_sha256",
+      "count": 2,
+      "title": "B2H6 中的 B 采取的杂化方式为",
+      "questions": [
+        {
+          "id": "4000415-01",
+          "quizId": "4000415",
+          "examTitle": "第13章 硼族元素 作业 B",
+          "number": 1,
+          "type": "单选题",
+          "answer": "C",
+          "stemImage": "4000415/images/q01_stem.png"
+        },
+        {
+          "id": "3180023-01",
+          "quizId": "3180023",
+          "examTitle": "第13章 硼族元素 练习题(1)",
+          "number": 1,
+          "type": "单选题",
+          "answer": "C",
+          "stemImage": "3180023/images/q01_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "stem_image_sha256",
+      "count": 2,
+      "title": "下列物质中水解并能放出氢气的是",
+      "questions": [
+        {
+          "id": "4000415-02",
+          "quizId": "4000415",
+          "examTitle": "第13章 硼族元素 作业 B",
+          "number": 2,
+          "type": "单选题",
+          "answer": "C",
+          "stemImage": "4000415/images/q02_stem.png"
+        },
+        {
+          "id": "3180023-02",
+          "quizId": "3180023",
+          "examTitle": "第13章 硼族元素 练习题(1)",
+          "number": 2,
+          "type": "单选题",
+          "answer": "C",
+          "stemImage": "3180023/images/q02_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "stem_image_sha256",
+      "count": 2,
+      "title": "关于硼化合物的下列说法中正确的是",
+      "questions": [
+        {
+          "id": "4000415-07",
+          "quizId": "4000415",
+          "examTitle": "第13章 硼族元素 作业 B",
+          "number": 7,
+          "type": "单选题",
+          "answer": "B",
+          "stemImage": "4000415/images/q07_stem.png"
+        },
+        {
+          "id": "3180023-07",
+          "quizId": "3180023",
+          "examTitle": "第13章 硼族元素 练习题(1)",
+          "number": 7,
+          "type": "单选题",
+          "answer": "B",
+          "stemImage": "3180023/images/q07_stem.png"
+        }
+      ]
+    }
+  ],
+  "exactFullGroups": [
+    {
+      "reason": "stem_options_and_answer",
+      "count": 2,
+      "title": "Na2 S206 的名称是",
+      "questions": [
+        {
+          "id": "4000424-09",
+          "quizId": "4000424",
+          "examTitle": "第16章 氧族元素 作业(1)",
+          "number": 9,
+          "type": "单选题",
+          "answer": "C",
+          "stemImage": "4000424/images/q09_stem.png"
+        },
+        {
+          "id": "3180026-15",
+          "quizId": "3180026",
+          "examTitle": "第16章 氧族元素 练习题(1)",
+          "number": 15,
+          "type": "单选题",
+          "answer": "C",
+          "stemImage": "3180026/images/q15_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "stem_options_and_answer",
+      "count": 2,
+      "title": "俗称石膏的是",
+      "questions": [
+        {
+          "id": "4000424-10",
+          "quizId": "4000424",
+          "examTitle": "第16章 氧族元素 作业(1)",
+          "number": 10,
+          "type": "单选题",
+          "answer": "C",
+          "stemImage": "4000424/images/q10_stem.png"
+        },
+        {
+          "id": "3180026-16",
+          "quizId": "3180026",
+          "examTitle": "第16章 氧族元素 练习题(1)",
+          "number": 16,
+          "type": "单选题",
+          "answer": "C",
+          "stemImage": "3180026/images/q16_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "stem_options_and_answer",
+      "count": 2,
+      "title": "俗称保险粉的是",
+      "questions": [
+        {
+          "id": "4000424-11",
+          "quizId": "4000424",
+          "examTitle": "第16章 氧族元素 作业(1)",
+          "number": 11,
+          "type": "单选题",
+          "answer": "D",
+          "stemImage": "4000424/images/q11_stem.png"
+        },
+        {
+          "id": "3180026-17",
+          "quizId": "3180026",
+          "examTitle": "第16章 氧族元素 练习题(1)",
+          "number": 17,
+          "type": "单选题",
+          "answer": "D",
+          "stemImage": "3180026/images/q17_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "stem_options_and_answer",
+      "count": 2,
+      "title": "大苏打与盐酸反应",
+      "questions": [
+        {
+          "id": "4000424-12",
+          "quizId": "4000424",
+          "examTitle": "第16章 氧族元素 作业(1)",
+          "number": 12,
+          "type": "单选题",
+          "answer": "A",
+          "stemImage": "4000424/images/q12_stem.png"
+        },
+        {
+          "id": "3180026-18",
+          "quizId": "3180026",
+          "examTitle": "第16章 氧族元素 练习题(1)",
+          "number": 18,
+          "type": "单选题",
+          "answer": "A",
+          "stemImage": "3180026/images/q18_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "stem_options_and_answer",
+      "count": 2,
+      "title": "下列酸中为一元酸的是",
+      "questions": [
+        {
+          "id": "4000418-05",
+          "quizId": "4000418",
+          "examTitle": "第15章 氮族元素 作业(1)",
+          "number": 5,
+          "type": "单选题",
+          "answer": "B",
+          "stemImage": "4000418/images/q05_stem.png"
+        },
+        {
+          "id": "3180025-10",
+          "quizId": "3180025",
+          "examTitle": "第15章 氮族元素 练习题(1)",
+          "number": 10,
+          "type": "单选题",
+          "answer": "B",
+          "stemImage": "3180025/images/q10_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "stem_options_and_answer",
+      "count": 2,
+      "title": "下列物质是黄色的是",
+      "questions": [
+        {
+          "id": "4000418-08",
+          "quizId": "4000418",
+          "examTitle": "第15章 氮族元素 作业(1)",
+          "number": 8,
+          "type": "多选题",
+          "answer": "ADE",
+          "stemImage": "4000418/images/q08_stem.png"
+        },
+        {
+          "id": "3180025-19",
+          "quizId": "3180025",
+          "examTitle": "第15章 氮族元素 练习题(1)",
+          "number": 19,
+          "type": "多选题",
+          "answer": "ADE",
+          "stemImage": "3180025/images/q19_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "stem_options_and_answer",
+      "count": 2,
+      "title": "下列氯化物中最不稳定的是",
+      "questions": [
+        {
+          "id": "4000417-03",
+          "quizId": "4000417",
+          "examTitle": "第14章 碳族元素 作业",
+          "number": 3,
+          "type": "单选题",
+          "answer": "A",
+          "stemImage": "4000417/images/q03_stem.png"
+        },
+        {
+          "id": "3180024-14",
+          "quizId": "3180024",
+          "examTitle": "第14章 碳族元素 练习题(1)",
+          "number": 14,
+          "type": "单选题",
+          "answer": "A",
+          "stemImage": "3180024/images/q14_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "stem_options_and_answer",
+      "count": 2,
+      "title": "下列试剂不能鉴别二氯化锡和四氯化锡溶液的是",
+      "questions": [
+        {
+          "id": "4000417-04",
+          "quizId": "4000417",
+          "examTitle": "第14章 碳族元素 作业",
+          "number": 4,
+          "type": "单选题",
+          "answer": "C",
+          "stemImage": "4000417/images/q04_stem.png"
+        },
+        {
+          "id": "3180024-15",
+          "quizId": "3180024",
+          "examTitle": "第14章 碳族元素 练习题(1)",
+          "number": 15,
+          "type": "单选题",
+          "answer": "C",
+          "stemImage": "3180024/images/q15_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "stem_options_and_answer",
+      "count": 2,
+      "title": "B2H6 中的 B 采取的杂化方式为",
+      "questions": [
+        {
+          "id": "4000415-01",
+          "quizId": "4000415",
+          "examTitle": "第13章 硼族元素 作业 B",
+          "number": 1,
+          "type": "单选题",
+          "answer": "C",
+          "stemImage": "4000415/images/q01_stem.png"
+        },
+        {
+          "id": "3180023-01",
+          "quizId": "3180023",
+          "examTitle": "第13章 硼族元素 练习题(1)",
+          "number": 1,
+          "type": "单选题",
+          "answer": "C",
+          "stemImage": "3180023/images/q01_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "stem_options_and_answer",
+      "count": 2,
+      "title": "下列物质中水解并能放出氢气的是",
+      "questions": [
+        {
+          "id": "4000415-02",
+          "quizId": "4000415",
+          "examTitle": "第13章 硼族元素 作业 B",
+          "number": 2,
+          "type": "单选题",
+          "answer": "C",
+          "stemImage": "4000415/images/q02_stem.png"
+        },
+        {
+          "id": "3180023-02",
+          "quizId": "3180023",
+          "examTitle": "第13章 硼族元素 练习题(1)",
+          "number": 2,
+          "type": "单选题",
+          "answer": "C",
+          "stemImage": "3180023/images/q02_stem.png"
+        }
+      ]
+    }
+  ],
+  "exactTextGroups": [
+    {
+      "reason": "normalized_ocr_text",
+      "count": 4,
+      "title": "下列递变规律中， 错误的是",
+      "questions": [
+        {
+          "id": "4000425-02",
+          "quizId": "4000425",
+          "examTitle": "第17章 卤素 作业(1)",
+          "number": 2,
+          "type": "多选题",
+          "answer": "ACE",
+          "stemImage": "4000425/images/q02_stem.png"
+        },
+        {
+          "id": "4000425-08",
+          "quizId": "4000425",
+          "examTitle": "第17章 卤素 作业(1)",
+          "number": 8,
+          "type": "单选题",
+          "answer": "A",
+          "stemImage": "4000425/images/q08_stem.png"
+        },
+        {
+          "id": "3180027-06",
+          "quizId": "3180027",
+          "examTitle": "第17章 卤素 练习题(1)",
+          "number": 6,
+          "type": "多选题",
+          "answer": "ACE",
+          "stemImage": "3180027/images/q06_stem.png"
+        },
+        {
+          "id": "3180027-14",
+          "quizId": "3180027",
+          "examTitle": "第17章 卤素 练习题(1)",
+          "number": 14,
+          "type": "单选题",
+          "answer": "A",
+          "stemImage": "3180027/images/q14_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "normalized_ocr_text",
+      "count": 2,
+      "title": "实验室中制备 HI 时， 应该",
+      "questions": [
+        {
+          "id": "4000425-04",
+          "quizId": "4000425",
+          "examTitle": "第17章 卤素 作业(1)",
+          "number": 4,
+          "type": "单选题",
+          "answer": "B",
+          "stemImage": "4000425/images/q04_stem.png"
+        },
+        {
+          "id": "3180027-08",
+          "quizId": "3180027",
+          "examTitle": "第17章 卤素 练习题(1)",
+          "number": 8,
+          "type": "单选题",
+          "answer": "B",
+          "stemImage": "3180027/images/q08_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "normalized_ocr_text",
+      "count": 2,
+      "title": "对于氟离子浓度严重超标的生活用水， 欲降低氟离子浓度， 可采取的措施为",
+      "questions": [
+        {
+          "id": "4000425-05",
+          "quizId": "4000425",
+          "examTitle": "第17章 卤素 作业(1)",
+          "number": 5,
+          "type": "单选题",
+          "answer": "B",
+          "stemImage": "4000425/images/q05_stem.png"
+        },
+        {
+          "id": "3180027-09",
+          "quizId": "3180027",
+          "examTitle": "第17章 卤素 练习题(1)",
+          "number": 9,
+          "type": "单选题",
+          "answer": "B",
+          "stemImage": "3180027/images/q09_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "normalized_ocr_text",
+      "count": 2,
+      "title": "下列化合物中， 水解产物既有酸有有碱的是",
+      "questions": [
+        {
+          "id": "4000425-06",
+          "quizId": "4000425",
+          "examTitle": "第17章 卤素 作业(1)",
+          "number": 6,
+          "type": "单选题",
+          "answer": "C",
+          "stemImage": "4000425/images/q06_stem.png"
+        },
+        {
+          "id": "3180027-10",
+          "quizId": "3180027",
+          "examTitle": "第17章 卤素 练习题(1)",
+          "number": 10,
+          "type": "单选题",
+          "answer": "C",
+          "stemImage": "3180027/images/q10_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "normalized_ocr_text",
+      "count": 2,
+      "title": "下列各组硫化物中， 颜色基本上相同的是",
+      "questions": [
+        {
+          "id": "4000424-01",
+          "quizId": "4000424",
+          "examTitle": "第16章 氧族元素 作业(1)",
+          "number": 1,
+          "type": "单选题",
+          "answer": "D",
+          "stemImage": "4000424/images/q01_stem.png"
+        },
+        {
+          "id": "3180026-04",
+          "quizId": "3180026",
+          "examTitle": "第16章 氧族元素 练习题(1)",
+          "number": 4,
+          "type": "单选题",
+          "answer": "D",
+          "stemImage": "3180026/images/q04_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "normalized_ocr_text",
+      "count": 2,
+      "title": "下列各组硫化物中， 颜色基本相同的是",
+      "questions": [
+        {
+          "id": "4000424-02",
+          "quizId": "4000424",
+          "examTitle": "第16章 氧族元素 作业(1)",
+          "number": 2,
+          "type": "单选题",
+          "answer": "B",
+          "stemImage": "4000424/images/q02_stem.png"
+        },
+        {
+          "id": "3180026-05",
+          "quizId": "3180026",
+          "examTitle": "第16章 氧族元素 练习题(1)",
+          "number": 5,
+          "type": "单选题",
+          "answer": "B",
+          "stemImage": "3180026/images/q05_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "normalized_ocr_text",
+      "count": 2,
+      "title": "下列硫化物中， 既能溶于硫化钠溶液又能溶于过硫化钠溶液的是",
+      "questions": [
+        {
+          "id": "4000424-03",
+          "quizId": "4000424",
+          "examTitle": "第16章 氧族元素 作业(1)",
+          "number": 3,
+          "type": "单选题",
+          "answer": "B",
+          "stemImage": "4000424/images/q03_stem.png"
+        },
+        {
+          "id": "3180026-06",
+          "quizId": "3180026",
+          "examTitle": "第16章 氧族元素 练习题(1)",
+          "number": 6,
+          "type": "单选题",
+          "answer": "B",
+          "stemImage": "3180026/images/q06_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "normalized_ocr_text",
+      "count": 2,
+      "title": "下列硫化物中， 溶于硫化钠溶液但不溶于 Na0H 溶液的是",
+      "questions": [
+        {
+          "id": "4000424-04",
+          "quizId": "4000424",
+          "examTitle": "第16章 氧族元素 作业(1)",
+          "number": 4,
+          "type": "单选题",
+          "answer": "A",
+          "stemImage": "4000424/images/q04_stem.png"
+        },
+        {
+          "id": "3180026-07",
+          "quizId": "3180026",
+          "examTitle": "第16章 氧族元素 练习题(1)",
+          "number": 7,
+          "type": "单选题",
+          "answer": "A",
+          "stemImage": "3180026/images/q07_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "normalized_ocr_text",
+      "count": 2,
+      "title": "下列硫化物中， 不溶于硫化钠溶液的是",
+      "questions": [
+        {
+          "id": "4000424-05",
+          "quizId": "4000424",
+          "examTitle": "第16章 氧族元素 作业(1)",
+          "number": 5,
+          "type": "单选题",
+          "answer": "B",
+          "stemImage": "4000424/images/q05_stem.png"
+        },
+        {
+          "id": "3180026-08",
+          "quizId": "3180026",
+          "examTitle": "第16章 氧族元素 练习题(1)",
+          "number": 8,
+          "type": "单选题",
+          "answer": "B",
+          "stemImage": "3180026/images/q08_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "normalized_ocr_text",
+      "count": 2,
+      "title": "下列各组硫化物中， 难溶于稀盐酸但可溶于浓盐酸的是",
+      "questions": [
+        {
+          "id": "4000424-06",
+          "quizId": "4000424",
+          "examTitle": "第16章 氧族元素 作业(1)",
+          "number": 6,
+          "type": "单选题",
+          "answer": "D",
+          "stemImage": "4000424/images/q06_stem.png"
+        },
+        {
+          "id": "3180026-09",
+          "quizId": "3180026",
+          "examTitle": "第16章 氧族元素 练习题(1)",
+          "number": 9,
+          "type": "单选题",
+          "answer": "D",
+          "stemImage": "3180026/images/q09_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "normalized_ocr_text",
+      "count": 2,
+      "title": "某未知液中含有硫酸钾或亚硫酸钾， 下列试剂中能鉴另刂它们的是",
+      "questions": [
+        {
+          "id": "4000424-07",
+          "quizId": "4000424",
+          "examTitle": "第16章 氧族元素 作业(1)",
+          "number": 7,
+          "type": "单选题",
+          "answer": "D",
+          "stemImage": "4000424/images/q07_stem.png"
+        },
+        {
+          "id": "3180026-12",
+          "quizId": "3180026",
+          "examTitle": "第16章 氧族元素 练习题(1)",
+          "number": 12,
+          "type": "单选题",
+          "answer": "D",
+          "stemImage": "3180026/images/q12_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "normalized_ocr_text",
+      "count": 2,
+      "title": "分别向下列四种溶液中滴加 1 ～ 2 滴 0 彐 mol / L 的硝酸银溶液， 充分振荡后， 既无气体放出， 又无沉淀析出的是",
+      "questions": [
+        {
+          "id": "4000424-08",
+          "quizId": "4000424",
+          "examTitle": "第16章 氧族元素 作业(1)",
+          "number": 8,
+          "type": "单选题",
+          "answer": "B",
+          "stemImage": "4000424/images/q08_stem.png"
+        },
+        {
+          "id": "3180026-14",
+          "quizId": "3180026",
+          "examTitle": "第16章 氧族元素 练习题(1)",
+          "number": 14,
+          "type": "单选题",
+          "answer": "B",
+          "stemImage": "3180026/images/q14_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "normalized_ocr_text",
+      "count": 2,
+      "title": "Na2 S206 的名称是",
+      "questions": [
+        {
+          "id": "4000424-09",
+          "quizId": "4000424",
+          "examTitle": "第16章 氧族元素 作业(1)",
+          "number": 9,
+          "type": "单选题",
+          "answer": "C",
+          "stemImage": "4000424/images/q09_stem.png"
+        },
+        {
+          "id": "3180026-15",
+          "quizId": "3180026",
+          "examTitle": "第16章 氧族元素 练习题(1)",
+          "number": 15,
+          "type": "单选题",
+          "answer": "C",
+          "stemImage": "3180026/images/q15_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "normalized_ocr_text",
+      "count": 2,
+      "title": "俗称石膏的是",
+      "questions": [
+        {
+          "id": "4000424-10",
+          "quizId": "4000424",
+          "examTitle": "第16章 氧族元素 作业(1)",
+          "number": 10,
+          "type": "单选题",
+          "answer": "C",
+          "stemImage": "4000424/images/q10_stem.png"
+        },
+        {
+          "id": "3180026-16",
+          "quizId": "3180026",
+          "examTitle": "第16章 氧族元素 练习题(1)",
+          "number": 16,
+          "type": "单选题",
+          "answer": "C",
+          "stemImage": "3180026/images/q16_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "normalized_ocr_text",
+      "count": 2,
+      "title": "俗称保险粉的是",
+      "questions": [
+        {
+          "id": "4000424-11",
+          "quizId": "4000424",
+          "examTitle": "第16章 氧族元素 作业(1)",
+          "number": 11,
+          "type": "单选题",
+          "answer": "D",
+          "stemImage": "4000424/images/q11_stem.png"
+        },
+        {
+          "id": "3180026-17",
+          "quizId": "3180026",
+          "examTitle": "第16章 氧族元素 练习题(1)",
+          "number": 17,
+          "type": "单选题",
+          "answer": "D",
+          "stemImage": "3180026/images/q17_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "normalized_ocr_text",
+      "count": 2,
+      "title": "大苏打与盐酸反应",
+      "questions": [
+        {
+          "id": "4000424-12",
+          "quizId": "4000424",
+          "examTitle": "第16章 氧族元素 作业(1)",
+          "number": 12,
+          "type": "单选题",
+          "answer": "A",
+          "stemImage": "4000424/images/q12_stem.png"
+        },
+        {
+          "id": "3180026-18",
+          "quizId": "3180026",
+          "examTitle": "第16章 氧族元素 练习题(1)",
+          "number": 18,
+          "type": "单选题",
+          "answer": "A",
+          "stemImage": "3180026/images/q18_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "normalized_ocr_text",
+      "count": 2,
+      "title": "某酸性溶液中含有 cu2 + zn2+， Ag + 三种离子， 试将其分离 （需用到硫的化合物）， 请写清操作与反应方程式。",
+      "questions": [
+        {
+          "id": "4000424-14",
+          "quizId": "4000424",
+          "examTitle": "第16章 氧族元素 作业(1)",
+          "number": 14,
+          "type": "主观题",
+          "answer": "",
+          "stemImage": "4000424/images/q14_stem.png"
+        },
+        {
+          "id": "3180026-21",
+          "quizId": "3180026",
+          "examTitle": "第16章 氧族元素 练习题(1)",
+          "number": 21,
+          "type": "主观题",
+          "answer": "",
+          "stemImage": "3180026/images/q21_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "normalized_ocr_text",
+      "count": 2,
+      "title": "下列物质在热分解反应时， 有氨气放出的是",
+      "questions": [
+        {
+          "id": "4000418-01",
+          "quizId": "4000418",
+          "examTitle": "第15章 氮族元素 作业(1)",
+          "number": 1,
+          "type": "单选题",
+          "answer": "D",
+          "stemImage": "4000418/images/q01_stem.png"
+        },
+        {
+          "id": "3180025-02",
+          "quizId": "3180025",
+          "examTitle": "第15章 氮族元素 练习题(1)",
+          "number": 2,
+          "type": "单选题",
+          "answer": "D",
+          "stemImage": "3180025/images/q02_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "normalized_ocr_text",
+      "count": 2,
+      "title": "下列各组化合物中， 加热时分解产物类型不同的一组是",
+      "questions": [
+        {
+          "id": "4000418-02",
+          "quizId": "4000418",
+          "examTitle": "第15章 氮族元素 作业(1)",
+          "number": 2,
+          "type": "单选题",
+          "answer": "D",
+          "stemImage": "4000418/images/q02_stem.png"
+        },
+        {
+          "id": "3180025-03",
+          "quizId": "3180025",
+          "examTitle": "第15章 氮族元素 练习题(1)",
+          "number": 3,
+          "type": "单选题",
+          "answer": "D",
+          "stemImage": "3180025/images/q03_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "normalized_ocr_text",
+      "count": 2,
+      "title": "加热分解下列物质时， 该物质中各元素氧化数都发生变化的是",
+      "questions": [
+        {
+          "id": "4000418-03",
+          "quizId": "4000418",
+          "examTitle": "第15章 氮族元素 作业(1)",
+          "number": 3,
+          "type": "单选题",
+          "answer": "D",
+          "stemImage": "4000418/images/q03_stem.png"
+        },
+        {
+          "id": "3180025-05",
+          "quizId": "3180025",
+          "examTitle": "第15章 氮族元素 练习题(1)",
+          "number": 5,
+          "type": "单选题",
+          "answer": "D",
+          "stemImage": "3180025/images/q05_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "normalized_ocr_text",
+      "count": 2,
+      "title": "下列关于膦的叙述中， 错误的是",
+      "questions": [
+        {
+          "id": "4000418-04",
+          "quizId": "4000418",
+          "examTitle": "第15章 氮族元素 作业(1)",
+          "number": 4,
+          "type": "单选题",
+          "answer": "A",
+          "stemImage": "4000418/images/q04_stem.png"
+        },
+        {
+          "id": "3180025-08",
+          "quizId": "3180025",
+          "examTitle": "第15章 氮族元素 练习题(1)",
+          "number": 8,
+          "type": "单选题",
+          "answer": "A",
+          "stemImage": "3180025/images/q08_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "normalized_ocr_text",
+      "count": 2,
+      "title": "下列酸中为一元酸的是",
+      "questions": [
+        {
+          "id": "4000418-05",
+          "quizId": "4000418",
+          "examTitle": "第15章 氮族元素 作业(1)",
+          "number": 5,
+          "type": "单选题",
+          "answer": "B",
+          "stemImage": "4000418/images/q05_stem.png"
+        },
+        {
+          "id": "3180025-10",
+          "quizId": "3180025",
+          "examTitle": "第15章 氮族元素 练习题(1)",
+          "number": 10,
+          "type": "单选题",
+          "answer": "B",
+          "stemImage": "3180025/images/q10_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "normalized_ocr_text",
+      "count": 2,
+      "title": "与硝酸银溶液作用能观察到白色沉淀的是",
+      "questions": [
+        {
+          "id": "4000418-06",
+          "quizId": "4000418",
+          "examTitle": "第15章 氮族元素 作业(1)",
+          "number": 6,
+          "type": "单选题",
+          "answer": "A",
+          "stemImage": "4000418/images/q06_stem.png"
+        },
+        {
+          "id": "3180025-15",
+          "quizId": "3180025",
+          "examTitle": "第15章 氮族元素 练习题(1)",
+          "number": 15,
+          "type": "单选题",
+          "answer": "A",
+          "stemImage": "3180025/images/q15_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "normalized_ocr_text",
+      "count": 2,
+      "title": "三氯化氮和五氯化磷的水解产物分别是",
+      "questions": [
+        {
+          "id": "4000418-07",
+          "quizId": "4000418",
+          "examTitle": "第15章 氮族元素 作业(1)",
+          "number": 7,
+          "type": "单选题",
+          "answer": "A",
+          "stemImage": "4000418/images/q07_stem.png"
+        },
+        {
+          "id": "3180025-16",
+          "quizId": "3180025",
+          "examTitle": "第15章 氮族元素 练习题(1)",
+          "number": 16,
+          "type": "单选题",
+          "answer": "A",
+          "stemImage": "3180025/images/q16_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "normalized_ocr_text",
+      "count": 2,
+      "title": "下列物质是黄色的是",
+      "questions": [
+        {
+          "id": "4000418-08",
+          "quizId": "4000418",
+          "examTitle": "第15章 氮族元素 作业(1)",
+          "number": 8,
+          "type": "多选题",
+          "answer": "ADE",
+          "stemImage": "4000418/images/q08_stem.png"
+        },
+        {
+          "id": "3180025-19",
+          "quizId": "3180025",
+          "examTitle": "第15章 氮族元素 练习题(1)",
+          "number": 19,
+          "type": "多选题",
+          "answer": "ADE",
+          "stemImage": "3180025/images/q19_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "normalized_ocr_text",
+      "count": 2,
+      "title": "除去 NO 中少量的 N02， 请写清楚操作与反应方程。",
+      "questions": [
+        {
+          "id": "4000418-09",
+          "quizId": "4000418",
+          "examTitle": "第15章 氮族元素 作业(1)",
+          "number": 9,
+          "type": "主观题",
+          "answer": "",
+          "stemImage": "4000418/images/q09_stem.png"
+        },
+        {
+          "id": "3180025-22",
+          "quizId": "3180025",
+          "examTitle": "第15章 氮族元素 练习题(1)",
+          "number": 22,
+          "type": "主观题",
+          "answer": "",
+          "stemImage": "3180025/images/q22_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "normalized_ocr_text",
+      "count": 2,
+      "title": "分离 P043 一与 N03， 讠青与冫目楚操作与反应方程。",
+      "questions": [
+        {
+          "id": "4000418-10",
+          "quizId": "4000418",
+          "examTitle": "第15章 氮族元素 作业(1)",
+          "number": 10,
+          "type": "主观题",
+          "answer": "",
+          "stemImage": "4000418/images/q10_stem.png"
+        },
+        {
+          "id": "3180025-23",
+          "quizId": "3180025",
+          "examTitle": "第15章 氮族元素 练习题(1)",
+          "number": 23,
+          "type": "主观题",
+          "answer": "",
+          "stemImage": "3180025/images/q23_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "normalized_ocr_text",
+      "count": 2,
+      "title": "下列化合物中， 在 Na0H 溶液中溶解度最大的是",
+      "questions": [
+        {
+          "id": "4000417-01",
+          "quizId": "4000417",
+          "examTitle": "第14章 碳族元素 作业",
+          "number": 1,
+          "type": "单选题",
+          "answer": "A",
+          "stemImage": "4000417/images/q01_stem.png"
+        },
+        {
+          "id": "3180024-12",
+          "quizId": "3180024",
+          "examTitle": "第14章 碳族元素 练习题(1)",
+          "number": 12,
+          "type": "单选题",
+          "answer": "A",
+          "stemImage": "3180024/images/q12_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "normalized_ocr_text",
+      "count": 2,
+      "title": "下列配制溶液的方法错误的是",
+      "questions": [
+        {
+          "id": "4000417-02",
+          "quizId": "4000417",
+          "examTitle": "第14章 碳族元素 作业",
+          "number": 2,
+          "type": "单选题",
+          "answer": "D",
+          "stemImage": "4000417/images/q02_stem.png"
+        },
+        {
+          "id": "3180024-13",
+          "quizId": "3180024",
+          "examTitle": "第14章 碳族元素 练习题(1)",
+          "number": 13,
+          "type": "单选题",
+          "answer": "D",
+          "stemImage": "3180024/images/q13_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "normalized_ocr_text",
+      "count": 2,
+      "title": "下列氯化物中最不稳定的是",
+      "questions": [
+        {
+          "id": "4000417-03",
+          "quizId": "4000417",
+          "examTitle": "第14章 碳族元素 作业",
+          "number": 3,
+          "type": "单选题",
+          "answer": "A",
+          "stemImage": "4000417/images/q03_stem.png"
+        },
+        {
+          "id": "3180024-14",
+          "quizId": "3180024",
+          "examTitle": "第14章 碳族元素 练习题(1)",
+          "number": 14,
+          "type": "单选题",
+          "answer": "A",
+          "stemImage": "3180024/images/q14_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "normalized_ocr_text",
+      "count": 2,
+      "title": "下列试剂不能鉴别二氯化锡和四氯化锡溶液的是",
+      "questions": [
+        {
+          "id": "4000417-04",
+          "quizId": "4000417",
+          "examTitle": "第14章 碳族元素 作业",
+          "number": 4,
+          "type": "单选题",
+          "answer": "C",
+          "stemImage": "4000417/images/q04_stem.png"
+        },
+        {
+          "id": "3180024-15",
+          "quizId": "3180024",
+          "examTitle": "第14章 碳族元素 练习题(1)",
+          "number": 15,
+          "type": "单选题",
+          "answer": "C",
+          "stemImage": "3180024/images/q15_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "normalized_ocr_text",
+      "count": 2,
+      "title": "B2H6 中的 B 采取的杂化方式为",
+      "questions": [
+        {
+          "id": "4000415-01",
+          "quizId": "4000415",
+          "examTitle": "第13章 硼族元素 作业 B",
+          "number": 1,
+          "type": "单选题",
+          "answer": "C",
+          "stemImage": "4000415/images/q01_stem.png"
+        },
+        {
+          "id": "3180023-01",
+          "quizId": "3180023",
+          "examTitle": "第13章 硼族元素 练习题(1)",
+          "number": 1,
+          "type": "单选题",
+          "answer": "C",
+          "stemImage": "3180023/images/q01_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "normalized_ocr_text",
+      "count": 2,
+      "title": "下列物质中水解并能放出氢气的是",
+      "questions": [
+        {
+          "id": "4000415-02",
+          "quizId": "4000415",
+          "examTitle": "第13章 硼族元素 作业 B",
+          "number": 2,
+          "type": "单选题",
+          "answer": "C",
+          "stemImage": "4000415/images/q02_stem.png"
+        },
+        {
+          "id": "3180023-02",
+          "quizId": "3180023",
+          "examTitle": "第13章 硼族元素 练习题(1)",
+          "number": 2,
+          "type": "单选题",
+          "answer": "C",
+          "stemImage": "3180023/images/q02_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "normalized_ocr_text",
+      "count": 2,
+      "title": "下列关于 BF3 的论述中， 正确",
+      "questions": [
+        {
+          "id": "4000415-03",
+          "quizId": "4000415",
+          "examTitle": "第13章 硼族元素 作业 B",
+          "number": 3,
+          "type": "单选题",
+          "answer": "B",
+          "stemImage": "4000415/images/q03_stem.png"
+        },
+        {
+          "id": "3180023-03",
+          "quizId": "3180023",
+          "examTitle": "第13章 硼族元素 练习题(1)",
+          "number": 3,
+          "type": "单选题",
+          "answer": "B",
+          "stemImage": "3180023/images/q03_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "normalized_ocr_text",
+      "count": 2,
+      "title": "BF3 通入过量的 Na2C03 溶液， 得到的产物是",
+      "questions": [
+        {
+          "id": "4000415-04",
+          "quizId": "4000415",
+          "examTitle": "第13章 硼族元素 作业 B",
+          "number": 4,
+          "type": "单选题",
+          "answer": "D",
+          "stemImage": "4000415/images/q04_stem.png"
+        },
+        {
+          "id": "3180023-04",
+          "quizId": "3180023",
+          "examTitle": "第13章 硼族元素 练习题(1)",
+          "number": 4,
+          "type": "单选题",
+          "answer": "D",
+          "stemImage": "3180023/images/q04_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "normalized_ocr_text",
+      "count": 2,
+      "title": "Bc13 通入过量的 Na2C03 溶液， 得到的产物是",
+      "questions": [
+        {
+          "id": "4000415-05",
+          "quizId": "4000415",
+          "examTitle": "第13章 硼族元素 作业 B",
+          "number": 5,
+          "type": "单选题",
+          "answer": "C",
+          "stemImage": "4000415/images/q05_stem.png"
+        },
+        {
+          "id": "3180023-05",
+          "quizId": "3180023",
+          "examTitle": "第13章 硼族元素 练习题(1)",
+          "number": 5,
+          "type": "单选题",
+          "answer": "C",
+          "stemImage": "3180023/images/q05_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "normalized_ocr_text",
+      "count": 2,
+      "title": "下列各对含氧酸中， 是一元酸",
+      "questions": [
+        {
+          "id": "4000415-06",
+          "quizId": "4000415",
+          "examTitle": "第13章 硼族元素 作业 B",
+          "number": 6,
+          "type": "单选题",
+          "answer": "A",
+          "stemImage": "4000415/images/q06_stem.png"
+        },
+        {
+          "id": "3180023-06",
+          "quizId": "3180023",
+          "examTitle": "第13章 硼族元素 练习题(1)",
+          "number": 6,
+          "type": "单选题",
+          "answer": "A",
+          "stemImage": "3180023/images/q06_stem.png"
+        }
+      ]
+    },
+    {
+      "reason": "normalized_ocr_text",
+      "count": 2,
+      "title": "关于硼化合物的下列说法中正确的是",
+      "questions": [
+        {
+          "id": "4000415-07",
+          "quizId": "4000415",
+          "examTitle": "第13章 硼族元素 作业 B",
+          "number": 7,
+          "type": "单选题",
+          "answer": "B",
+          "stemImage": "4000415/images/q07_stem.png"
+        },
+        {
+          "id": "3180023-07",
+          "quizId": "3180023",
+          "examTitle": "第13章 硼族元素 练习题(1)",
+          "number": 7,
+          "type": "单选题",
+          "answer": "B",
+          "stemImage": "3180023/images/q07_stem.png"
+        }
+      ]
+    }
+  ],
+  "nearDuplicatePairs": [
+    {
+      "similarity": 0.9943,
+      "optionSimilarity": 1.0,
+      "sameAnswer": true,
+      "classification": "near_full_duplicate",
+      "left": {
+        "id": "4000417-05",
+        "quizId": "4000417",
+        "examTitle": "第14章 碳族元素 作业",
+        "number": 5,
+        "type": "主观题",
+        "answer": "",
+        "stemImage": "4000417/images/q05_stem.png"
+      },
+      "leftText": "04 分） 灰黑色固体单质 (A)， 在常温下不与酸反应， 与 Na0H 浓溶液作用时生成无色溶液 (B) 和气体 (c)。 气体 (c) 在灼热的条件下可以将一黑色的氧化物还原成红色金属 (D)。 (A) 在很高的温度下与氧气作用的产物为白色固体 (E) 与氢氟酸作用时能产生一无色气体 (F)。 (F) 通入水中日寸能生成白色沉淀 (G) 及溶液 (H) (G) 用适量 Na0H 溶液处理又得到溶液 (B)。 试给出 (A) - (H) 所代表的物质的的化学式， 并写出所有过程的化学反应方程式。",
+      "right": {
+        "id": "3180024-17",
+        "quizId": "3180024",
+        "examTitle": "第14章 碳族元素 练习题(1)",
+        "number": 17,
+        "type": "主观题",
+        "answer": "",
+        "stemImage": "3180024/images/q17_stem.png"
+      },
+      "rightText": "（14 分） 灰黑色固体单质 （A）， 在常温下不与酸反应， 与 Na0H 浓溶液作用时生成无色溶液 （B） 和气体 （c）。 气体 （c） 在灼热的条件下可以将一黑色的氧化物还原成红色金属 （D）。 （A） 在很高的温度下与氧气作用的产物为白色固体 （E） 与氢氟酸作用时能产生一无色气体 （F）。 （F） 通入水中日寸能生成白色沉淀 （G） 及溶液 （H）。 （G） 用适量 Na0H 溶液处理又得到溶液 （B）。 试给出 （A） - （H） 所代表的物质的的化学式， 并写出所有过程的化学反应方程式。"
+    },
+    {
+      "similarity": 0.9929,
+      "optionSimilarity": 1.0,
+      "sameAnswer": true,
+      "classification": "near_full_duplicate",
+      "left": {
+        "id": "4000424-13",
+        "quizId": "4000424",
+        "examTitle": "第16章 氧族元素 作业(1)",
+        "number": 13,
+        "type": "单选题",
+        "answer": "D",
+        "stemImage": "4000424/images/q13_stem.png"
+      },
+      "leftText": "有 7 种未知溶液： Na2 s、 Na 0 2 2 3、 Na2 S 04、 Na2S03、 Na3As S3 NaSbS3、 N 与 s ℃ 3， 分别加入同一种试剂就可使它们初步鉴别， 这种试剂是",
+      "right": {
+        "id": "3180026-20",
+        "quizId": "3180026",
+        "examTitle": "第16章 氧族元素 练习题(1)",
+        "number": 20,
+        "type": "单选题",
+        "answer": "D",
+        "stemImage": "3180026/images/q20_stem.png"
+      },
+      "rightText": "有 7 种未知溶液： Na2 s、 Na 0 2 2 3、 Na2 S 04、 Na2S03、 Na3As S3 Na3SbS3、 N 与 S ℃ 3， 分别加入同一种试剂就可使它们初步鉴别， 这种试剂是"
+    },
+    {
+      "similarity": 0.986,
+      "optionSimilarity": 1.0,
+      "sameAnswer": true,
+      "classification": "near_full_duplicate",
+      "left": {
+        "id": "4000417-06",
+        "quizId": "4000417",
+        "examTitle": "第14章 碳族元素 作业",
+        "number": 6,
+        "type": "主观题",
+        "answer": "",
+        "stemImage": "4000417/images/q06_stem.png"
+      },
+      "leftText": "09 分） 化合物 (A) 为红色固体粉末， 将 (A) 在高温下加热最终得到黄色固体 (B)。 (B) 溶于硝酸得到无色溶液 (c)。 向 (c) 中滴加适量 INa0H 溶液得白色沉淀 (D)， 加入过量 Na0H 溶液时， (D) 溶解得无色溶液 (E)。 向 (E) 中加入 Nac ℃ 溶液并微热， 有棕黑色沉淀 (F) 生成。 将 (F) 洗冫争后在一定温度下加热又得 (A)。 用硝酸处理 (A) 得沉淀 (F) 和溶液 (c)。 向 (F) 中加入盐酸有白色沉淀 (G) 和气体 (H) 生成 (H) 可使淀粉碘化钾试纸变蓝。 将 (G) 和溶液共热， 冷却后有黄色沉淀 (1) 生成。 试给出 (A) _ (1) 所代表的物质的的化学式， 并写出所有过程的化学反应方程式。",
+      "right": {
+        "id": "3180024-18",
+        "quizId": "3180024",
+        "examTitle": "第14章 碳族元素 练习题(1)",
+        "number": 18,
+        "type": "主观题",
+        "answer": "",
+        "stemImage": "3180024/images/q18_stem.png"
+      },
+      "rightText": "（19 分） 化合物 （A） 为红色固体粉末， 将 （） 在高温下加热最终得到黄色固体 （B）。 （B） 溶于硝酸得到无色溶液 （c）。 向 （c） 中滴加适量 INa0H 溶液得白色沉淀 （D）， 加入过量 Na0H 溶液时， （D） 溶解得无色溶液 （E）。 向 （E） 中加入 Nac ℃ 溶液并微热， 有棕黑色沉淀 （F） 生成。 将 （F） 洗冫争后在一定温度下加热又得 （A）。 用硝酸处理 （） 得沉淀 （F） 和溶液 （c）。 向 （F） 中加入盐酸有白色沉淀 （G） 和气体 （H） 生成 （H） 可使淀粉碘化钾试纸变蓝。 将 （G） 和溶液共热， 冷却后有黄色沉淀 （1） 生成。 试给出 （） _ （） 所代表的物质的的化学式， 并写出所有过程的化学反应方程式。"
+    },
+    {
+      "similarity": 0.972,
+      "optionSimilarity": 1.0,
+      "sameAnswer": true,
+      "classification": "near_full_duplicate",
+      "left": {
+        "id": "4000424-15",
+        "quizId": "4000424",
+        "examTitle": "第16章 氧族元素 作业(1)",
+        "number": 15,
+        "type": "主观题",
+        "answer": "",
+        "stemImage": "4000424/images/q15_stem.png"
+      },
+      "leftText": "现有 4 瓶无标签无色溶液， 分另刂是硫化钅内、 亚硫酸钅内、 硫代硫酸钠和硫酸钠溶液， 试用最少的试剂鉴另刂， 并写出反应方程式。",
+      "right": {
+        "id": "3180026-22",
+        "quizId": "3180026",
+        "examTitle": "第16章 氧族元素 练习题(1)",
+        "number": 22,
+        "type": "主观题",
+        "answer": "",
+        "stemImage": "3180026/images/q22_stem.png"
+      },
+      "rightText": "现有 4 瓶无标签无色溶液， 分另刂是硫化钅内、 亚硫酸钅内、 硫代硫酸钅内和硫酸钠溶液， 试用最少的试剂鉴另刂， 并写出反应方程式。"
+    },
+    {
+      "similarity": 0.9524,
+      "optionSimilarity": 1.0,
+      "sameAnswer": true,
+      "classification": "near_full_duplicate",
+      "left": {
+        "id": "4000418-12",
+        "quizId": "4000418",
+        "examTitle": "第15章 氮族元素 作业(1)",
+        "number": 12,
+        "type": "主观题",
+        "answer": "",
+        "stemImage": "4000418/images/q12_stem.png"
+      },
+      "leftText": "分呙 Sb3+ 与 Bi3+， 讠目与冫目疋操作与反应方程。",
+      "right": {
+        "id": "3180025-25",
+        "quizId": "3180025",
+        "examTitle": "第15章 氮族元素 练习题(1)",
+        "number": 25,
+        "type": "主观题",
+        "answer": "",
+        "stemImage": "3180025/images/q25_stem.png"
+      },
+      "rightText": "分呙 Sb3+ 与 Bi3+， 与冫目疋操作与反应方程。"
+    },
+    {
+      "similarity": 0.9333,
+      "optionSimilarity": 0.8824,
+      "sameAnswer": false,
+      "classification": "near_text_needs_review",
+      "left": {
+        "id": "4000415-04",
+        "quizId": "4000415",
+        "examTitle": "第13章 硼族元素 作业 B",
+        "number": 4,
+        "type": "单选题",
+        "answer": "D",
+        "stemImage": "4000415/images/q04_stem.png"
+      },
+      "leftText": "BF3 通入过量的 Na2C03 溶液， 得到的产物是",
+      "right": {
+        "id": "4000415-05",
+        "quizId": "4000415",
+        "examTitle": "第13章 硼族元素 作业 B",
+        "number": 5,
+        "type": "单选题",
+        "answer": "C",
+        "stemImage": "4000415/images/q05_stem.png"
+      },
+      "rightText": "Bc13 通入过量的 Na2C03 溶液， 得到的产物是"
+    },
+    {
+      "similarity": 0.9333,
+      "optionSimilarity": 0.8824,
+      "sameAnswer": false,
+      "classification": "near_text_needs_review",
+      "left": {
+        "id": "4000415-04",
+        "quizId": "4000415",
+        "examTitle": "第13章 硼族元素 作业 B",
+        "number": 4,
+        "type": "单选题",
+        "answer": "D",
+        "stemImage": "4000415/images/q04_stem.png"
+      },
+      "leftText": "BF3 通入过量的 Na2C03 溶液， 得到的产物是",
+      "right": {
+        "id": "3180023-05",
+        "quizId": "3180023",
+        "examTitle": "第13章 硼族元素 练习题(1)",
+        "number": 5,
+        "type": "单选题",
+        "answer": "C",
+        "stemImage": "3180023/images/q05_stem.png"
+      },
+      "rightText": "Bc13 通入过量的 Na2C03 溶液得到的产物是"
+    },
+    {
+      "similarity": 0.9333,
+      "optionSimilarity": 0.8824,
+      "sameAnswer": false,
+      "classification": "near_text_needs_review",
+      "left": {
+        "id": "4000415-05",
+        "quizId": "4000415",
+        "examTitle": "第13章 硼族元素 作业 B",
+        "number": 5,
+        "type": "单选题",
+        "answer": "C",
+        "stemImage": "4000415/images/q05_stem.png"
+      },
+      "leftText": "Bc13 通入过量的 Na2C03 溶液， 得到的产物是",
+      "right": {
+        "id": "3180023-04",
+        "quizId": "3180023",
+        "examTitle": "第13章 硼族元素 练习题(1)",
+        "number": 4,
+        "type": "单选题",
+        "answer": "D",
+        "stemImage": "3180023/images/q04_stem.png"
+      },
+      "rightText": "BF3 通入过量的 Na2C03 溶液得到的产物是"
+    },
+    {
+      "similarity": 0.9333,
+      "optionSimilarity": 0.8824,
+      "sameAnswer": false,
+      "classification": "near_text_needs_review",
+      "left": {
+        "id": "3180023-04",
+        "quizId": "3180023",
+        "examTitle": "第13章 硼族元素 练习题(1)",
+        "number": 4,
+        "type": "单选题",
+        "answer": "D",
+        "stemImage": "3180023/images/q04_stem.png"
+      },
+      "leftText": "BF3 通入过量的 Na2C03 溶液得到的产物是",
+      "right": {
+        "id": "3180023-05",
+        "quizId": "3180023",
+        "examTitle": "第13章 硼族元素 练习题(1)",
+        "number": 5,
+        "type": "单选题",
+        "answer": "C",
+        "stemImage": "3180023/images/q05_stem.png"
+      },
+      "rightText": "Bc13 通入过量的 Na2C03 溶液得到的产物是"
+    },
+    {
+      "similarity": 0.9231,
+      "optionSimilarity": 1.0,
+      "sameAnswer": true,
+      "classification": "near_full_duplicate",
+      "left": {
+        "id": "4000415-08",
+        "quizId": "4000415",
+        "examTitle": "第13章 硼族元素 作业 B",
+        "number": 8,
+        "type": "单选题",
+        "answer": "D",
+        "stemImage": "4000415/images/q08_stem.png"
+      },
+      "leftText": "在硼的化合物中， 硼原子的最高配亻攵不超过 4， 本质原因这是因为",
+      "right": {
+        "id": "3180023-08",
+        "quizId": "3180023",
+        "examTitle": "第13章 硼族元素 练习题(1)",
+        "number": 8,
+        "type": "单选题",
+        "answer": "D",
+        "stemImage": "3180023/images/q08_stem.png"
+      },
+      "rightText": "在硼的化合物中， 硼原子的最高配亻攵不超过 4， 这是因为"
+    }
+  ],
+  "sameStemDifferentContentPairs": [
+    {
+      "left": {
+        "id": "4000418-06",
+        "quizId": "4000418",
+        "examTitle": "第15章 氮族元素 作业(1)",
+        "number": 6,
+        "type": "单选题",
+        "answer": "A",
+        "stemImage": "4000418/images/q06_stem.png"
+      },
+      "leftText": "与硝酸银溶液作用能观察到白色沉淀的是",
+      "right": {
+        "id": "3180025-15",
+        "quizId": "3180025",
+        "examTitle": "第15章 氮族元素 练习题(1)",
+        "number": 15,
+        "type": "单选题",
+        "answer": "A",
+        "stemImage": "3180025/images/q15_stem.png"
+      },
+      "rightText": "与硝酸银溶液作用能观察到白色沉淀的是",
+      "leftAnswer": "A",
+      "rightAnswer": "A"
+    },
+    {
+      "left": {
+        "id": "4000418-07",
+        "quizId": "4000418",
+        "examTitle": "第15章 氮族元素 作业(1)",
+        "number": 7,
+        "type": "单选题",
+        "answer": "A",
+        "stemImage": "4000418/images/q07_stem.png"
+      },
+      "leftText": "三氯化氮和五氯化磷的水解产物分别是",
+      "right": {
+        "id": "3180025-16",
+        "quizId": "3180025",
+        "examTitle": "第15章 氮族元素 练习题(1)",
+        "number": 16,
+        "type": "单选题",
+        "answer": "A",
+        "stemImage": "3180025/images/q16_stem.png"
+      },
+      "rightText": "三氯化氮和五氯化磷的水解产物分别是",
+      "leftAnswer": "A",
+      "rightAnswer": "A"
+    },
+    {
+      "left": {
+        "id": "4000417-02",
+        "quizId": "4000417",
+        "examTitle": "第14章 碳族元素 作业",
+        "number": 2,
+        "type": "单选题",
+        "answer": "D",
+        "stemImage": "4000417/images/q02_stem.png"
+      },
+      "leftText": "下列配制溶液的方法错误的是",
+      "right": {
+        "id": "3180024-13",
+        "quizId": "3180024",
+        "examTitle": "第14章 碳族元素 练习题(1)",
+        "number": 13,
+        "type": "单选题",
+        "answer": "D",
+        "stemImage": "3180024/images/q13_stem.png"
+      },
+      "rightText": "下列配制溶液的方法错误的是",
+      "leftAnswer": "D",
+      "rightAnswer": "D"
+    },
+    {
+      "left": {
+        "id": "4000415-07",
+        "quizId": "4000415",
+        "examTitle": "第13章 硼族元素 作业 B",
+        "number": 7,
+        "type": "单选题",
+        "answer": "B",
+        "stemImage": "4000415/images/q07_stem.png"
+      },
+      "leftText": "关于硼化合物的下列说法中正确的是",
+      "right": {
+        "id": "3180023-07",
+        "quizId": "3180023",
+        "examTitle": "第13章 硼族元素 练习题(1)",
+        "number": 7,
+        "type": "单选题",
+        "answer": "B",
+        "stemImage": "3180023/images/q07_stem.png"
+      },
+      "rightText": "关于硼化合物的下列说法中正确的是",
+      "leftAnswer": "B",
+      "rightAnswer": "B"
+    }
+  ],
+  "deduplicationRecommendation": {
+    "likelyFullDuplicatePairs": 16,
+    "estimatedUniqueQuestions": 161,
+    "keepStrategy": "每组保留一份，优先保留2025年作业或图片更完整的版本。"
+  }
+}

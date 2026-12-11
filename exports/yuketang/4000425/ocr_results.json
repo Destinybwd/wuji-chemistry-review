@@ -1,0 +1,498 @@
+﻿[
+    {
+        "file":  "q01_answer_01.png",
+        "width":  1524,
+        "height":  198,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q01_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "NaCl",
+        "lines":  [
+                      "NaCl"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q01_option_B.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "N aBr",
+        "lines":  [
+                      "N aBr"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q01_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "KBr",
+        "lines":  [
+                      "KBr"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q01_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q01_stem.png",
+        "width":  1719,
+        "height":  672,
+        "text":  "某 白 色 固 体 物 质 与 浓 硫 酸 作 用 ，\n产 生 紫 黑 色 固 体 并 产 生 能 使 润 湿\n的 醋 酸 铅 试 纸 变 棕 黑 色 的 气 体 ，\n此 白 色 固 体 物 是",
+        "lines":  [
+                      "某 白 色 固 体 物 质 与 浓 硫 酸 作 用 ，",
+                      "产 生 紫 黑 色 固 体 并 产 生 能 使 润 湿",
+                      "的 醋 酸 铅 试 纸 变 棕 黑 色 的 气 体 ，",
+                      "此 白 色 固 体 物 是"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q02_answer_01.png",
+        "width":  1524,
+        "height":  198,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q02_option_A.png",
+        "width":  1587,
+        "height":  297,
+        "text":  "熔 沸 点 ： HF \u003c HCI \u003c HBr \u003c HI",
+        "lines":  [
+                      "熔 沸 点 ： HF \u003c HCI \u003c HBr \u003c HI"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q02_option_B.png",
+        "width":  1470,
+        "height":  294,
+        "text":  "酸 \u0027 陸 ： HF \u003c HCI \u003c HBr \u003c HI",
+        "lines":  [
+                      "酸 \u0027 陸 ： HF \u003c HCI \u003c HBr \u003c HI"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q02_option_C.png",
+        "width":  1587,
+        "height":  294,
+        "text":  "稳 定 \u0027 陸 ： HF \u003c HCI \u003c HB r \u003c HI",
+        "lines":  [
+                      "稳 定 \u0027 陸 ： HF \u003c HCI \u003c HB r \u003c HI"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q02_option_D.png",
+        "width":  1587,
+        "height":  297,
+        "text":  "还 原 \u0027 陸 ： HF \u003c HCI \u003c HBr \u003c HI",
+        "lines":  [
+                      "还 原 \u0027 陸 ： HF \u003c HCI \u003c HBr \u003c HI"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q02_option_E.png",
+        "width":  1230,
+        "height":  420,
+        "text":  "HF \u003c HCI \u003c HB r \u003c HI ，\n颜 色 逐 渐 加 深",
+        "lines":  [
+                      "HF \u003c HCI \u003c HB r \u003c HI ，",
+                      "颜 色 逐 渐 加 深"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q02_stem.png",
+        "width":  1686,
+        "height":  294,
+        "text":  "下 列 递 变 规 律 中 ， 错 误 的 是",
+        "lines":  [
+                      "下 列 递 变 规 律 中 ， 错 误 的 是"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q03_answer_01.png",
+        "width":  1542,
+        "height":  198,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q03_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q03_option_B.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "磷 酸",
+        "lines":  [
+                      "磷 酸"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q03_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "硫 酸",
+        "lines":  [
+                      "硫 酸"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q03_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "硝 酸",
+        "lines":  [
+                      "硝 酸"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q03_stem.png",
+        "width":  1704,
+        "height":  294,
+        "text":  "欲 由 旆 刂 备 HBr ， 选 择 的 酸 应 为",
+        "lines":  [
+                      "欲 由 旆 刂 备 HBr ， 选 择 的 酸 应 为"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q04_option_A.png",
+        "width":  1242,
+        "height":  423,
+        "text":  "在 碘 和 水 的 混 合 物 中 加\n入 五 氯 化 磷",
+        "lines":  [
+                      "在 碘 和 水 的 混 合 物 中 加",
+                      "入 五 氯 化 磷"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q04_option_B.png",
+        "width":  1242,
+        "height":  423,
+        "text":  "在 磷 和 碘 的 混 合 物 中 滴\n加 水",
+        "lines":  [
+                      "在 磷 和 碘 的 混 合 物 中 滴",
+                      "加 水"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q04_option_C.png",
+        "width":  1212,
+        "height":  423,
+        "text":  "ENa1 和 水 的 混 合 物 中\n滴 加 浓 硫 酸",
+        "lines":  [
+                      "ENa1 和 水 的 混 合 物 中",
+                      "滴 加 浓 硫 酸"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q04_option_D.png",
+        "width":  1242,
+        "height":  423,
+        "text":  "在 水 和 磷 的 混 合 物 中 加\n入 碘 酸",
+        "lines":  [
+                      "在 水 和 磷 的 混 合 物 中 加",
+                      "入 碘 酸"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q04_stem.png",
+        "width":  1686,
+        "height":  294,
+        "text":  "实 验 室 中 制 备 HI 时 ， 应 该",
+        "lines":  [
+                      "实 验 室 中 制 备 HI 时 ， 应 该"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q05_answer_01.png",
+        "width":  1524,
+        "height":  198,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q05_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "在 水 中 加 酸",
+        "lines":  [
+                      "在 水 中 加 酸"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q05_option_B.png",
+        "width":  1224,
+        "height":  297,
+        "text":  "在 水 中 加 ca0 、 再 过 滤",
+        "lines":  [
+                      "在 水 中 加 ca0 、 再 过 滤"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q05_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "将 水 加 压 过 滤",
+        "lines":  [
+                      "将 水 加 压 过 滤"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q05_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "在 水 中 加 Nac1",
+        "lines":  [
+                      "在 水 中 加 Nac1"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q05_stem.png",
+        "width":  1719,
+        "height":  549,
+        "text":  "对 于 氟 离 子 浓 度 严 重 超 标 的 生 活\n用 水 ， 欲 降 低 氟 离 子 浓 度 ， 可 采\n取 的 措 施 为",
+        "lines":  [
+                      "对 于 氟 离 子 浓 度 严 重 超 标 的 生 活",
+                      "用 水 ， 欲 降 低 氟 离 子 浓 度 ， 可 采",
+                      "取 的 措 施 为"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q06_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q06_option_B.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q06_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "NC13",
+        "lines":  [
+                      "NC13"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q06_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q06_stem.png",
+        "width":  1719,
+        "height":  423,
+        "text":  "下 列 化 合 物 中 ， 水 解 产 物 既 有 酸\n有 有 碱 的 是",
+        "lines":  [
+                      "下 列 化 合 物 中 ， 水 解 产 物 既 有 酸",
+                      "有 有 碱 的 是"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q07_answer_01.png",
+        "width":  1524,
+        "height":  198,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q07_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q07_option_B.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "C120",
+        "lines":  [
+                      "C120"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q07_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "c 四 1",
+        "lines":  [
+                      "c 四 1"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q07_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "OF2",
+        "lines":  [
+                      "OF2"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q07_stem.png",
+        "width":  1686,
+        "height":  294,
+        "text":  "下 面 氯 氧 化 物 中 具 有 顺 磁 性 的 是",
+        "lines":  [
+                      "下 面 氯 氧 化 物 中 具 有 顺 磁 性 的 是"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q08_option_A.png",
+        "width":  1212,
+        "height":  423,
+        "text":  "氧 化 性 ： 高 氯 酸 \u003e 氯\n酸 \u003e 次 氯 酸",
+        "lines":  [
+                      "氧 化 性 ： 高 氯 酸 \u003e 氯",
+                      "酸 \u003e 次 氯 酸"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q08_option_B.png",
+        "width":  1212,
+        "height":  423,
+        "text":  "稳 定 性 ： 高 氯 酸 \u003e 氯\n酸 \u003e 次 氯 酸",
+        "lines":  [
+                      "稳 定 性 ： 高 氯 酸 \u003e 氯",
+                      "酸 \u003e 次 氯 酸"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q08_option_C.png",
+        "width":  1254,
+        "height":  423,
+        "text":  "酸 性 ： 高 氯 酸 \u003e 氯 酸\n次 氯 酸",
+        "lines":  [
+                      "酸 性 ： 高 氯 酸 \u003e 氯 酸",
+                      "次 氯 酸"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q08_option_D.png",
+        "width":  1212,
+        "height":  423,
+        "text":  "酸 ： 次 氯 酸 \u003e 次 氵 臭\n酸 \u003e 次 碘 酸",
+        "lines":  [
+                      "酸 ： 次 氯 酸 \u003e 次 氵 臭",
+                      "酸 \u003e 次 碘 酸"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q08_stem.png",
+        "width":  1764,
+        "height":  294,
+        "text":  "下 列 递 变 规 律 中 ， 错 误 的 是",
+        "lines":  [
+                      "下 列 递 变 规 律 中 ， 错 误 的 是"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q09_stem.png",
+        "width":  1647,
+        "height":  3018,
+        "text":  "在 淀 粉 碘 化 钾 溶 液 中 加 入 少\n量 Nac10 时 ， 得 到 蓝 色 溶 液 ，\n说 明 碘 化 钾 转 化 为 A ； 如 果\n在 淀 粉 碘 化 钾 溶 液 中 加 入 过\n量 Nac10 时 ， 则 得 到 无 色 溶\n液 B ； 然 后 酸 化 B 溶 液 并 加 入\n少 量 固 体 NaS03 ， 则 A 的 蓝\n色 复 原 ； 当 NaS03 过 量 时 蓝\n色 又 褪 去 成 为 无 色 溶 液 c ；\n再 加 入 Na103 溶 液 ， A 溶 液 监\n色 又 出 现 。 试 推 测 A 、 B 和 c\n各 为 何 物 ？ 请 写 出 方 程 式 。",
+        "lines":  [
+                      "在 淀 粉 碘 化 钾 溶 液 中 加 入 少",
+                      "量 Nac10 时 ， 得 到 蓝 色 溶 液 ，",
+                      "说 明 碘 化 钾 转 化 为 A ； 如 果",
+                      "在 淀 粉 碘 化 钾 溶 液 中 加 入 过",
+                      "量 Nac10 时 ， 则 得 到 无 色 溶",
+                      "液 B ； 然 后 酸 化 B 溶 液 并 加 入",
+                      "少 量 固 体 NaS03 ， 则 A 的 蓝",
+                      "色 复 原 ； 当 NaS03 过 量 时 蓝",
+                      "色 又 褪 去 成 为 无 色 溶 液 c ；",
+                      "再 加 入 Na103 溶 液 ， A 溶 液 监",
+                      "色 又 出 现 。 试 推 测 A 、 B 和 c",
+                      "各 为 何 物 ？ 请 写 出 方 程 式 。"
+                  ],
+        "error":  null
+    }
+]

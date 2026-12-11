@@ -1,0 +1,320 @@
+﻿[
+    {
+        "file":  "q01_answer_01.png",
+        "width":  1377,
+        "height":  237,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q01_answer_02.png",
+        "width":  951,
+        "height":  237,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q01_answer_03.png",
+        "width":  963,
+        "height":  237,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q01_answer_04.png",
+        "width":  1377,
+        "height":  279,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q01_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "2 ： 1 / （ 1 ）",
+        "lines":  [
+                      "2 ： 1 / （ 1 ）"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q01_option_B.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "K02= KO /KO",
+        "lines":  [
+                      "K02= KO /KO"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q01_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "K02= KO •KO",
+        "lines":  [
+                      "K02= KO •KO"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q01_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "K02= KO/KOI",
+        "lines":  [
+                      "K02= KO/KOI"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q01_stem.png",
+        "width":  1677,
+        "height":  1068,
+        "text":  "已 知 [Ag(NH3)2]+ 的 稳 定 常 数 为\n1 ， 反 应 [Ag(NH3)2] + + 2SCN =\n[Ag(SCN)2] 一 + 2NH3 的 标 准 平 衡\n常 数 为 ， 贝 刂 [Ag(SCN)2] 一 的 不\n稳 定 常 数 K02 应 为",
+        "lines":  [
+                      "已 知 [Ag(NH3)2]+ 的 稳 定 常 数 为",
+                      "1 ， 反 应 [Ag(NH3)2] + + 2SCN =",
+                      "[Ag(SCN)2] 一 + 2NH3 的 标 准 平 衡",
+                      "常 数 为 ， 贝 刂 [Ag(SCN)2] 一 的 不",
+                      "稳 定 常 数 K02 应 为"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q02_answer_01.png",
+        "width":  1524,
+        "height":  255,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q02_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "无 沉 淀 生 成",
+        "lines":  [
+                      "无 沉 淀 生 成"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q02_option_B.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "有 沉 淀 生 成",
+        "lines":  [
+                      "有 沉 淀 生 成"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q02_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "有 气 体 生 产",
+        "lines":  [
+                      "有 气 体 生 产"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q02_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "先 有 沉 淀 后 氵 肖 失",
+        "lines":  [
+                      "先 有 沉 淀 后 氵 肖 失"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q02_stem.png",
+        "width":  1794,
+        "height":  1107,
+        "text":  "在 0 彐 mol/L 的 K[Ag(CN)2] 溶 液 中 ，\n加 入 KCI 固 体 ， 使 cl - 的 浓 度 为 0 彐\nm01/L ， 应 发 生 下 列 何 种 现 象 ？\n1.3 × 1021\nK0sp(AgCl) = 1.8 × 10 · 10 ）",
+        "lines":  [
+                      "在 0 彐 mol/L 的 K[Ag(CN)2] 溶 液 中 ，",
+                      "加 入 KCI 固 体 ， 使 cl - 的 浓 度 为 0 彐",
+                      "m01/L ， 应 发 生 下 列 何 种 现 象 ？",
+                      "1.3 × 1021",
+                      "K0sp(AgCl) = 1.8 × 10 · 10 ）"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q03_answer_01.png",
+        "width":  1524,
+        "height":  255,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q03_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "(Ag+/Ag)",
+        "lines":  [
+                      "(Ag+/Ag)"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q03_option_B.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "{ [Ag(NH3)2]+/Ag}",
+        "lines":  [
+                      "{ [Ag(NH3)2]+/Ag}"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q03_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "{ [Ag(CN)2] 一 /Ag}",
+        "lines":  [
+                      "{ [Ag(CN)2] 一 /Ag}"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q03_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "(Ag1/Ag)",
+        "lines":  [
+                      "(Ag1/Ag)"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q03_stem.png",
+        "width":  1617,
+        "height":  504,
+        "text":  "下 列 电 对 中 ， 标 准 电 极 电 势\n代 数 值 最 大 者 是 。",
+        "lines":  [
+                      "下 列 电 对 中 ， 标 准 电 极 电 势",
+                      "代 数 值 最 大 者 是 。"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q04_answer_01.png",
+        "width":  1524,
+        "height":  255,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q04_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "不 变",
+        "lines":  [
+                      "不 变"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q04_option_B.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q04_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "变 小",
+        "lines":  [
+                      "变 小"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q04_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "先 变 大 再 变 小",
+        "lines":  [
+                      "先 变 大 再 变 小"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q04_stem.png",
+        "width":  1602,
+        "height":  696,
+        "text":  "在 铜 锌 原 电 池 中 的 硫 酸 钅 同 溶 液\n中 加 入 氨 水 ， 直 至 生 成 的 沉 淀\n溶 解 ， 电 流 表 读 数 会",
+        "lines":  [
+                      "在 铜 锌 原 电 池 中 的 硫 酸 钅 同 溶 液",
+                      "中 加 入 氨 水 ， 直 至 生 成 的 沉 淀",
+                      "溶 解 ， 电 流 表 读 数 会"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q05_answer_expanded_01.png",
+        "width":  1611,
+        "height":  1002,
+        "text":  "解 ： 设 平 衡 时 溶 液 中 残 留 的 c 的 浓 度 为 mol · dm\nCu · + 4 、 ll\n0 ， 2\n/ （ mol · drn ）\n平 衡 常 数 表 达 式 为\n将 平 衡 浓 度 代 人 该 表 达 式 ， 得\n0\n1 一 4 （ 0 ． 2 一 1 ） 0 ， 2 一 、\n0 ． 2 一 x\n= 2 」 × IO\n以 0 ． 2 + 耘 ） \u0027\n山 于 〔 cu （ 、 ), 的 。 较 大 ， 则 值 很 小 ， 0 ． 2 “ 0 ， 2 ， 0 ． 2 + 4x 緔 0 ． 2 。 解 得\n、 = 6 ． 0 × 10\n即 平 衡 时 溶 液 中 残 留 的 的 浓 度 为 6 ． 0 × 10 mol · dm",
+        "lines":  [
+                      "解 ： 设 平 衡 时 溶 液 中 残 留 的 c 的 浓 度 为 mol · dm",
+                      "Cu · + 4 、 ll",
+                      "0 ， 2",
+                      "/ （ mol · drn ）",
+                      "平 衡 常 数 表 达 式 为",
+                      "将 平 衡 浓 度 代 人 该 表 达 式 ， 得",
+                      "0",
+                      "1 一 4 （ 0 ． 2 一 1 ） 0 ， 2 一 、",
+                      "0 ． 2 一 x",
+                      "= 2 」 × IO",
+                      "以 0 ． 2 + 耘 ） \u0027",
+                      "山 于 〔 cu （ 、 ), 的 。 较 大 ， 则 值 很 小 ， 0 ． 2 “ 0 ， 2 ， 0 ． 2 + 4x 緔 0 ． 2 。 解 得",
+                      "、 = 6 ． 0 × 10",
+                      "即 平 衡 时 溶 液 中 残 留 的 的 浓 度 为 6 ． 0 × 10 mol · dm"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q05_stem.png",
+        "width":  1869,
+        "height":  2043,
+        "text":  "溶 液 中 cu2+ 与 NH H20 的 初 始 浓 度\n分 别 为 0 · 20 mol/L 和 1.0 mol/L ， 已\n知 [Cu 0H3 ） 40 的 稳 = 2 · 1 × 1013\n试 计 算 平 衡 时 溶 液 中 残 留 的 cu2+\n浓 度 。",
+        "lines":  [
+                      "溶 液 中 cu2+ 与 NH H20 的 初 始 浓 度",
+                      "分 别 为 0 · 20 mol/L 和 1.0 mol/L ， 已",
+                      "知 [Cu 0H3 ） 40 的 稳 = 2 · 1 × 1013",
+                      "试 计 算 平 衡 时 溶 液 中 残 留 的 cu2+",
+                      "浓 度 。"
+                  ],
+        "error":  null
+    }
+]

@@ -1,0 +1,1267 @@
+﻿[
+    {
+        "file":  "q01_option_A.png",
+        "width":  1305,
+        "height":  297,
+        "text":  "碱 性 ： 氨 气 \u003e 肼 \u003e 羟 胺",
+        "lines":  [
+                      "碱 性 ： 氨 气 \u003e 肼 \u003e 羟 胺"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q01_option_B.png",
+        "width":  1404,
+        "height":  297,
+        "text":  "还 原 性 ： 氨 气 \u003e 肼 \u003e 羟 胺",
+        "lines":  [
+                      "还 原 性 ： 氨 气 \u003e 肼 \u003e 羟 胺"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q01_option_C.png",
+        "width":  1548,
+        "height":  297,
+        "text":  "热 稳 定 性 ： 氨 气 \u003c 肼 \u003c 羟 胺",
+        "lines":  [
+                      "热 稳 定 性 ： 氨 气 \u003c 肼 \u003c 羟 胺"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q01_option_D.png",
+        "width":  1338,
+        "height":  297,
+        "text":  "熔 点 ： 氨 气 \u003e 肼 \u003e 羟 胺",
+        "lines":  [
+                      "熔 点 ： 氨 气 \u003e 肼 \u003e 羟 胺"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q01_stem.png",
+        "width":  1638,
+        "height":  423,
+        "text":  "对 下 列 化 合 物 中 的 性 质 判 断 正\n确 的 是",
+        "lines":  [
+                      "对 下 列 化 合 物 中 的 性 质 判 断 正",
+                      "确 的 是"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q02_answer_01.png",
+        "width":  1524,
+        "height":  198,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q02_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "高 氯 酸 铵",
+        "lines":  [
+                      "高 氯 酸 铵"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q02_option_B.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "重 铬 酸 铵",
+        "lines":  [
+                      "重 铬 酸 铵"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q02_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "亚 硝 酸 铵",
+        "lines":  [
+                      "亚 硝 酸 铵"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q02_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "硫 酸 铵",
+        "lines":  [
+                      "硫 酸 铵"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q02_stem.png",
+        "width":  1638,
+        "height":  423,
+        "text":  "下 列 物 质 在 热 分 解 反 应 时 ， 有\n氨 气 放 出 的 是",
+        "lines":  [
+                      "下 列 物 质 在 热 分 解 反 应 时 ， 有",
+                      "氨 气 放 出 的 是"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q03_answer_01.png",
+        "width":  1533,
+        "height":  198,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q03_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "硝 酸 钠 和 硝 酸 钾",
+        "lines":  [
+                      "硝 酸 钠 和 硝 酸 钾"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q03_option_B.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "硝 酸 镁 和 硝 酸 钅 同",
+        "lines":  [
+                      "硝 酸 镁 和 硝 酸 钅 同"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q03_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "硝 酸 锂 和 硝 酸 镁",
+        "lines":  [
+                      "硝 酸 锂 和 硝 酸 镁"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q03_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "硝 酸 锂 和 硝 酸 钅 内",
+        "lines":  [
+                      "硝 酸 锂 和 硝 酸 钅 内"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q03_stem.png",
+        "width":  1638,
+        "height":  423,
+        "text":  "下 列 各 组 化 合 物 中 ， 加 热 时 分\n解 产 物 类 型 不 同 的 一 组 是",
+        "lines":  [
+                      "下 列 各 组 化 合 物 中 ， 加 热 时 分",
+                      "解 产 物 类 型 不 同 的 一 组 是"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q04_answer_01.png",
+        "width":  1524,
+        "height":  231,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q04_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "硝 酸 亚 铅",
+        "lines":  [
+                      "硝 酸 亚 铅"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q04_option_B.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "硝 酸 银",
+        "lines":  [
+                      "硝 酸 银"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q04_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "亚 硝 酸 钠",
+        "lines":  [
+                      "亚 硝 酸 钠"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q04_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "硝 酸 锌",
+        "lines":  [
+                      "硝 酸 锌"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q04_stem.png",
+        "width":  1638,
+        "height":  504,
+        "text":  "下 列 盐 中 受 热 分 解 可 以 得 到 金\n属 单 质 的 是",
+        "lines":  [
+                      "下 列 盐 中 受 热 分 解 可 以 得 到 金",
+                      "属 单 质 的 是"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q05_answer_01.png",
+        "width":  1524,
+        "height":  198,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q05_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "硝 酸 锌",
+        "lines":  [
+                      "硝 酸 锌"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q05_option_B.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "硝 酸 铵",
+        "lines":  [
+                      "硝 酸 铵"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q05_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "硝 酸 锂",
+        "lines":  [
+                      "硝 酸 锂"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q05_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "硝 酸 银",
+        "lines":  [
+                      "硝 酸 银"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q05_stem.png",
+        "width":  1680,
+        "height":  423,
+        "text":  "加 热 分 解 下 列 物 质 时 ， 该 物 质 中\n各 元 素 氧 化 数 都 发 生 变 化 的 是",
+        "lines":  [
+                      "加 热 分 解 下 列 物 质 时 ， 该 物 质 中",
+                      "各 元 素 氧 化 数 都 发 生 变 化 的 是"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q06_answer_01.png",
+        "width":  1524,
+        "height":  198,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q06_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "硝 酸 钠",
+        "lines":  [
+                      "硝 酸 钠"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q06_option_B.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "亚 硝 酸 钠",
+        "lines":  [
+                      "亚 硝 酸 钠"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q06_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "氮 化 钅 内",
+        "lines":  [
+                      "氮 化 钅 内"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q06_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "氨 基 钠",
+        "lines":  [
+                      "氨 基 钠"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q06_stem.png",
+        "width":  1638,
+        "height":  423,
+        "text":  "与 硫 酸 亚 铁 和 浓 硫 酸 发 生 棕 色\n环 反 应 的 是",
+        "lines":  [
+                      "与 硫 酸 亚 铁 和 浓 硫 酸 发 生 棕 色",
+                      "环 反 应 的 是"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q07_answer_01.png",
+        "width":  1455,
+        "height":  198,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q07_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "碳 酸 钾",
+        "lines":  [
+                      "碳 酸 钾"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q07_option_B.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "碳 酸 铵",
+        "lines":  [
+                      "碳 酸 铵"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q07_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "氯 化 铵",
+        "lines":  [
+                      "氯 化 铵"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q07_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "硫 酸 钾",
+        "lines":  [
+                      "硫 酸 钾"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q07_stem.png",
+        "width":  1638,
+        "height":  795,
+        "text":  "某 白 色 固 体 易 溶 于 水 ， 加 入 氯\n化 钡 有 白 色 沉 淀 产 生 ， 用 HCI 酸\n化 ， 沉 淀 完 全 溶 解 ， 再 加 入 过\n量 ,Na0H 并 加 热 ， 有 刺 激 性 气 体\n逸 出 。 该 白 色 固 体 物 是",
+        "lines":  [
+                      "某 白 色 固 体 易 溶 于 水 ， 加 入 氯",
+                      "化 钡 有 白 色 沉 淀 产 生 ， 用 HCI 酸",
+                      "化 ， 沉 淀 完 全 溶 解 ， 再 加 入 过",
+                      "量 ,Na0H 并 加 热 ， 有 刺 激 性 气 体",
+                      "逸 出 。 该 白 色 固 体 物 是"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q08_answer_01.png",
+        "width":  1524,
+        "height":  198,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q08_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "它 是 无 色 无 味 的 气 体",
+        "lines":  [
+                      "它 是 无 色 无 味 的 气 体"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q08_option_B.png",
+        "width":  1377,
+        "height":  297,
+        "text":  "它 能 通 过 磷 化 钙 水 解 制 得",
+        "lines":  [
+                      "它 能 通 过 磷 化 钙 水 解 制 得"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q08_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "它 可 以 作 为 配 体",
+        "lines":  [
+                      "它 可 以 作 为 配 体"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q08_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "它 的 分 子 呈 三 角 锥 形",
+        "lines":  [
+                      "它 的 分 子 呈 三 角 锥 形"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q08_stem.png",
+        "width":  1656,
+        "height":  294,
+        "text":  "下 列 关 于 膦 的 叙 述 中 ， 错 误 的 是",
+        "lines":  [
+                      "下 列 关 于 膦 的 叙 述 中 ， 错 误 的 是"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q09_answer_01.png",
+        "width":  1575,
+        "height":  198,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q09_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "十 氧 化 四 磷",
+        "lines":  [
+                      "十 氧 化 四 磷"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q09_option_B.png",
+        "width":  1386,
+        "height":  297,
+        "text":  "硝 酸 钠",
+        "lines":  [
+                      "硝 酸 钠"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q09_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "氢 氧 化 钠",
+        "lines":  [
+                      "氢 氧 化 钠"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q09_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "浓 硫 酸",
+        "lines":  [
+                      "浓 硫 酸"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q09_stem.png",
+        "width":  1602,
+        "height":  423,
+        "text":  "干 燥 硫 化 氢 气 体 ， 通 常 选 用 的\n干 燥 齐 刂 是",
+        "lines":  [
+                      "干 燥 硫 化 氢 气 体 ， 通 常 选 用 的",
+                      "干 燥 齐 刂 是"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q10_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "H4P207",
+        "lines":  [
+                      "H4P207"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q10_option_B.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "H3P02",
+        "lines":  [
+                      "H3P02"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q10_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "H3P03",
+        "lines":  [
+                      "H3P03"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q10_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q10_stem.png",
+        "width":  1602,
+        "height":  294,
+        "text":  "下 列 酸 中 为 一 元 酸 的 是",
+        "lines":  [
+                      "下 列 酸 中 为 一 元 酸 的 是"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q11_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "03",
+        "lines":  [
+                      "03"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q11_option_B.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "02",
+        "lines":  [
+                      "02"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q11_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "H3P02",
+        "lines":  [
+                      "H3P02"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q11_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q11_stem.png",
+        "width":  1602,
+        "height":  294,
+        "text":  "分 子 中 ， 含 有 d 叩 反 馈 兀 键 的 是",
+        "lines":  [
+                      "分 子 中 ， 含 有 d 叩 反 馈 兀 键 的 是"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q12_option_A.png",
+        "width":  1437,
+        "height":  297,
+        "text":  "氧 化 态 分 另 刂 是 + 5 ， + 3 ， + 1",
+        "lines":  [
+                      "氧 化 态 分 另 刂 是 + 5 ， + 3 ， + 1"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q12_option_B.png",
+        "width":  1437,
+        "height":  297,
+        "text":  "3 种 酸 在 水 中 的 解 离 度 相 近",
+        "lines":  [
+                      "3 种 酸 在 水 中 的 解 离 度 相 近"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q12_option_C.png",
+        "width":  1212,
+        "height":  423,
+        "text":  "P 原 子 是 四 面 体 几 何 构\n型 的 中 心",
+        "lines":  [
+                      "P 原 子 是 四 面 体 几 何 构",
+                      "型 的 中 心"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q12_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "都 是 三 元 酸",
+        "lines":  [
+                      "都 是 三 元 酸"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q12_stem.png",
+        "width":  1638,
+        "height":  423,
+        "text":  "有 关 磷 酸 ， 亚 磷 酸 ， 次 磷 酸 不\n正 确 的 论 述 是",
+        "lines":  [
+                      "有 关 磷 酸 ， 亚 磷 酸 ， 次 磷 酸 不",
+                      "正 确 的 论 述 是"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q13_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "磷 酸",
+        "lines":  [
+                      "磷 酸"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q13_option_B.png",
+        "width":  1386,
+        "height":  297,
+        "text":  "亚 磷 酸",
+        "lines":  [
+                      "亚 磷 酸"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q13_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "次 磷 酸",
+        "lines":  [
+                      "次 磷 酸"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q13_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "聚 磷 酸",
+        "lines":  [
+                      "聚 磷 酸"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q13_option_E.png",
+        "width":  1368,
+        "height":  342,
+        "text":  "偏 聚 磷 酸",
+        "lines":  [
+                      "偏 聚 磷 酸"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q13_stem.png",
+        "width":  1602,
+        "height":  294,
+        "text":  "下 列 酸 陸 最 强 的 是",
+        "lines":  [
+                      "下 列 酸 陸 最 强 的 是"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q14_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "磷 酸 二 氢 银",
+        "lines":  [
+                      "磷 酸 二 氢 银"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q14_option_B.png",
+        "width":  1386,
+        "height":  297,
+        "text":  "磷 酸 氢 二 银",
+        "lines":  [
+                      "磷 酸 氢 二 银"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q14_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "磷 酸 银",
+        "lines":  [
+                      "磷 酸 银"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q14_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "氧 化 银",
+        "lines":  [
+                      "氧 化 银"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q14_stem.png",
+        "width":  1638,
+        "height":  423,
+        "text":  "在 磷 酸 二 氢 钠 溶 液 中 加 入 硝 酸\n银 溶 液 后 主 要 产 物 是",
+        "lines":  [
+                      "在 磷 酸 二 氢 钠 溶 液 中 加 入 硝 酸",
+                      "银 溶 液 后 主 要 产 物 是"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q15_answer_01.png",
+        "width":  1524,
+        "height":  198,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q15_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "焦 磷 酸 银",
+        "lines":  [
+                      "焦 磷 酸 银"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q15_option_B.png",
+        "width":  1386,
+        "height":  297,
+        "text":  "碘 化 钾",
+        "lines":  [
+                      "碘 化 钾"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q15_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "磷 酸 钠",
+        "lines":  [
+                      "磷 酸 钠"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q15_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "铬 酸 钾",
+        "lines":  [
+                      "铬 酸 钾"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q15_stem.png",
+        "width":  1638,
+        "height":  423,
+        "text":  "与 硝 酸 银 溶 液 作 用 能 观 察 到 白\n色 沉 淀 的 是",
+        "lines":  [
+                      "与 硝 酸 银 溶 液 作 用 能 观 察 到 白",
+                      "色 沉 淀 的 是"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q16_option_A.png",
+        "width":  1242,
+        "height":  423,
+        "text":  "氨 气 和 次 氯 酸 ， 磷 酸 和\n氯 化 氢",
+        "lines":  [
+                      "氨 气 和 次 氯 酸 ， 磷 酸 和",
+                      "氯 化 氢"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q16_option_B.png",
+        "width":  1386,
+        "height":  297,
+        "text":  "氨 气 和 盐 酸 ， 膦 和 次 氯 酸",
+        "lines":  [
+                      "氨 气 和 盐 酸 ， 膦 和 次 氯 酸"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q16_option_C.png",
+        "width":  1242,
+        "height":  423,
+        "text":  "亚 硝 酸 和 氯 化 氢 ， 磷 酸\n和 氯 化 氢",
+        "lines":  [
+                      "亚 硝 酸 和 氯 化 氢 ， 磷 酸",
+                      "和 氯 化 氢"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q16_option_D.png",
+        "width":  1242,
+        "height":  423,
+        "text":  "亚 硝 酸 和 氯 化 氢 ， 膦 和\n次 氯 酸",
+        "lines":  [
+                      "亚 硝 酸 和 氯 化 氢 ， 膦 和",
+                      "次 氯 酸"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q16_stem.png",
+        "width":  1638,
+        "height":  423,
+        "text":  "三 氯 化 氮 和 五 氯 化 磷 的 水 解 产\n物 分 别 是",
+        "lines":  [
+                      "三 氯 化 氮 和 五 氯 化 磷 的 水 解 产",
+                      "物 分 别 是"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q17_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q17_option_B.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q17_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "氢 化 锑",
+        "lines":  [
+                      "氢 化 锑"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q17_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "氢 化",
+        "lines":  [
+                      "氢 化"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q17_stem.png",
+        "width":  1659,
+        "height":  294,
+        "text":  "下 列 路 易 斯 碱 中 ， 碱 性 最 弱 的 是",
+        "lines":  [
+                      "下 列 路 易 斯 碱 中 ， 碱 性 最 弱 的 是"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q18_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q18_option_B.png",
+        "width":  1386,
+        "height":  297,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q18_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q18_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "氢 化 锑",
+        "lines":  [
+                      "氢 化 锑"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q18_option_E.png",
+        "width":  1368,
+        "height":  342,
+        "text":  "氢 化 铋",
+        "lines":  [
+                      "氢 化 铋"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q18_stem.png",
+        "width":  1602,
+        "height":  294,
+        "text":  "下 列 稳 定 性 最 强 的 是",
+        "lines":  [
+                      "下 列 稳 定 性 最 强 的 是"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q19_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "磷 酸 银",
+        "lines":  [
+                      "磷 酸 银"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q19_option_B.png",
+        "width":  1386,
+        "height":  297,
+        "text":  "焦 磷 酸 银",
+        "lines":  [
+                      "焦 磷 酸 银"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q19_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "三 氧 化 二 砷",
+        "lines":  [
+                      "三 氧 化 二 砷"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q19_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "三 氧 化 二 铋",
+        "lines":  [
+                      "三 氧 化 二 铋"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q19_option_E.png",
+        "width":  1368,
+        "height":  342,
+        "text":  "三 硫 化 二 砷",
+        "lines":  [
+                      "三 硫 化 二 砷"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q19_option_F.png",
+        "width":  1368,
+        "height":  342,
+        "text":  "三 硫 化 二 铋",
+        "lines":  [
+                      "三 硫 化 二 铋"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q19_stem.png",
+        "width":  1602,
+        "height":  294,
+        "text":  "下 列 物 质 是 黄 色 的 是",
+        "lines":  [
+                      "下 列 物 质 是 黄 色 的 是"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q20_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q20_option_B.png",
+        "width":  1386,
+        "height":  297,
+        "text":  "Sb2S3",
+        "lines":  [
+                      "Sb2S3"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q20_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q20_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "AS2S 5",
+        "lines":  [
+                      "AS2S 5"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q20_option_E.png",
+        "width":  1368,
+        "height":  342,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q20_stem.png",
+        "width":  1638,
+        "height":  423,
+        "text":  "下 列 硫 化 物 中 ， 只 能 溶 于 酸 不\n能 溶 于 硫 化 钅 内 的 是",
+        "lines":  [
+                      "下 列 硫 化 物 中 ， 只 能 溶 于 酸 不",
+                      "能 溶 于 硫 化 钅 内 的 是"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q21_answer_01.png",
+        "width":  1524,
+        "height":  219,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q21_option_A.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "Zn S",
+        "lines":  [
+                      "Zn S"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q21_option_B.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "AS2S 3",
+        "lines":  [
+                      "AS2S 3"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q21_option_C.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "",
+        "lines":  [
+
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q21_option_D.png",
+        "width":  1212,
+        "height":  297,
+        "text":  "SnS",
+        "lines":  [
+                      "SnS"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q21_stem.png",
+        "width":  1602,
+        "height":  294,
+        "text":  "能 够 溶 于 过 硫 化 钅 内 的 硫 化 物 有",
+        "lines":  [
+                      "能 够 溶 于 过 硫 化 钅 内 的 硫 化 物 有"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q22_stem.png",
+        "width":  1578,
+        "height":  972,
+        "text":  "除 去 NO 中 少 量 的 N02 ， 请 写\n清 楚 操 作 与 反 应 方 程 。",
+        "lines":  [
+                      "除 去 NO 中 少 量 的 N02 ， 请 写",
+                      "清 楚 操 作 与 反 应 方 程 。"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q23_stem.png",
+        "width":  1560,
+        "height":  972,
+        "text":  "分 离 P043 一 与 N03 ， 讠 青 与 冫 目\n楚 操 作 与 反 应 方 程 。",
+        "lines":  [
+                      "分 离 P043 一 与 N03 ， 讠 青 与 冫 目",
+                      "楚 操 作 与 反 应 方 程 。"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q24_stem.png",
+        "width":  1590,
+        "height":  972,
+        "text":  "鉴 另 刂 As033 一 与 As043 一 ， 讠 目 与\n、 主 冖\n清 楚 操 作 与 反 应 方 程 。",
+        "lines":  [
+                      "鉴 另 刂 As033 一 与 As043 一 ， 讠 目 与",
+                      "、 主 冖",
+                      "清 楚 操 作 与 反 应 方 程 。"
+                  ],
+        "error":  null
+    },
+    {
+        "file":  "q25_stem.png",
+        "width":  1551,
+        "height":  972,
+        "text":  "分 呙 Sb3+ 与 Bi3+ ， 与 冫 目 疋\n操 作 与 反 应 方 程 。",
+        "lines":  [
+                      "分 呙 Sb3+ 与 Bi3+ ， 与 冫 目 疋",
+                      "操 作 与 反 应 方 程 。"
+                  ],
+        "error":  null
+    }
+]
