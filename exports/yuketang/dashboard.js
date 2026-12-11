@@ -29,7 +29,9 @@ const state = {
   practiceAnswered: new Set(),
   practiceCorrect: new Set(),
   practiceWrong: new Set(),
-  practiceAutoSubmitTimer: null
+  practiceAutoSubmitTimer: null,
+  practiceSwipeStart: null,
+  suppressPracticeClickUntil: 0
 };
 
 const elements = {
@@ -924,8 +926,64 @@ function submitPracticeAnswer() {
 }
 
 function nextPracticeQuestion() {
-  state.practiceIndex += 1;
+  state.practiceIndex = Math.min(
+    state.practiceQuestions.length,
+    state.practiceIndex + 1
+  );
   renderPractice();
+}
+
+function previousPracticeQuestion() {
+  state.practiceIndex = Math.max(0, state.practiceIndex - 1);
+  renderPractice();
+}
+
+function startPracticeSwipe(event) {
+  if (event.isPrimary === false || event.button !== 0) {
+    return;
+  }
+  state.practiceSwipeStart = {
+    pointerId: event.pointerId,
+    x: event.clientX,
+    y: event.clientY
+  };
+  try {
+    elements.practiceCard.setPointerCapture(event.pointerId);
+  } catch {
+    // Pointer capture is an enhancement; the gesture still works without it.
+  }
+}
+
+function endPracticeSwipe(event) {
+  const start = state.practiceSwipeStart;
+  state.practiceSwipeStart = null;
+  if (!start || start.pointerId !== event.pointerId) {
+    return;
+  }
+
+  const deltaX = event.clientX - start.x;
+  const deltaY = event.clientY - start.y;
+  if (
+    Math.abs(deltaX) < 56 ||
+    Math.abs(deltaX) <= Math.abs(deltaY) * 1.25
+  ) {
+    return;
+  }
+
+  state.suppressPracticeClickUntil = performance.now() + 350;
+  if (deltaX > 0) {
+    previousPracticeQuestion();
+  } else {
+    nextPracticeQuestion();
+  }
+}
+
+function preventClickAfterPracticeSwipe(event) {
+  if (performance.now() >= state.suppressPracticeClickUntil) {
+    return;
+  }
+  event.preventDefault();
+  event.stopPropagation();
 }
 
 function bindEvents() {
@@ -1111,6 +1169,12 @@ function bindEvents() {
   });
   elements.nextPracticeQuestion.addEventListener("click", nextPracticeQuestion);
   elements.restartPractice.addEventListener("click", resetPractice);
+  elements.practiceCard.addEventListener("pointerdown", startPracticeSwipe);
+  elements.practiceCard.addEventListener("pointerup", endPracticeSwipe);
+  elements.practiceCard.addEventListener("pointercancel", () => {
+    state.practiceSwipeStart = null;
+  });
+  elements.practiceCard.addEventListener("click", preventClickAfterPracticeSwipe, true);
   elements.openQuestionPicker.addEventListener("click", () => {
     renderQuestionPicker();
     elements.questionPicker.showModal();

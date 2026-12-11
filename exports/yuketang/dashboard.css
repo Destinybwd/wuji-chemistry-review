@@ -1118,6 +1118,7 @@ h2 {
 .practice-card {
   min-height: 540px;
   padding: 28px;
+  touch-action: pan-y;
 }
 
 .practice-question-meta {
