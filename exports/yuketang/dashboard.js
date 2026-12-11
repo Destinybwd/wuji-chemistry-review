@@ -23,6 +23,8 @@ const state = {
   allQuestionTimers: new Map(),
   wrongStats: new Map(),
   practiceQuestions: [],
+  practiceOriginalQuestions: [],
+  practiceShuffled: false,
   practiceIndex: 0,
   practiceSelected: new Set(),
   practiceSubmitted: false,
@@ -64,6 +66,8 @@ const elements = {
   practiceWrongCount: document.querySelector("#practice-wrong"),
   practiceRate: document.querySelector("#practice-rate"),
   restartPractice: document.querySelector("#restart-practice"),
+  shufflePractice: document.querySelector("#shuffle-practice"),
+  restorePracticeOrder: document.querySelector("#restore-practice-order"),
   practiceCard: document.querySelector("#practice-card"),
   practiceType: document.querySelector("#practice-type"),
   practiceNumber: document.querySelector("#practice-number"),
@@ -617,7 +621,7 @@ function renderQuestion() {
 
 function buildPracticeQuestions() {
   const supportedTypes = new Set(["单选题", "多选题", "填空题"]);
-  state.practiceQuestions = state.uniqueBank.exams.flatMap((exam) =>
+  state.practiceOriginalQuestions = state.uniqueBank.exams.flatMap((exam) =>
     exam.questions
       .filter((question) => supportedTypes.has(question.type))
       .map((question) => ({
@@ -625,6 +629,9 @@ function buildPracticeQuestions() {
         examTitle: question.examTitle || exam.title
       }))
   );
+  state.practiceQuestions = [...state.practiceOriginalQuestions];
+  state.practiceShuffled = false;
+  elements.restorePracticeOrder.hidden = true;
   elements.navPracticeCount.textContent = state.practiceQuestions.length;
   elements.pickerCount.textContent = state.practiceQuestions.length;
 }
@@ -774,6 +781,7 @@ function renderPractice() {
   updatePracticeStats();
 
   if (state.practiceIndex >= state.practiceQuestions.length) {
+    delete elements.practiceCard.dataset.questionId;
     elements.practiceType.textContent = "本轮完成";
     elements.practiceNumber.textContent = "";
     elements.practiceSource.textContent = "";
@@ -791,6 +799,7 @@ function renderPractice() {
   }
 
   const question = state.practiceQuestions[state.practiceIndex];
+  elements.practiceCard.dataset.questionId = question.id;
   state.practiceSelected = new Set();
   state.practiceSubmitted = false;
 
@@ -856,6 +865,25 @@ function resetPractice() {
   state.practiceCorrect = new Set();
   state.practiceWrong = new Set();
   renderPractice();
+}
+
+function shufflePracticeQuestions() {
+  const shuffled = [...state.practiceQuestions];
+  for (let index = shuffled.length - 1; index > 0; index -= 1) {
+    const randomIndex = Math.floor(Math.random() * (index + 1));
+    [shuffled[index], shuffled[randomIndex]] = [shuffled[randomIndex], shuffled[index]];
+  }
+  state.practiceQuestions = shuffled;
+  state.practiceShuffled = true;
+  elements.restorePracticeOrder.hidden = false;
+  resetPractice();
+}
+
+function restorePracticeOrder() {
+  state.practiceQuestions = [...state.practiceOriginalQuestions];
+  state.practiceShuffled = false;
+  elements.restorePracticeOrder.hidden = true;
+  resetPractice();
 }
 
 function submitPracticeAnswer() {
@@ -1169,6 +1197,8 @@ function bindEvents() {
   });
   elements.nextPracticeQuestion.addEventListener("click", nextPracticeQuestion);
   elements.restartPractice.addEventListener("click", resetPractice);
+  elements.shufflePractice.addEventListener("click", shufflePracticeQuestions);
+  elements.restorePracticeOrder.addEventListener("click", restorePracticeOrder);
   elements.practiceCard.addEventListener("pointerdown", startPracticeSwipe);
   elements.practiceCard.addEventListener("pointerup", endPracticeSwipe);
   elements.practiceCard.addEventListener("pointercancel", () => {

@@ -1096,6 +1096,32 @@ h2 {
   font-size: 11px;
 }
 
+.shuffle-practice,
+.restore-practice-order {
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+  border: 1px solid #cfe1c4;
+  border-radius: 10px;
+  color: var(--green);
+  background: #f2f8ec;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.shuffle-practice:hover,
+.restore-practice-order:hover {
+  border-color: #a9c99a;
+  background: #e9f4df;
+}
+
+.restore-practice-order {
+  border-color: var(--line);
+  color: var(--muted);
+  background: white;
+  font-weight: 400;
+}
+
 .browse-questions {
   display: flex;
   align-items: center;
@@ -1955,9 +1981,16 @@ h2 {
   }
 
   .browse-questions,
-  .restart-button {
+  .restart-button,
+  .shuffle-practice,
+  .restore-practice-order {
     min-height: 44px;
     margin-top: 0;
+  }
+
+  .shuffle-practice,
+  .restore-practice-order {
+    grid-column: 1 / -1;
   }
 
   .practice-question-meta {
