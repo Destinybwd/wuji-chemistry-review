@@ -975,17 +975,66 @@ function startPracticeSwipe(event) {
     x: event.clientX,
     y: event.clientY
   };
-  try {
-    elements.practiceCard.setPointerCapture(event.pointerId);
-  } catch {
-    // Pointer capture is an enhancement; the gesture still works without it.
+}
+
+function startPracticeTouch(event) {
+  if (event.touches.length !== 1) {
+    return;
   }
+  const touch = event.touches[0];
+  state.practiceSwipeStart = {
+    pointerId: null,
+    x: touch.clientX,
+    y: touch.clientY
+  };
+}
+
+function movePracticeSwipe(event) {
+  const start = state.practiceSwipeStart;
+  if (
+    !start ||
+    (event.pointerId != null && start.pointerId !== event.pointerId)
+  ) {
+    return;
+  }
+
+  const deltaX = event.clientX - start.x;
+  const deltaY = event.clientY - start.y;
+  if (
+    Math.abs(deltaX) < 56 ||
+    Math.abs(deltaX) <= Math.abs(deltaY) * 1.25
+  ) {
+    return;
+  }
+
+  state.practiceSwipeStart = null;
+  state.suppressPracticeClickUntil = performance.now() + 350;
+  if (deltaX > 0) {
+    previousPracticeQuestion();
+  } else {
+    nextPracticeQuestion();
+  }
+}
+
+function movePracticeTouch(event) {
+  if (event.touches.length !== 1) {
+    return;
+  }
+  const touch = event.touches[0];
+  movePracticeSwipe({
+    pointerId: null,
+    clientX: touch.clientX,
+    clientY: touch.clientY
+  });
 }
 
 function endPracticeSwipe(event) {
   const start = state.practiceSwipeStart;
   state.practiceSwipeStart = null;
-  if (!start || start.pointerId !== event.pointerId) {
+  if (
+    !start ||
+    (event.pointerId != null && start.pointerId !== event.pointerId)
+  ) {
     return;
   }
 
@@ -1004,6 +1053,18 @@ function endPracticeSwipe(event) {
   } else {
     nextPracticeQuestion();
   }
+}
+
+function endPracticeTouch(event) {
+  const touch = event.changedTouches[0];
+  if (!touch) {
+    return;
+  }
+  endPracticeSwipe({
+    pointerId: null,
+    clientX: touch.clientX,
+    clientY: touch.clientY
+  });
 }
 
 function preventClickAfterPracticeSwipe(event) {
@@ -1200,8 +1261,23 @@ function bindEvents() {
   elements.shufflePractice.addEventListener("click", shufflePracticeQuestions);
   elements.restorePracticeOrder.addEventListener("click", restorePracticeOrder);
   elements.practiceCard.addEventListener("pointerdown", startPracticeSwipe);
-  elements.practiceCard.addEventListener("pointerup", endPracticeSwipe);
-  elements.practiceCard.addEventListener("pointercancel", () => {
+  elements.practiceCard.addEventListener("touchstart", startPracticeTouch, {
+    passive: true
+  });
+  elements.practiceCard.addEventListener("touchmove", movePracticeTouch, {
+    passive: true
+  });
+  elements.practiceCard.addEventListener("touchend", endPracticeTouch, {
+    passive: true
+  });
+  elements.practiceCard.addEventListener("touchcancel", () => {
+    state.practiceSwipeStart = null;
+  });
+  window.addEventListener("pointermove", movePracticeSwipe);
+  window.addEventListener("mousemove", movePracticeSwipe);
+  window.addEventListener("pointerup", endPracticeSwipe);
+  window.addEventListener("mouseup", endPracticeSwipe);
+  window.addEventListener("pointercancel", () => {
     state.practiceSwipeStart = null;
   });
   elements.practiceCard.addEventListener("click", preventClickAfterPracticeSwipe, true);
