@@ -1,12 +1,19 @@
-# 高等物理化学 A2 复习题
+# 高等物理化学手机题库
 
 - 来源：雨课堂“A2复习题(1)”
 - 原始页数：43 页
 - 题目：42 道
-- 选择题：30 道，正确答案已全部取得
+- 可练习选择题：30 道
 - 主观题：12 道
-- 图片：images/page-001.png 至 images/page-043.png
-- 结构数据：question_bank.json
-- 表格数据：question_bank.csv
+- 选择题答案：已全部提取
+- `index.html`：手机竖屏复习应用
+- `question_bank.json`：应用结构化题库
+- `question_bank.csv`：原始提取表格
+- `slides_extracted.json`：逐页 DOM 提取数据
+- `images/page-001.png` 至 `page-043.png`：带答案状态的原始页截图
+- `images_clean/page-001.jpg` 至 `page-043.jpg`：去除答案标记、用于练习的题图
+
+功能包括即时判题、全部题目作答、上一题/下一题、左右滑动、随机顺序、
+题号预览、错题记录与排序、错题练习和重置确认。
 
 部分公式、电路图和示意图在平台中以图片形式存在，因此题目原图是准确内容来源。

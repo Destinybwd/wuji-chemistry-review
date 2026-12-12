@@ -1,0 +1,1173 @@
+[
+  {
+    "bullets": [],
+    "coursewareHeight": 511.3125305175781,
+    "coursewareWidth": 909.0000610351562,
+    "page": 1,
+    "submitStyle": ""
+  },
+  {
+    "bullets": [
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "A",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 41.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "B",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 54.0556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "C",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 66.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": true,
+        "correct": true,
+        "label": "D",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 79.0556%;",
+        "wrong": false
+      }
+    ],
+    "coursewareHeight": 511.3125305175781,
+    "coursewareWidth": 909.0000610351562,
+    "page": 2,
+    "submitStyle": "width: 12.6562%; height: 6%; left: 73.125%; top: 90.6204%;"
+  },
+  {
+    "bullets": [
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "A",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 41.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": true,
+        "correct": true,
+        "label": "B",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 54.0556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "C",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 66.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "D",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 79.0556%;",
+        "wrong": false
+      }
+    ],
+    "coursewareHeight": 511.3125305175781,
+    "coursewareWidth": 909.0000610351562,
+    "page": 3,
+    "submitStyle": "width: 12.6562%; height: 6%; left: 73.125%; top: 90.6204%;"
+  },
+  {
+    "bullets": [
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "A",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 41.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "B",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 54.0556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "C",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 66.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": true,
+        "correct": true,
+        "label": "D",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 79.0556%;",
+        "wrong": false
+      }
+    ],
+    "coursewareHeight": 511.3125305175781,
+    "coursewareWidth": 909.0000610351562,
+    "page": 4,
+    "submitStyle": "width: 12.6562%; height: 6%; left: 73.125%; top: 90.6204%;"
+  },
+  {
+    "bullets": [
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "A",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 41.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "B",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 54.0556%;",
+        "wrong": false
+      },
+      {
+        "chosen": true,
+        "correct": true,
+        "label": "C",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 66.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "D",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 79.0556%;",
+        "wrong": false
+      }
+    ],
+    "coursewareHeight": 511.3125305175781,
+    "coursewareWidth": 909.0000610351562,
+    "page": 5,
+    "submitStyle": "width: 12.6562%; height: 6%; left: 73.125%; top: 90.6204%;"
+  },
+  {
+    "bullets": [
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "A",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 41.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "B",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 54.0556%;",
+        "wrong": false
+      },
+      {
+        "chosen": true,
+        "correct": true,
+        "label": "C",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 66.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "D",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 79.0556%;",
+        "wrong": false
+      }
+    ],
+    "coursewareHeight": 511.3125305175781,
+    "coursewareWidth": 909.0000610351562,
+    "page": 6,
+    "submitStyle": "width: 12.6562%; height: 6%; left: 73.125%; top: 90.6204%;"
+  },
+  {
+    "bullets": [
+      {
+        "chosen": true,
+        "correct": true,
+        "label": "A",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 41.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "B",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 54.0556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "C",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 66.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "D",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 79.0556%;",
+        "wrong": false
+      }
+    ],
+    "coursewareHeight": 511.3125305175781,
+    "coursewareWidth": 909.0000610351562,
+    "page": 7,
+    "submitStyle": "width: 12.6562%; height: 6%; left: 73.125%; top: 90.6204%;"
+  },
+  {
+    "bullets": [
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "A",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 41.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "B",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 54.0556%;",
+        "wrong": false
+      },
+      {
+        "chosen": true,
+        "correct": true,
+        "label": "C",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 66.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "D",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 79.0556%;",
+        "wrong": false
+      }
+    ],
+    "coursewareHeight": 511.3125305175781,
+    "coursewareWidth": 909.0000610351562,
+    "page": 8,
+    "submitStyle": "width: 12.6562%; height: 6%; left: 73.125%; top: 90.6204%;"
+  },
+  {
+    "bullets": [
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "A",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 41.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "B",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 54.0556%;",
+        "wrong": false
+      },
+      {
+        "chosen": true,
+        "correct": true,
+        "label": "C",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 66.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "D",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 79.0556%;",
+        "wrong": false
+      }
+    ],
+    "coursewareHeight": 511.3125305175781,
+    "coursewareWidth": 909.0000610351562,
+    "page": 9,
+    "submitStyle": "width: 12.6562%; height: 6%; left: 73.125%; top: 90.6204%;"
+  },
+  {
+    "bullets": [
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "A",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 41.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "B",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 54.0556%;",
+        "wrong": false
+      },
+      {
+        "chosen": true,
+        "correct": true,
+        "label": "C",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 66.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "D",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 79.0556%;",
+        "wrong": false
+      }
+    ],
+    "coursewareHeight": 511.3125305175781,
+    "coursewareWidth": 909.0000610351562,
+    "page": 10,
+    "submitStyle": "width: 12.6562%; height: 6%; left: 73.125%; top: 90.6204%;"
+  },
+  {
+    "bullets": [
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "A",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 41.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "B",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 54.0556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "C",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 66.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": true,
+        "correct": true,
+        "label": "D",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 79.0556%;",
+        "wrong": false
+      }
+    ],
+    "coursewareHeight": 511.3125305175781,
+    "coursewareWidth": 909.0000610351562,
+    "page": 11,
+    "submitStyle": "width: 12.6562%; height: 6%; left: 73.125%; top: 90.6204%;"
+  },
+  {
+    "bullets": [
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "A",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 41.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "B",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 54.0556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "C",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 66.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": true,
+        "correct": true,
+        "label": "D",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 79.0556%;",
+        "wrong": false
+      }
+    ],
+    "coursewareHeight": 511.3125305175781,
+    "coursewareWidth": 909.0000610351562,
+    "page": 12,
+    "submitStyle": "width: 12.6562%; height: 6%; left: 73.125%; top: 90.6204%;"
+  },
+  {
+    "bullets": [
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "A",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 41.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "B",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 54.0556%;",
+        "wrong": false
+      },
+      {
+        "chosen": true,
+        "correct": true,
+        "label": "C",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 66.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "D",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 79.0556%;",
+        "wrong": false
+      }
+    ],
+    "coursewareHeight": 511.3125305175781,
+    "coursewareWidth": 909.0000610351562,
+    "page": 13,
+    "submitStyle": "width: 12.6562%; height: 6%; left: 73.125%; top: 90.6204%;"
+  },
+  {
+    "bullets": [
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "A",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 41.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": true,
+        "correct": true,
+        "label": "B",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 54.0556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "C",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 66.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "D",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 79.0556%;",
+        "wrong": false
+      }
+    ],
+    "coursewareHeight": 511.3125305175781,
+    "coursewareWidth": 909.0000610351562,
+    "page": 14,
+    "submitStyle": "width: 12.6562%; height: 6%; left: 73.125%; top: 90.6204%;"
+  },
+  {
+    "bullets": [
+      {
+        "chosen": false,
+        "correct": true,
+        "label": "A",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 41.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": true,
+        "correct": false,
+        "label": "B",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 54.0556%;",
+        "wrong": true
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "C",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 66.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "D",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 79.0556%;",
+        "wrong": false
+      }
+    ],
+    "coursewareHeight": 511.3125305175781,
+    "coursewareWidth": 909.0000610351562,
+    "page": 15,
+    "submitStyle": "width: 12.6562%; height: 6%; left: 73.125%; top: 90.6204%;"
+  },
+  {
+    "bullets": [
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "A",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 41.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "B",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 54.0556%;",
+        "wrong": false
+      },
+      {
+        "chosen": true,
+        "correct": true,
+        "label": "C",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 66.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "D",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 79.0556%;",
+        "wrong": false
+      }
+    ],
+    "coursewareHeight": 511.3125305175781,
+    "coursewareWidth": 909.0000610351562,
+    "page": 16,
+    "submitStyle": "width: 12.6562%; height: 6%; left: 73.125%; top: 90.6204%;"
+  },
+  {
+    "bullets": [
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "A",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 41.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "B",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 54.0556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "C",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 66.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": true,
+        "correct": true,
+        "label": "D",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 79.0556%;",
+        "wrong": false
+      }
+    ],
+    "coursewareHeight": 511.3125305175781,
+    "coursewareWidth": 909.0000610351562,
+    "page": 17,
+    "submitStyle": "width: 12.6562%; height: 6%; left: 73.125%; top: 90.6204%;"
+  },
+  {
+    "bullets": [
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "A",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 41.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": true,
+        "correct": true,
+        "label": "B",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 54.0556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "C",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 66.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "D",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 79.0556%;",
+        "wrong": false
+      }
+    ],
+    "coursewareHeight": 511.3125305175781,
+    "coursewareWidth": 909.0000610351562,
+    "page": 18,
+    "submitStyle": "width: 12.6562%; height: 6%; left: 73.125%; top: 90.6204%;"
+  },
+  {
+    "bullets": [
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "A",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 41.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "B",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 54.0556%;",
+        "wrong": false
+      },
+      {
+        "chosen": true,
+        "correct": true,
+        "label": "C",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 66.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "D",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 79.0556%;",
+        "wrong": false
+      }
+    ],
+    "coursewareHeight": 511.3125305175781,
+    "coursewareWidth": 909.0000610351562,
+    "page": 19,
+    "submitStyle": "width: 12.6562%; height: 6%; left: 73.125%; top: 90.6204%;"
+  },
+  {
+    "bullets": [
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "A",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 41.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": true,
+        "correct": true,
+        "label": "B",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 54.0556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "C",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 66.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "D",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 79.0556%;",
+        "wrong": false
+      }
+    ],
+    "coursewareHeight": 511.3125305175781,
+    "coursewareWidth": 909.0000610351562,
+    "page": 20,
+    "submitStyle": "width: 12.6562%; height: 6%; left: 73.125%; top: 90.6204%;"
+  },
+  {
+    "bullets": [
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "A",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 41.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "B",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 54.0556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "C",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 66.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": true,
+        "correct": true,
+        "label": "D",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 79.0556%;",
+        "wrong": false
+      }
+    ],
+    "coursewareHeight": 511.3125305175781,
+    "coursewareWidth": 909.0000610351562,
+    "page": 21,
+    "submitStyle": "width: 12.6562%; height: 6%; left: 73.125%; top: 90.6204%;"
+  },
+  {
+    "bullets": [
+      {
+        "chosen": true,
+        "correct": true,
+        "label": "A",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 41.5625%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "B",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 54.0625%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "C",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 66.5625%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "D",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 79.0556%;",
+        "wrong": false
+      }
+    ],
+    "coursewareHeight": 511.3125305175781,
+    "coursewareWidth": 909.0000610351562,
+    "page": 22,
+    "submitStyle": "width: 12.6562%; height: 6%; left: 73.125%; top: 90.625%;"
+  },
+  {
+    "bullets": [
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "A",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 41.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": true,
+        "correct": true,
+        "label": "B",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 54.0556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "C",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 66.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "D",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 79.0556%;",
+        "wrong": false
+      }
+    ],
+    "coursewareHeight": 511.3125305175781,
+    "coursewareWidth": 909.0000610351562,
+    "page": 23,
+    "submitStyle": "width: 12.6562%; height: 6%; left: 73.125%; top: 90.6204%;"
+  },
+  {
+    "bullets": [
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "A",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 41.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": true,
+        "correct": true,
+        "label": "B",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 54.0556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "C",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 66.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "D",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 79.0556%;",
+        "wrong": false
+      }
+    ],
+    "coursewareHeight": 511.3125305175781,
+    "coursewareWidth": 909.0000610351562,
+    "page": 24,
+    "submitStyle": "width: 12.6562%; height: 6%; left: 73.125%; top: 90.6204%;"
+  },
+  {
+    "bullets": [
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "A",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 41.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "B",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 54.0556%;",
+        "wrong": false
+      },
+      {
+        "chosen": true,
+        "correct": true,
+        "label": "C",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 66.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "D",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 79.0556%;",
+        "wrong": false
+      }
+    ],
+    "coursewareHeight": 511.3125305175781,
+    "coursewareWidth": 909.0000610351562,
+    "page": 25,
+    "submitStyle": "width: 12.6562%; height: 6%; left: 73.125%; top: 90.6204%;"
+  },
+  {
+    "bullets": [
+      {
+        "chosen": false,
+        "correct": true,
+        "label": "A",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 41.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": true,
+        "correct": false,
+        "label": "B",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 54.0556%;",
+        "wrong": true
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "C",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 66.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "D",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 79.0556%;",
+        "wrong": false
+      }
+    ],
+    "coursewareHeight": 511.3125305175781,
+    "coursewareWidth": 909.0000610351562,
+    "page": 26,
+    "submitStyle": "width: 12.6562%; height: 6%; left: 73.125%; top: 90.6204%;"
+  },
+  {
+    "bullets": [
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "A",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 41.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "B",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 54.0556%;",
+        "wrong": false
+      },
+      {
+        "chosen": true,
+        "correct": true,
+        "label": "C",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 66.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "D",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 79.0556%;",
+        "wrong": false
+      }
+    ],
+    "coursewareHeight": 511.3125305175781,
+    "coursewareWidth": 909.0000610351562,
+    "page": 27,
+    "submitStyle": "width: 12.6562%; height: 6%; left: 73.125%; top: 90.6204%;"
+  },
+  {
+    "bullets": [
+      {
+        "chosen": true,
+        "correct": true,
+        "label": "A",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 41.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "B",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 54.0556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "C",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 66.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "D",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 79.0556%;",
+        "wrong": false
+      }
+    ],
+    "coursewareHeight": 511.3125305175781,
+    "coursewareWidth": 909.0000610351562,
+    "page": 28,
+    "submitStyle": "width: 12.6562%; height: 6%; left: 73.125%; top: 90.6204%;"
+  },
+  {
+    "bullets": [
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "A",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 41.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "B",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 54.0556%;",
+        "wrong": false
+      },
+      {
+        "chosen": true,
+        "correct": true,
+        "label": "C",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 66.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "D",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 79.0556%;",
+        "wrong": false
+      }
+    ],
+    "coursewareHeight": 511.3125305175781,
+    "coursewareWidth": 909.0000610351562,
+    "page": 29,
+    "submitStyle": "width: 12.6562%; height: 6%; left: 73.125%; top: 90.6204%;"
+  },
+  {
+    "bullets": [
+      {
+        "chosen": true,
+        "correct": true,
+        "label": "A",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 41.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "B",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 54.0556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "C",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 66.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "D",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 79.0556%;",
+        "wrong": false
+      }
+    ],
+    "coursewareHeight": 511.3125305175781,
+    "coursewareWidth": 909.0000610351562,
+    "page": 30,
+    "submitStyle": "width: 12.6562%; height: 6%; left: 73.125%; top: 90.6204%;"
+  },
+  {
+    "bullets": [
+      {
+        "chosen": true,
+        "correct": true,
+        "label": "A",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 41.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "B",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 54.0556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "C",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 66.5556%;",
+        "wrong": false
+      },
+      {
+        "chosen": false,
+        "correct": false,
+        "label": "D",
+        "style": "width: 4.21875%; height: 7.5%; left: 12.8906%; top: 79.0556%;",
+        "wrong": false
+      }
+    ],
+    "coursewareHeight": 511.3125305175781,
+    "coursewareWidth": 909.0000610351562,
+    "page": 31,
+    "submitStyle": "width: 12.6562%; height: 6%; left: 73.125%; top: 90.6204%;"
+  },
+  {
+    "bullets": [],
+    "coursewareHeight": 511.3125305175781,
+    "coursewareWidth": 909.0000610351562,
+    "page": 32,
+    "submitStyle": "width: 12.6562%; height: 6%; left: 73.125%; top: 90.6204%;"
+  },
+  {
+    "bullets": [],
+    "coursewareHeight": 511.3125305175781,
+    "coursewareWidth": 909.0000610351562,
+    "page": 33,
+    "submitStyle": "width: 12.6562%; height: 6%; left: 73.125%; top: 90.6204%;"
+  },
+  {
+    "bullets": [],
+    "coursewareHeight": 511.3125305175781,
+    "coursewareWidth": 909.0000610351562,
+    "page": 34,
+    "submitStyle": "width: 12.6562%; height: 6%; left: 73.125%; top: 90.6204%;"
+  },
+  {
+    "bullets": [],
+    "coursewareHeight": 511.3125305175781,
+    "coursewareWidth": 909.0000610351562,
+    "page": 35,
+    "submitStyle": "width: 12.6562%; height: 6%; left: 73.125%; top: 90.6204%;"
+  },
+  {
+    "bullets": [],
+    "coursewareHeight": 511.3125305175781,
+    "coursewareWidth": 909.0000610351562,
+    "page": 36,
+    "submitStyle": "width: 12.6562%; height: 6%; left: 73.125%; top: 90.6204%;"
+  },
+  {
+    "bullets": [],
+    "coursewareHeight": 511.3125305175781,
+    "coursewareWidth": 909.0000610351562,
+    "page": 37,
+    "submitStyle": "width: 12.6562%; height: 6%; left: 73.125%; top: 90.6204%;"
+  },
+  {
+    "bullets": [],
+    "coursewareHeight": 511.3125305175781,
+    "coursewareWidth": 909.0000610351562,
+    "page": 38,
+    "submitStyle": "width: 12.6562%; height: 6%; left: 73.125%; top: 90.6204%;"
+  },
+  {
+    "bullets": [],
+    "coursewareHeight": 511.3125305175781,
+    "coursewareWidth": 909.0000610351562,
+    "page": 39,
+    "submitStyle": "width: 12.6562%; height: 6%; left: 73.125%; top: 90.6204%;"
+  },
+  {
+    "bullets": [],
+    "coursewareHeight": 511.3125305175781,
+    "coursewareWidth": 909.0000610351562,
+    "page": 40,
+    "submitStyle": "width: 12.6562%; height: 6%; left: 73.125%; top: 90.6204%;"
+  },
+  {
+    "bullets": [],
+    "coursewareHeight": 511.3125305175781,
+    "coursewareWidth": 909.0000610351562,
+    "page": 41,
+    "submitStyle": "width: 12.6562%; height: 6%; left: 73.125%; top: 90.6204%;"
+  },
+  {
+    "bullets": [],
+    "coursewareHeight": 511.3125305175781,
+    "coursewareWidth": 909.0000610351562,
+    "page": 42,
+    "submitStyle": "width: 12.6562%; height: 6%; left: 73.125%; top: 90.6204%;"
+  },
+  {
+    "bullets": [],
+    "coursewareHeight": 511.3125305175781,
+    "coursewareWidth": 909.0000610351562,
+    "page": 43,
+    "submitStyle": "width: 12.6562%; height: 6%; left: 73.125%; top: 90.6204%;"
+  }
+]
