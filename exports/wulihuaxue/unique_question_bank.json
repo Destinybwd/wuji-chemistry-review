@@ -7,7 +7,7 @@
     "classroomId": 33569356,
     "logUrl": "https://www.yuketang.cn/v2/web/studentCards/33569356/7309551/59504519/ppt?cid=5464128"
   },
-  "generatedAt": "2026-12-12T06:24:20.586Z",
+  "generatedAt": "2026-12-12T06:27:11.238Z",
   "summary": {
     "examCount": 3,
     "originalQuestionCount": 42,
@@ -210,13 +210,13 @@
           "originalId": "physical-008",
           "type": "单选题",
           "score": 1,
-          "stem": "8.某电池电动势E与温度T ()的关系为 (伏),在298K工作时,则( )",
+          "stem": "8.某电池电动势 E 与温度 T 的关系为 E=1.9174+4×10⁻⁵(T-298)（伏），在 298K 工作时，则：",
           "stemOcr": "A B C D 不能确定 8.某电池电动势E与温度T ()的关系为 (伏),在298K工作时,则( ) 正确",
           "stemImage": "images_clean/page-009.jpg",
           "options": {
-            "A": "",
-            "B": "",
-            "C": "",
+            "A": "ΔS = 0",
+            "B": "ΔS < 0",
+            "C": "ΔS > 0",
             "D": "不能确定"
           },
           "answer": "C",
@@ -354,11 +354,11 @@
           "originalId": "physical-014",
           "type": "单选题",
           "score": 1,
-          "stem": "曲线1\n14.下列示意图描述了原电池和电解池中电极的极化规律, 其中表示 原电池阳极的是:( )",
+          "stem": "14.下列示意图描述了原电池和电解池中电极的极化规律，其中表示原电池阳极的是：",
           "stemOcr": "A 曲线1 B 曲线2 C 曲线3 D 曲线4 14.下列示意图描述了原电池和电解池中电极的极化规律, 其中表示 原电池阳极的是:( ) 错误",
           "stemImage": "images_clean/page-015.jpg",
           "options": {
-            "A": "",
+            "A": "曲线1",
             "B": "曲线2",
             "C": "曲线3",
             "D": "曲线4"
@@ -530,14 +530,14 @@
           "originalId": "physical-021",
           "type": "单选题",
           "score": 1,
-          "stem": "a1 和 a2可取任何值\n6.298K时,若要使电池Pb()(a1) |Pb(NO3)2()|Pb()(a2)的电池电动 势E为正直,则Pb在汞齐中的活度必定是( )",
+          "stem": "6.298K 时，若要使电池 Pb()(a1)|Pb(NO₃)₂()|Pb()(a2) 的电池电动势 E 为正值，则 Pb 在汞齐中的活度必定是：",
           "stemOcr": "A a1 > a2 B a1 = a2 C a1 < a2 D a1 和 a2可取任何值 6.298K时,若要使电池Pb()(a1) |Pb(NO3)2()|Pb()(a2)的电池电动 势E为正直,则Pb在汞齐中的活度必定是( ) 正确",
           "stemImage": "images_clean/page-022.jpg",
           "options": {
             "A": "a1 > a2",
             "B": "a1 = a2",
             "C": "a1 < a2",
-            "D": ""
+            "D": "a1 和 a2 可取任何值"
           },
           "answer": "A",
           "answerImages": [],
@@ -626,14 +626,14 @@
           "originalId": "physical-025",
           "type": "单选题",
           "score": 1,
-          "stem": "A 曲线1 B 曲线2 C 曲线3 D 曲线4 10.下列示意图描述了原电池和电解池中电极的极化规律, 其中表示 原电池阳极的是:( )",
+          "stem": "10.下列示意图描述了原电池和电解池中电极的极化规律，其中表示原电池阳极的是：",
           "stemOcr": "A 曲线1 B 曲线2 C 曲线3 D 曲线4 10.下列示意图描述了原电池和电解池中电极的极化规律, 其中表示 原电池阳极的是:( ) 错误",
           "stemImage": "images_clean/page-026.jpg",
           "options": {
-            "A": "",
-            "B": "",
-            "C": "",
-            "D": ""
+            "A": "曲线1",
+            "B": "曲线2",
+            "C": "曲线3",
+            "D": "曲线4"
           },
           "answer": "A",
           "answerImages": [],

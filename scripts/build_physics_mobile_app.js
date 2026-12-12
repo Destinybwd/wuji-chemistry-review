@@ -60,6 +60,45 @@ const extracted = {
     })
 };
 
+const QUESTION_OVERRIDES = {
+  8: {
+    stem: "8.某电池电动势 E 与温度 T 的关系为 E=1.9174+4×10⁻⁵(T-298)（伏），在 298K 工作时，则：",
+    options: {
+      A: "ΔS = 0",
+      B: "ΔS < 0",
+      C: "ΔS > 0",
+      D: "不能确定"
+    }
+  },
+  14: {
+    stem: "14.下列示意图描述了原电池和电解池中电极的极化规律，其中表示原电池阳极的是：",
+    options: {
+      A: "曲线1",
+      B: "曲线2",
+      C: "曲线3",
+      D: "曲线4"
+    }
+  },
+  21: {
+    stem: "6.298K 时，若要使电池 Pb()(a1)|Pb(NO₃)₂()|Pb()(a2) 的电池电动势 E 为正值，则 Pb 在汞齐中的活度必定是：",
+    options: {
+      A: "a1 > a2",
+      B: "a1 = a2",
+      C: "a1 < a2",
+      D: "a1 和 a2 可取任何值"
+    }
+  },
+  25: {
+    stem: "10.下列示意图描述了原电池和电解池中电极的极化规律，其中表示原电池阳极的是：",
+    options: {
+      A: "曲线1",
+      B: "曲线2",
+      C: "曲线3",
+      D: "曲线4"
+    }
+  }
+};
+
 const sectionDefinitions = [
   {
     quizId: "PHYS-A2-CHOICE-1",
@@ -103,6 +142,7 @@ const exams = sectionDefinitions.map((section, examIndex) => ({
       question.type !== "主观题" && !Object.keys(extractedOptions).length
         ? { A: "", B: "", C: "", D: "" }
         : extractedOptions;
+    const override = QUESTION_OVERRIDES[question.globalNumber];
     return {
       id: question.id,
       quizId: section.quizId,
@@ -112,10 +152,13 @@ const exams = sectionDefinitions.map((section, examIndex) => ({
       originalId: question.id,
       type: question.type,
       score: question.type === "单选题" ? 1 : 10,
-      stem: question.stem || "题目内容请查看原始图片。",
+      stem:
+        override?.stem ||
+        question.stem ||
+        "题目内容请查看原始图片。",
       stemOcr: question.rawText || question.stem || "",
       stemImage: `images_clean/page-${String(question.pageNumber).padStart(3, "0")}.jpg`,
-      options,
+      options: override?.options || options,
       answer: question.answer || "平台未提供文字答案，请查看原题图。",
       answerImages: [],
       explanation: "",
