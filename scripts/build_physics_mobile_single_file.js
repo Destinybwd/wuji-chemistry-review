@@ -98,7 +98,7 @@ const portraitWrapper = `<!doctype html>
       font-family: "Microsoft YaHei UI", "PingFang SC", sans-serif;
     }
     .phone-stage {
-      width: min(390px, calc(100vw - 24px));
+      width: min(406px, calc(100vw - 24px));
       height: min(844px, calc(100dvh - 24px));
       padding: 8px;
       border: 1px solid rgba(255, 255, 255, .16);

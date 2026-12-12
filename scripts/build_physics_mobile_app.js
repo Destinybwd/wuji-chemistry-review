@@ -99,6 +99,81 @@ const QUESTION_OVERRIDES = {
   }
 };
 
+const SUBJECTIVE_ANSWERS = {
+  31: `用稳态近似：d[B]/dt≈0，d[C]/dt≈0。
+[C]=k₂[A][B]/k₃，[B]=k₁[A]/(k₋₁+k₂[A])。
+所以 v(P)=d[P]/dt=k₁k₂[A]²/(k₋₁+k₂[A])。
+当 k₋₁≫k₂[A] 时，v≈(k₁k₂/k₋₁)[A]²，表现为二级反应。`,
+  32: `该反应为二级反应，r=k[OH⁻][CH₃COOC₂H₅]。两者初浓度相等时：
+k=x/[t·a(a-x)]。
+（1）k(298K)=0.107，k(308K)=0.204 dm³·mol⁻¹·s⁻¹。
+（2）活化能 Ea=49.4 kJ·mol⁻¹；k(288K)=5.33×10⁻²，10 min 分解分数为 24.2%。
+（3）k(293K)=7.58×10⁻²，半衰期 t½=1/(ka)=1.32×10³ s，约 22.0 min。`,
+  33: `（1）左极：Cu→Cu²⁺+2e⁻；右极：2AgAc(s)+2e⁻→2Ag(s)+2Ac⁻。
+电池反应：Cu(s)+2AgAc(s)→2Ag(s)+Cu²⁺+2Ac⁻。
+（2）dE/dT=(0.374-0.372)/10=2.00×10⁻⁴ V·K⁻¹。
+ΔG=-nFE=-71.8 kJ·mol⁻¹；
+ΔS=nF(dE/dT)=38.6 J·mol⁻¹·K⁻¹；
+ΔH=ΔG+TΔS=-60.3 kJ·mol⁻¹。
+（3）[Cu²⁺]=0.1、[Ac⁻]=0.2 mol·kg⁻¹。
+由 E=0.372 V 可求得 AgAc 的 Ksp≈1.9×10⁻³。`,
+  34: `按 Nernst 方程计算金属开始析出的阴极电势：
+Ag⁺/Ag：0.722 V；Ni²⁺/Ni：-0.280 V；
+Cd²⁺/Cd：-0.492 V；Fe²⁺/Fe：-0.499 V。
+a(H⁺)=0.001，故 H₂ 平衡电势为 -0.178 V。
+在 Ni 表面计入 0.24 V 氢超电势后，H₂ 约在 -0.418 V 析出。
+因此析出顺序为：Ag → Ni → H₂ → Cd → Fe。
+若只比较金属沉积，则顺序为 Ag → Ni → Cd → Fe。`,
+  35: `（1）负极：Pb+SO₄²⁻→PbSO₄+2e⁻；
+正极：S₂O₈²⁻+2e⁻→2SO₄²⁻。
+电池反应：Pb+S₂O₈²⁻→PbSO₄+SO₄²⁻。
+（2）a(SO₄²⁻)=0.131，
+E=2.401-(0.05916/2)lg(0.131)=2.427 V。
+（3）ΔS°=-46.9 J·K⁻¹·mol⁻¹；
+ΔS=ΔS°-R ln(0.131)=-30.0 J·K⁻¹·mol⁻¹；
+可逆热效应 Qrev=TΔS≈-8.94 kJ·mol⁻¹。
+（4）(∂E/∂T)p=ΔS/(2F)=-1.55×10⁻⁴ V·K⁻¹。`,
+  36: `半衰期与初始压力成反比，故为二级反应。
+（1）级数：2。
+（2）k(970K)=1/[39.2×1529]=1.67×10⁻⁵ kPa⁻¹·s⁻¹；
+k(1030K)=1/[48.0×212]=9.83×10⁻⁵ kPa⁻¹·s⁻¹。
+（3）由 Arrhenius 方程得 Ea≈2.45×10² kJ·mol⁻¹。
+（4）总压 64.0 kPa 时，N₂O 分压为 31.9 kPa。
+t=(1/31.9-1/53.3)/k(1030K)≈128 s。`,
+  37: `（1）Cd²⁺开始析出电势：
+E(Cd)=-0.403+(0.05916/2)lg0.1=-0.433 V；
+Zn²⁺开始析出电势：E(Zn)=-0.793 V。
+所以先析出 Cd。
+（2）Zn 开始析出时，Cd²⁺残留浓度约 6.8×10⁻¹⁴ mol·kg⁻¹。
+（3）a(H⁺)=10⁻⁷，H₂ 平衡电势为 -0.414 V；
+计超电势后在 Cd、Zn 上析氢分别约需 -0.894 V、-1.114 V，
+均比两种金属沉积更负，因此 H₂ 不影响分离。`,
+  38: `（1）Pt(s)|H₂(g)|OH⁻(aq)||H⁺(aq)|H₂(g)|Pt(s)。
+负极：H₂+2OH⁻→2H₂O+2e⁻；
+正极：2H⁺+2e⁻→H₂；
+总反应：H⁺+OH⁻→H₂O。
+（2）Pb(s)|PbO(s)|OH⁻(aq)|HgO(s)|Hg(l)。
+负极：Pb+2OH⁻→PbO+H₂O+2e⁻；
+正极：HgO+H₂O+2e⁻→Hg+2OH⁻；
+总反应：Pb+HgO→PbO+Hg。`,
+  39: `利用 ΔG°=-nFE°：
+Cu²⁺+e⁻→Cu⁺ 的 n=1；
+2E°(Cu²⁺/Cu)=E°(Cu²⁺/Cu⁺)+E°(Cu⁺/Cu)。
+E°(Cu²⁺/Cu⁺)=2×0.337-0.521=0.153 V。`,
+  40: `d[A]/dt=-(k₁+k₄)[A]
+d[B]/dt=k₁[A]-k₂[B]+k₃[C]²
+d[C]/dt=2k₂[B]-2k₃[C]²
+d[D]/dt=k₄[A]`,
+  41: `I=½Σmᵢzᵢ²
+=½[0.1×1²+0.2×2²+(0.1+2×0.2)×1²]
+=0.70 mol·kg⁻¹。`,
+  42: `Al₂(SO₄)₃→2Al³⁺+3SO₄²⁻。
+a(Al₂(SO₄)₃)=a(Al³⁺)²a(SO₄²⁻)³
+=(2mγ±)²(3mγ±)³
+=108m⁵γ±⁵。
+a±=[a(Al₂(SO₄)₃)]^(1/5)=108^(1/5)mγ±。`
+};
+
 const sectionDefinitions = [
   {
     quizId: "PHYS-A2-CHOICE-1",
@@ -159,7 +234,10 @@ const exams = sectionDefinitions.map((section, examIndex) => ({
       stemOcr: question.rawText || question.stem || "",
       stemImage: `images_clean/page-${String(question.pageNumber).padStart(3, "0")}.jpg`,
       options: override?.options || options,
-      answer: question.answer || "平台未提供文字答案，请查看原题图。",
+      answer:
+        SUBJECTIVE_ANSWERS[question.globalNumber] ||
+        question.answer ||
+        "平台未提供文字答案，请查看原题图。",
       answerImages: [],
       explanation: "",
       textQuality: "ocr",
@@ -237,6 +315,50 @@ writeJson("question_bank.json", bank);
 writeJson("unique_question_bank.json", uniqueBank);
 writeJs("question_bank.js", "__QUESTION_BANK__", bank);
 writeJs("unique_question_bank.js", "__UNIQUE_QUESTION_BANK__", uniqueBank);
+
+const csvEscape = (value) =>
+  `"${String(value ?? "").replaceAll('"', '""')}"`;
+const csvRows = [
+  [
+    "global_number",
+    "section",
+    "question_number",
+    "type",
+    "score",
+    "stem",
+    "option_a",
+    "option_b",
+    "option_c",
+    "option_d",
+    "answer",
+    "image"
+  ]
+];
+for (const exam of exams) {
+  for (const question of exam.questions) {
+    csvRows.push([
+      question.globalNumber,
+      question.examTitle,
+      question.number,
+      question.type,
+      question.score,
+      question.stem,
+      question.options.A || "",
+      question.options.B || "",
+      question.options.C || "",
+      question.options.D || "",
+      question.answer,
+      question.stemImage
+    ]);
+  }
+}
+fs.writeFileSync(
+  path.join(root, "question_bank.csv"),
+  `\uFEFF${csvRows
+    .map((row) => row.map(csvEscape).join(","))
+    .join("\r\n")}`,
+  "utf8"
+);
 
 console.log(
   JSON.stringify(
