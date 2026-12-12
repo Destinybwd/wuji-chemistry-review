@@ -14,12 +14,16 @@
 
 ## GitHub Pages
 
-推送到 `main` 分支后，`.github/workflows/pages.yml` 会发布
-`exports/yuketang` 到 GitHub Pages。
+推送到 `main` 分支后，`.github/workflows/pages.yml` 会发布无机化学和
+物理化学两套手机题库到 GitHub Pages。
 
 部署后的手机访问地址：
 
 <https://destinybwd.github.io/wuji-chemistry-review/>
+
+物理化学手机版：
+
+<https://destinybwd.github.io/wuji-chemistry-review/wulihuaxue/>
 
 ## 本地预览
 

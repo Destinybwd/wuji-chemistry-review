@@ -28,10 +28,16 @@ jobs:
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 
+      - name: Prepare combined site
+        run: |
+          mkdir -p _site/wulihuaxue
+          cp -R exports/yuketang/. _site/
+          cp -R exports/wulihuaxue/. _site/wulihuaxue/
+
       - name: Upload quiz site
         uses: actions/upload-pages-artifact@v3
         with:
-          path: exports/yuketang
+          path: _site
 
       - name: Deploy to GitHub Pages
         id: deployment
