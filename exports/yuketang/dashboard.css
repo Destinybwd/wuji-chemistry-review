@@ -1846,7 +1846,8 @@ h2 {
   #overview-view > .stats,
   #questions-view > .topbar,
   #questions-view > .unique-stats,
-  #practice-view > .topbar {
+  #practice-view > .topbar,
+  #mistakes-view .mistake-header-copy {
     display: none;
   }
 
