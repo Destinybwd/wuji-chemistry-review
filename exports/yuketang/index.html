@@ -194,8 +194,11 @@
             <div><dt>正确率</dt><dd id="practice-rate">0%</dd></div>
           </dl>
           <button class="browse-questions" id="open-question-picker" type="button">
-            浏览全部题目
-            <span id="picker-count">140</span>
+            <span class="browse-questions-label" id="browse-questions-label">浏览全部题目</span>
+            <span class="picker-count" id="picker-count">140</span>
+          </button>
+          <button class="practice-mode-exit" id="exit-mistake-practice" type="button" hidden>
+            返回全部练习
           </button>
           <button class="restart-button" id="restart-practice" type="button">重新开始</button>
           <button class="shuffle-practice" id="shuffle-practice" type="button">打乱顺序</button>
@@ -206,6 +209,7 @@
 
         <section class="practice-card" id="practice-card">
           <div class="practice-question-meta">
+            <span class="practice-mode-badge" id="practice-mode-badge" hidden>错题练习</span>
             <span class="type-badge" id="practice-type"></span>
             <span id="practice-number"></span>
             <span id="practice-source"></span>
@@ -254,7 +258,13 @@
           <h1>按答错次数从多到少排列</h1>
           <p class="page-subtitle">每次答错都会累计；答对不会清除历史错误次数。统计数据保存在本机浏览器中。</p>
         </div>
-        <button class="reset-mistakes" id="reset-mistakes" type="button">重置统计</button>
+        <div class="mistake-header-actions">
+          <button class="start-mistake-practice" id="start-mistake-practice" type="button">
+            开始错题练习
+            <span id="mistake-practice-count">0</span>
+          </button>
+          <button class="reset-mistakes" id="reset-mistakes" type="button">重置统计</button>
+        </div>
       </header>
 
       <section class="unique-stats" id="mistake-stats" aria-label="错题统计"></section>

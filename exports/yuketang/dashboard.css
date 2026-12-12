@@ -1137,13 +1137,29 @@ h2 {
   font-weight: 700;
 }
 
-.browse-questions span {
+.browse-questions .picker-count {
   min-width: 25px;
   padding: 3px 7px;
   border-radius: 999px;
   color: white;
   background: var(--green);
   font-size: 10px;
+}
+
+.browse-questions-label {
+  min-width: 0;
+}
+
+.practice-mode-exit {
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+  border: 1px solid #ddc4be;
+  border-radius: 10px;
+  color: var(--danger);
+  background: #fff8f5;
+  font-size: 11px;
+  font-weight: 700;
 }
 
 .practice-card {
@@ -1161,6 +1177,16 @@ h2 {
   gap: 10px;
   color: var(--muted);
   font-size: 11px;
+}
+
+.practice-mode-badge {
+  padding: 4px 8px;
+  border: 1px solid #e8c9c3;
+  border-radius: 999px;
+  color: var(--danger);
+  background: #fff4f1;
+  font-size: 10px;
+  font-weight: 700;
 }
 
 #practice-source {
@@ -1548,6 +1574,40 @@ h2 {
   font-weight: 700;
 }
 
+.mistake-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.start-mistake-practice {
+  padding: 10px 14px;
+  border: 1px solid #b8d5aa;
+  border-radius: 12px;
+  color: white;
+  background: var(--green);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.start-mistake-practice span {
+  display: inline-grid;
+  min-width: 22px;
+  min-height: 22px;
+  margin-left: 5px;
+  padding: 2px 6px;
+  place-items: center;
+  border-radius: 999px;
+  color: var(--green);
+  background: white;
+  font-size: 10px;
+}
+
+.start-mistake-practice:disabled {
+  cursor: default;
+  opacity: 0.45;
+}
+
 .mistake-panel {
   max-width: 1040px;
   margin: 0 auto;
@@ -1816,8 +1876,18 @@ h2 {
   .sync-status,
   .dedupe-summary,
   .practice-status-chip,
-  .reset-mistakes {
+  .mistake-header-actions {
     align-self: stretch;
+  }
+
+  .mistake-header-actions {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .start-mistake-practice,
+  .reset-mistakes {
+    min-height: 44px;
   }
 
   .dedupe-summary {
@@ -2023,6 +2093,7 @@ h2 {
   }
 
   .browse-questions,
+  .practice-mode-exit,
   .restart-button,
   .shuffle-practice,
   .restore-practice-order {
@@ -2031,7 +2102,8 @@ h2 {
   }
 
   .shuffle-practice,
-  .restore-practice-order {
+  .restore-practice-order,
+  .practice-mode-exit {
     grid-column: 1 / -1;
   }
 

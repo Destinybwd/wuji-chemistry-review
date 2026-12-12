@@ -22,6 +22,8 @@ const state = {
   allQuestionFillValues: new Map(),
   allQuestionTimers: new Map(),
   wrongStats: new Map(),
+  practiceMode: "all",
+  practiceAllQuestions: [],
   practiceQuestions: [],
   practiceOriginalQuestions: [],
   practiceShuffled: false,
@@ -66,9 +68,11 @@ const elements = {
   practiceWrongCount: document.querySelector("#practice-wrong"),
   practiceRate: document.querySelector("#practice-rate"),
   restartPractice: document.querySelector("#restart-practice"),
+  exitMistakePractice: document.querySelector("#exit-mistake-practice"),
   shufflePractice: document.querySelector("#shuffle-practice"),
   restorePracticeOrder: document.querySelector("#restore-practice-order"),
   practiceCard: document.querySelector("#practice-card"),
+  practiceModeBadge: document.querySelector("#practice-mode-badge"),
   practiceType: document.querySelector("#practice-type"),
   practiceNumber: document.querySelector("#practice-number"),
   practiceSource: document.querySelector("#practice-source"),
@@ -86,11 +90,14 @@ const elements = {
   openQuestionPicker: document.querySelector("#open-question-picker"),
   closeQuestionPicker: document.querySelector("#close-question-picker"),
   questionPicker: document.querySelector("#question-picker"),
+  browseQuestionsLabel: document.querySelector("#browse-questions-label"),
   pickerCount: document.querySelector("#picker-count"),
   pickerSummary: document.querySelector("#picker-summary"),
   pickerGrid: document.querySelector("#picker-grid"),
   mistakeStats: document.querySelector("#mistake-stats"),
   mistakeList: document.querySelector("#mistake-list"),
+  startMistakePractice: document.querySelector("#start-mistake-practice"),
+  mistakePracticeCount: document.querySelector("#mistake-practice-count"),
   resetMistakes: document.querySelector("#reset-mistakes"),
   resetMistakesDialog: document.querySelector("#reset-mistakes-dialog"),
   cancelResetMistakes: document.querySelector("#cancel-reset-mistakes"),
@@ -194,6 +201,8 @@ function renderMistakes() {
 
   elements.navMistakeCount.textContent = String(records.length);
   elements.resetMistakes.disabled = records.length === 0;
+  elements.startMistakePractice.disabled = records.length === 0;
+  elements.mistakePracticeCount.textContent = String(records.length);
   elements.mistakeStats.innerHTML = [
     [records.length, "道错题"],
     [totalWrong, "次累计答错"],
@@ -622,7 +631,7 @@ function renderQuestion() {
 
 function buildPracticeQuestions() {
   const supportedTypes = new Set(["单选题", "多选题", "填空题"]);
-  state.practiceOriginalQuestions = state.uniqueBank.exams.flatMap((exam) =>
+  state.practiceAllQuestions = state.uniqueBank.exams.flatMap((exam) =>
     exam.questions
       .filter((question) => supportedTypes.has(question.type))
       .map((question) => ({
@@ -630,19 +639,81 @@ function buildPracticeQuestions() {
         examTitle: question.examTitle || exam.title
       }))
   );
-  state.practiceQuestions = [...state.practiceOriginalQuestions];
+  state.practiceMode = "all";
+  state.practiceOriginalQuestions = [...state.practiceAllQuestions];
+  state.practiceQuestions = [...state.practiceAllQuestions];
   state.practiceShuffled = false;
   elements.restorePracticeOrder.hidden = true;
   elements.navPracticeCount.textContent = state.practiceQuestions.length;
-  elements.pickerCount.textContent = state.practiceQuestions.length;
+  updatePracticeModeUI();
+}
+
+function updatePracticeModeUI() {
+  const mistakeMode = state.practiceMode === "mistakes";
+  elements.practiceModeBadge.hidden = !mistakeMode;
+  elements.exitMistakePractice.hidden = !mistakeMode;
+  elements.browseQuestionsLabel.textContent =
+    mistakeMode ? "浏览错题" : "浏览全部题目";
+  elements.pickerCount.textContent = String(state.practiceQuestions.length);
+  elements.startMistakePractice.disabled = state.wrongStats.size === 0;
+  elements.mistakePracticeCount.textContent = String(state.wrongStats.size);
+}
+
+function loadPracticeQuestionSet(questions, mode, startIndex = 0) {
+  clearPracticeAutoSubmit();
+  state.practiceMode = mode;
+  state.practiceOriginalQuestions = [...questions];
+  state.practiceQuestions = [...questions];
+  state.practiceShuffled = false;
+  state.practiceIndex = Math.max(
+    0,
+    Math.min(startIndex, state.practiceQuestions.length)
+  );
+  state.practiceSelected = new Set();
+  state.practiceSubmitted = false;
+  state.practiceAnswered = new Set();
+  state.practiceCorrect = new Set();
+  state.practiceWrong = new Set();
+  elements.restorePracticeOrder.hidden = true;
+  updatePracticeModeUI();
+  renderPractice();
+}
+
+function startMistakePractice(questionId = "") {
+  const supportedTypes = new Set(["单选题", "多选题", "填空题"]);
+  const questions = sortedWrongStats()
+    .map(({ question }) => question)
+    .filter((question) => supportedTypes.has(question.type))
+    .map((question) => ({
+      ...question,
+      examTitle: question.examTitle || ""
+    }));
+  if (!questions.length) {
+    return;
+  }
+
+  const startIndex = questionId
+    ? Math.max(0, questions.findIndex((question) => question.id === questionId))
+    : 0;
+  setView("practice");
+  loadPracticeQuestionSet(questions, "mistakes", startIndex);
+}
+
+function startAllPractice() {
+  if (state.practiceMode !== "all") {
+    loadPracticeQuestionSet(state.practiceAllQuestions, "all");
+  }
+  setView("practice");
 }
 
 function renderQuestionPicker() {
   const completed = state.practiceAnswered.size;
   const correct = state.practiceCorrect.size;
   const wrong = state.practiceWrong.size;
+  const questionLabel =
+    state.practiceMode === "mistakes" ? "道错题" : "道题";
   elements.pickerSummary.textContent =
-    `共 ${state.practiceQuestions.length} 题 · 已答 ${completed} · 正确 ${correct} · 错误 ${wrong}`;
+    `共 ${state.practiceQuestions.length} ${questionLabel} · 已答 ${completed} · 正确 ${correct} · 错误 ${wrong}`;
   elements.pickerGrid.innerHTML = state.practiceQuestions
     .map((question, index) => {
       const isCurrent =
@@ -786,7 +857,10 @@ function renderPractice() {
     elements.practiceType.textContent = "本轮完成";
     elements.practiceNumber.textContent = "";
     elements.practiceSource.textContent = "";
-    elements.practiceStem.textContent = `已完成全部 ${state.practiceQuestions.length} 道可判题。你可以点击左侧“重新开始”再练习一轮。`;
+    const practiceLabel =
+      state.practiceMode === "mistakes" ? "错题" : "可判题";
+    elements.practiceStem.textContent =
+      `已完成全部 ${state.practiceQuestions.length} 道${practiceLabel}。你可以点击“重新开始”再练习一轮。`;
     elements.practiceStemImage.removeAttribute("src");
     elements.practiceStemImage.style.display = "none";
     elements.practiceOptions.innerHTML = "";
@@ -809,8 +883,9 @@ function renderPractice() {
   state.practiceSubmitted = false;
 
   elements.practiceType.textContent = question.type;
-  elements.practiceNumber.textContent =
-    `第 ${state.practiceIndex + 1} / ${state.practiceQuestions.length} 题`;
+  elements.practiceNumber.textContent = state.practiceMode === "mistakes"
+    ? `错题 ${state.practiceIndex + 1} / ${state.practiceQuestions.length}`
+    : `第 ${state.practiceIndex + 1} / ${state.practiceQuestions.length} 题`;
   elements.practiceSource.textContent =
     `${question.examTitle} · 原第 ${question.number} 题`;
   elements.practiceStem.textContent =
@@ -1091,6 +1166,10 @@ function bindEvents() {
     elements.navMistakes
   ]) {
     navButton.addEventListener("click", () => {
+      if (navButton === elements.navPractice) {
+        startAllPractice();
+        return;
+      }
       setView(navButton.dataset.view);
     });
   }
@@ -1270,6 +1349,7 @@ function bindEvents() {
   );
   elements.nextPracticeQuestion.addEventListener("click", nextPracticeQuestion);
   elements.restartPractice.addEventListener("click", resetPractice);
+  elements.exitMistakePractice.addEventListener("click", startAllPractice);
   elements.shufflePractice.addEventListener("click", shufflePracticeQuestions);
   elements.restorePracticeOrder.addEventListener("click", restorePracticeOrder);
   elements.practiceCard.addEventListener("pointerdown", startPracticeSwipe);
@@ -1323,18 +1403,10 @@ function bindEvents() {
       return;
     }
     const questionId = button.dataset.mistakeQuestion;
-    const practiceIndex = state.practiceQuestions.findIndex(
-      (question) => question.id === questionId
-    );
-    if (practiceIndex < 0) {
-      return;
-    }
-    clearPracticeAutoSubmit();
-    state.practiceIndex = practiceIndex;
-    state.practiceSelected = new Set();
-    state.practiceSubmitted = false;
-    setView("practice");
-    renderPractice();
+    startMistakePractice(questionId);
+  });
+  elements.startMistakePractice.addEventListener("click", () => {
+    startMistakePractice();
   });
   elements.resetMistakes.addEventListener("click", () => {
     if (state.wrongStats.size) {
