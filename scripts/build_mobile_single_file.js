@@ -109,19 +109,19 @@ dashboard =
 
 html = html
   .replace(
-    '<link rel="stylesheet" href="dashboard.css">',
+    /<link rel="stylesheet" href="dashboard\.css(?:\?[^"]*)?">/,
     `<style>\n${css}\n</style>`
   )
   .replace(
-    '<script src="question_bank.js"></script>',
+    /<script src="question_bank\.js(?:\?[^"]*)?"><\/script>/,
     inlineScript(questionBank)
   )
   .replace(
-    '<script src="unique_question_bank.js"></script>',
+    /<script src="unique_question_bank\.js(?:\?[^"]*)?"><\/script>/,
     inlineScript(uniqueBank)
   )
   .replace(
-    '<script src="dashboard.js"></script>',
+    /<script src="dashboard\.js(?:\?[^"]*)?"><\/script>/,
     inlineScript(dashboard)
   );
 
