@@ -92,30 +92,37 @@ const exams = sectionDefinitions.map((section, examIndex) => ({
     0
   ),
   questionCount: section.questions.length,
-  questions: section.questions.map((question) => ({
-    id: question.id,
-    quizId: section.quizId,
-    examTitle: section.title,
-    number: question.number,
-    globalNumber: question.globalNumber,
-    originalId: question.id,
-    type: question.type,
-    score: question.type === "单选题" ? 1 : 10,
-    stem: question.stem || "题目内容请查看原始图片。",
-    stemOcr: question.rawText || question.stem || "",
-    stemImage: `images_clean/page-${String(question.pageNumber).padStart(3, "0")}.jpg`,
-    options: Object.fromEntries(
+  questions: section.questions.map((question) => {
+    const extractedOptions = Object.fromEntries(
       Object.entries(question.options || {}).map(([label, option]) => [
         label,
         option.text || ""
       ])
-    ),
-    answer: question.answer || "平台未提供文字答案，请查看原题图。",
-    answerImages: [],
-    explanation: "",
-    textQuality: "ocr",
-    examIndex
-  }))
+    );
+    const options =
+      question.type !== "主观题" && !Object.keys(extractedOptions).length
+        ? { A: "", B: "", C: "", D: "" }
+        : extractedOptions;
+    return {
+      id: question.id,
+      quizId: section.quizId,
+      examTitle: section.title,
+      number: question.number,
+      globalNumber: question.globalNumber,
+      originalId: question.id,
+      type: question.type,
+      score: question.type === "单选题" ? 1 : 10,
+      stem: question.stem || "题目内容请查看原始图片。",
+      stemOcr: question.rawText || question.stem || "",
+      stemImage: `images_clean/page-${String(question.pageNumber).padStart(3, "0")}.jpg`,
+      options,
+      answer: question.answer || "平台未提供文字答案，请查看原题图。",
+      answerImages: [],
+      explanation: "",
+      textQuality: "ocr",
+      examIndex
+    };
+  })
 }));
 
 const source = {

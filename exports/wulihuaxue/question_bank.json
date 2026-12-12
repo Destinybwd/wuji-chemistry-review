@@ -7,7 +7,7 @@
     "classroomId": 33569356,
     "logUrl": "https://www.yuketang.cn/v2/web/studentCards/33569356/7309551/59504519/ppt?cid=5464128"
   },
-  "generatedAt": "2026-12-12T06:17:16.044Z",
+  "generatedAt": "2026-12-12T06:24:20.586Z",
   "summary": {
     "examCount": 3,
     "questionCount": 42,
@@ -619,7 +619,12 @@
           "stem": "A 曲线1 B 曲线2 C 曲线3 D 曲线4 10.下列示意图描述了原电池和电解池中电极的极化规律, 其中表示 原电池阳极的是:( )",
           "stemOcr": "A 曲线1 B 曲线2 C 曲线3 D 曲线4 10.下列示意图描述了原电池和电解池中电极的极化规律, 其中表示 原电池阳极的是:( ) 错误",
           "stemImage": "images_clean/page-026.jpg",
-          "options": {},
+          "options": {
+            "A": "",
+            "B": "",
+            "C": "",
+            "D": ""
+          },
           "answer": "A",
           "answerImages": [],
           "explanation": "",
