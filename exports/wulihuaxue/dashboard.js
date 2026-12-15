@@ -593,7 +593,7 @@ function renderQuestionList() {
   elements.listResultCount.textContent = `${visible.length} / ${state.uniqueBank.summary.uniqueQuestionCount}`;
   elements.listTitle.textContent = query || state.listType !== "all"
     ? "筛选结果"
-    : "从第 1 题开始";
+    : "题目列表";
 
   if (!visible.length) {
     elements.allQuestionList.innerHTML = '<div class="load-empty">没有找到匹配的题目</div>';

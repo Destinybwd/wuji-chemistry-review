@@ -7,7 +7,7 @@
     "classroomId": 33569356,
     "logUrl": "https://www.yuketang.cn/v2/web/studentCards/33569356/7309551/59504519/ppt?cid=5464128"
   },
-  "generatedAt": "2026-12-15T10:54:09.629Z",
+  "generatedAt": "2026-12-15T11:00:58.148Z",
   "summary": {
     "examCount": 3,
     "questionCount": 40,
@@ -759,6 +759,34 @@
           "examIndex": 2
         },
         {
+          "id": "physical-040",
+          "quizId": "PHYS-A2-SUBJECTIVE",
+          "examTitle": "主观题",
+          "number": 10,
+          "globalNumber": 40,
+          "originalId": "physical-040",
+          "type": "主观题",
+          "score": 10,
+          "stem": "1.运用质量作用定律写出复合反应中d[A]/dt、d[B]/dt、d[C]/dt、 d[D]/dt与各物质浓度之间的关系。反应为",
+          "stemOcr": "1.运用质量作用定律写出复合反应中d[A]/dt、d[B]/dt、d[C]/dt、 d[D]/dt与各物质浓度之间的关系。反应为 作答",
+          "stemImage": "images_clean/page-041.jpg",
+          "options": {},
+          "answer": "按 A→B、B→2C、2C→B、A→D 的质量作用速率：\nd[A]/dt=−(k₁+k₄)[A]\nd[B]/dt=k₁[A]−k₂[B]+k₃[C]²\nd[C]/dt=2k₂[B]−2k₃[C]²\nd[D]/dt=k₄[A]",
+          "workedAnswer": [
+            {
+              "text": "对 A → B、B → 2C、2C → B 和 A → D 分别应用质量作用定律。"
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mtable rowspacing=\"0.25em\" columnalign=\"right left\" columnspacing=\"0em\"><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mfrac><mrow><mi mathvariant=\"normal\">d</mi><mo stretchy=\"false\">[</mo><mi>A</mi><mo stretchy=\"false\">]</mo></mrow><mrow><mi mathvariant=\"normal\">d</mi><mi>t</mi></mrow></mfrac></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><mo>−</mo><mo stretchy=\"false\">(</mo><msub><mi>k</mi><mn>1</mn></msub><mo>+</mo><msub><mi>k</mi><mn>4</mn></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">[</mo><mi>A</mi><mo stretchy=\"false\">]</mo></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mfrac><mrow><mi mathvariant=\"normal\">d</mi><mo stretchy=\"false\">[</mo><mi>B</mi><mo stretchy=\"false\">]</mo></mrow><mrow><mi mathvariant=\"normal\">d</mi><mi>t</mi></mrow></mfrac></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><msub><mi>k</mi><mn>1</mn></msub><mo stretchy=\"false\">[</mo><mi>A</mi><mo stretchy=\"false\">]</mo><mo>−</mo><msub><mi>k</mi><mn>2</mn></msub><mo stretchy=\"false\">[</mo><mi>B</mi><mo stretchy=\"false\">]</mo><mo>+</mo><msub><mi>k</mi><mn>3</mn></msub><mo stretchy=\"false\">[</mo><mi>C</mi><msup><mo stretchy=\"false\">]</mo><mn>2</mn></msup></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mfrac><mrow><mi mathvariant=\"normal\">d</mi><mo stretchy=\"false\">[</mo><mi>C</mi><mo stretchy=\"false\">]</mo></mrow><mrow><mi mathvariant=\"normal\">d</mi><mi>t</mi></mrow></mfrac></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><mn>2</mn><msub><mi>k</mi><mn>2</mn></msub><mo stretchy=\"false\">[</mo><mi>B</mi><mo stretchy=\"false\">]</mo><mo>−</mo><mn>2</mn><msub><mi>k</mi><mn>3</mn></msub><mo stretchy=\"false\">[</mo><mi>C</mi><msup><mo stretchy=\"false\">]</mo><mn>2</mn></msup></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mfrac><mrow><mi mathvariant=\"normal\">d</mi><mo stretchy=\"false\">[</mo><mi>D</mi><mo stretchy=\"false\">]</mo></mrow><mrow><mi mathvariant=\"normal\">d</mi><mi>t</mi></mrow></mfrac></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><msub><mi>k</mi><mn>4</mn></msub><mo stretchy=\"false\">[</mo><mi>A</mi><mo stretchy=\"false\">]</mo></mrow></mstyle></mtd></mtr></mtable><annotation encoding=\"application/x-tex\">\\begin{aligned}\n      \\frac{\\mathrm{d}[A]}{\\mathrm{d}t}&amp;=-(k_1+k_4)[A]\\\\\n      \\frac{\\mathrm{d}[B]}{\\mathrm{d}t}&amp;=k_1[A]-k_2[B]+k_3[C]^2\\\\\n      \\frac{\\mathrm{d}[C]}{\\mathrm{d}t}&amp;=2k_2[B]-2k_3[C]^2\\\\\n      \\frac{\\mathrm{d}[D]}{\\mathrm{d}t}&amp;=k_4[A]\n    \\end{aligned}</annotation></semantics></math></span>",
+              "result": true
+            }
+          ],
+          "answerImages": [],
+          "explanation": "",
+          "textQuality": "ocr",
+          "examIndex": 2
+        },
+        {
           "id": "physical-032",
           "quizId": "PHYS-A2-SUBJECTIVE",
           "examTitle": "主观题",
@@ -819,6 +847,66 @@
             },
             {
               "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msub><mi>t</mi><mrow><mn>1</mn><mi mathvariant=\"normal\">/</mi><mn>2</mn></mrow></msub><mo>=</mo><mfrac><mn>1</mn><mrow><mi>k</mi><msub><mi>c</mi><mn>0</mn></msub></mrow></mfrac><mo>=</mo><mn>1.32</mn><mo>×</mo><msup><mn>10</mn><mn>3</mn></msup><mtext> </mtext><mi mathvariant=\"normal\">s</mi><mo>≃</mo><mn>22.0</mn><mtext> </mtext><mrow><mi mathvariant=\"normal\">m</mi><mi mathvariant=\"normal\">i</mi><mi mathvariant=\"normal\">n</mi></mrow></mrow><annotation encoding=\"application/x-tex\">t_{1/2}=\\frac{1}{kc_0}=1.32\\times10^3\\,\\mathrm{s}\\simeq22.0\\,\\mathrm{min}</annotation></semantics></math></span>",
+              "result": true
+            }
+          ],
+          "answerImages": [],
+          "explanation": "",
+          "textQuality": "ocr",
+          "examIndex": 2
+        },
+        {
+          "id": "physical-036",
+          "quizId": "PHYS-A2-SUBJECTIVE",
+          "examTitle": "主观题",
+          "number": 6,
+          "globalNumber": 36,
+          "originalId": "physical-036",
+          "type": "主观题",
+          "score": 10,
+          "stem": "N2O的热分解反应为 ，在一定温度下，反应的半衰 期与初始压力成反比。在970 K时，N2O的初始压力为39.2kPa， 测得半衰期为1529s；在1030 K时，N2O的初始压力为48.0 kPa， 测得半衰期为212s；（1）试判断该反应的级数；（2）计算两个 温度下的速率常数；（3）求反应的活化能；（4）在1030K时， 当N2O的初始压力为53.3 kPa时，计算总压达到64.0 kPa所需的 时间。",
+          "stemOcr": "N2O的热分解反应为 ，在一定温度下，反应的半衰 期与初始压力成反比。在970 K时，N2O的初始压力为39.2kPa， 测得半衰期为1529s；在1030 K时，N2O的初始压力为48.0 kPa， 测得半衰期为212s；（1）试判断该反应的级数；（2）计算两个 温度下的速率常数；（3）求反应的活化能；（4）在1030K时， 当N2O的初始压力为53.3 kPa时，计算总压达到64.0 kPa所需的 时间。 作答",
+          "stemImage": "images_clean/page-037.jpg",
+          "options": {},
+          "answer": "（1）t½∝1/p₀，故为二级反应。\n（2）恒温恒容，以 −½dp/dt=kₚp² 定义反应速率，积分得 kₚ=1/(2p₀t½)。\nkₚ(970 K)=8.34×10⁻⁶，kₚ(1030 K)=4.91×10⁻⁵ kPa⁻¹·s⁻¹。\n若按 N₂O 消耗速率 −dp/dt 定义常数，则分别为 1.67×10⁻⁵、9.83×10⁻⁵ kPa⁻¹·s⁻¹。\n（3）Eₐ=R ln[kₚ(1030 K)/kₚ(970 K)]/(1/970−1/1030)=245.5 kJ·mol⁻¹。\n（4）由 2N₂O→2N₂+O₂，总压达到 64.0 kPa 时，N₂O 分压 p=53.3−2(64.0−53.3)=31.9 kPa。\nt=(1/p−1/p₀)/(2kₚ)=128 s。",
+          "workedAnswer": [
+            {
+              "text": "（1）半衰期与初始压力成反比，故为二级反应。"
+            },
+            {
+              "text": "（2）恒温恒容，以反应计量归一后的速率定义 kₚ。"
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo>−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mfrac><mrow><mi mathvariant=\"normal\">d</mi><mi>p</mi></mrow><mrow><mi mathvariant=\"normal\">d</mi><mi>t</mi></mrow></mfrac><mo>=</mo><msub><mi>k</mi><mi>p</mi></msub><msup><mi>p</mi><mn>2</mn></msup><mo separator=\"true\">,</mo><mspace width=\"2em\"/><msub><mi>k</mi><mi>p</mi></msub><mo>=</mo><mfrac><mn>1</mn><mrow><mn>2</mn><msub><mi>p</mi><mn>0</mn></msub><msub><mi>t</mi><mrow><mn>1</mn><mi mathvariant=\"normal\">/</mi><mn>2</mn></mrow></msub></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">-\\frac12\\frac{\\mathrm{d}p}{\\mathrm{d}t}=k_p p^2,\\qquad k_p=\\frac{1}{2p_0t_{1/2}}</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msub><mi>k</mi><mrow><mi>p</mi><mo separator=\"true\">,</mo><mn>970</mn></mrow></msub><mo>=</mo><mn>8.34</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>6</mn></mrow></msup><mtext> </mtext><mrow><mi mathvariant=\"normal\">k</mi><mi mathvariant=\"normal\">P</mi><msup><mi mathvariant=\"normal\">a</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mtext> </mtext><msup><mi mathvariant=\"normal\">s</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow></mrow><annotation encoding=\"application/x-tex\">k_{p,970}=8.34\\times10^{-6}\\,\\mathrm{kPa^{-1}\\,s^{-1}}</annotation></semantics></math></span>",
+              "result": true
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msub><mi>k</mi><mrow><mi>p</mi><mo separator=\"true\">,</mo><mn>1030</mn></mrow></msub><mo>=</mo><mn>4.91</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>5</mn></mrow></msup><mtext> </mtext><mrow><mi mathvariant=\"normal\">k</mi><mi mathvariant=\"normal\">P</mi><msup><mi mathvariant=\"normal\">a</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mtext> </mtext><msup><mi mathvariant=\"normal\">s</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow></mrow><annotation encoding=\"application/x-tex\">k_{p,1030}=4.91\\times10^{-5}\\,\\mathrm{kPa^{-1}\\,s^{-1}}</annotation></semantics></math></span>",
+              "result": true
+            },
+            {
+              "text": "若按 N₂O 消耗速率定义常数，则分别为 1.67×10⁻⁵ 和 9.83×10⁻⁵ kPa⁻¹·s⁻¹。"
+            },
+            {
+              "text": "（3）由 Arrhenius 式求活化能。"
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mtable rowspacing=\"0.25em\" columnalign=\"right left\" columnspacing=\"0em\"><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><msub><mi>E</mi><mi>a</mi></msub></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><mfrac><mrow><mi>R</mi><mi>ln</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><msub><mi>k</mi><mrow><mi>p</mi><mo separator=\"true\">,</mo><mn>1030</mn></mrow></msub><mi mathvariant=\"normal\">/</mi><msub><mi>k</mi><mrow><mi>p</mi><mo separator=\"true\">,</mo><mn>970</mn></mrow></msub><mo stretchy=\"false\">)</mo></mrow><mrow><mn>1</mn><mi mathvariant=\"normal\">/</mi><mn>970</mn><mo>−</mo><mn>1</mn><mi mathvariant=\"normal\">/</mi><mn>1030</mn></mrow></mfrac></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow></mrow></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><mn>245.5</mn><mtext> </mtext><mrow><mi mathvariant=\"normal\">k</mi><mi mathvariant=\"normal\">J</mi><mtext> </mtext><mi mathvariant=\"normal\">m</mi><mi mathvariant=\"normal\">o</mi><msup><mi mathvariant=\"normal\">l</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow></mrow></mstyle></mtd></mtr></mtable><annotation encoding=\"application/x-tex\">\\begin{aligned}\n      E_a&amp;=\\frac{R\\ln(k_{p,1030}/k_{p,970})}{1/970-1/1030}\\\\\n      &amp;=245.5\\,\\mathrm{kJ\\,mol^{-1}}\n    \\end{aligned}</annotation></semantics></math></span>",
+              "result": true
+            },
+            {
+              "text": "（4）由 2N₂O → 2N₂ + O₂，先将总压换成 N₂O 分压。"
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>p</mi><mo>=</mo><mn>53.3</mn><mo>−</mo><mn>2</mn><mo stretchy=\"false\">(</mo><mn>64.0</mn><mo>−</mo><mn>53.3</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mn>31.9</mn><mtext> </mtext><mrow><mi mathvariant=\"normal\">k</mi><mi mathvariant=\"normal\">P</mi><mi mathvariant=\"normal\">a</mi></mrow></mrow><annotation encoding=\"application/x-tex\">p=53.3-2(64.0-53.3)=31.9\\,\\mathrm{kPa}</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>t</mi><mo>=</mo><mfrac><mrow><mn>1</mn><mi mathvariant=\"normal\">/</mi><mi>p</mi><mo>−</mo><mn>1</mn><mi mathvariant=\"normal\">/</mi><msub><mi>p</mi><mn>0</mn></msub></mrow><mrow><mn>2</mn><msub><mi>k</mi><mi>p</mi></msub></mrow></mfrac><mo>=</mo><mn>128</mn><mtext> </mtext><mi mathvariant=\"normal\">s</mi></mrow><annotation encoding=\"application/x-tex\">t=\\frac{1/p-1/p_0}{2k_p}=128\\,\\mathrm{s}</annotation></semantics></math></span>",
               "result": true
             }
           ],
@@ -916,60 +1004,6 @@
           "examIndex": 2
         },
         {
-          "id": "physical-034",
-          "quizId": "PHYS-A2-SUBJECTIVE",
-          "examTitle": "主观题",
-          "number": 4,
-          "globalNumber": 34,
-          "originalId": "physical-034",
-          "type": "主观题",
-          "score": 10,
-          "stem": "题目内容请查看原始图片。",
-          "stemOcr": "作答",
-          "stemImage": "images_clean/page-035.jpg",
-          "options": {},
-          "answer": "由 E=E°+(RT/zF)ln a，计算起始析出电势：\nAg：0.722 V，Ni：−0.280 V。\nCd：−0.492 V，Fe：−0.499 V。\nH₂ 的平衡电势为 (RT/F)ln(10⁻³)=−0.1774 V。\n在 Ag 表面，析氢电势为 −0.1774−0.20=−0.3774 V，故 Ni 先沉积。\n在 Ni 表面，析氢电势为 −0.1774−0.24=−0.4174 V，故 H₂ 先于 Cd 析出。\n析出顺序：Ag → Ni → H₂ → Cd → Fe。",
-          "workedAnswer": [
-            {
-              "text": "按 Nernst 式计算各金属的起始析出电势。"
-            },
-            {
-              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>E</mi><mo>=</mo><msup><mi>E</mi><mo>∘</mo></msup><mo>+</mo><mfrac><mrow><mi>R</mi><mi>T</mi></mrow><mrow><mi>z</mi><mi>F</mi></mrow></mfrac><mi>ln</mi><mo>⁡</mo><mi>a</mi></mrow><annotation encoding=\"application/x-tex\">E=E^\\circ+\\frac{RT}{zF}\\ln a</annotation></semantics></math></span>",
-              "result": false
-            },
-            {
-              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msub><mi>E</mi><mrow><mi mathvariant=\"normal\">A</mi><mi mathvariant=\"normal\">g</mi></mrow></msub><mo>=</mo><mn>0.722</mn><mtext> </mtext><mi mathvariant=\"normal\">V</mi><mo separator=\"true\">,</mo><mspace width=\"2em\"/><msub><mi>E</mi><mrow><mi mathvariant=\"normal\">N</mi><mi mathvariant=\"normal\">i</mi></mrow></msub><mo>=</mo><mo>−</mo><mn>0.280</mn><mtext> </mtext><mi mathvariant=\"normal\">V</mi></mrow><annotation encoding=\"application/x-tex\">E_\\mathrm{Ag}=0.722\\,\\mathrm{V},\\qquad E_\\mathrm{Ni}=-0.280\\,\\mathrm{V}</annotation></semantics></math></span>",
-              "result": false
-            },
-            {
-              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msub><mi>E</mi><mrow><mi mathvariant=\"normal\">C</mi><mi mathvariant=\"normal\">d</mi></mrow></msub><mo>=</mo><mo>−</mo><mn>0.492</mn><mtext> </mtext><mi mathvariant=\"normal\">V</mi><mo separator=\"true\">,</mo><mspace width=\"2em\"/><msub><mi>E</mi><mrow><mi mathvariant=\"normal\">F</mi><mi mathvariant=\"normal\">e</mi></mrow></msub><mo>=</mo><mo>−</mo><mn>0.499</mn><mtext> </mtext><mi mathvariant=\"normal\">V</mi></mrow><annotation encoding=\"application/x-tex\">E_\\mathrm{Cd}=-0.492\\,\\mathrm{V},\\qquad E_\\mathrm{Fe}=-0.499\\,\\mathrm{V}</annotation></semantics></math></span>",
-              "result": false
-            },
-            {
-              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msub><mi>E</mi><mrow><msub><mi mathvariant=\"normal\">H</mi><mn>2</mn></msub><mo separator=\"true\">,</mo><mi mathvariant=\"normal\">e</mi><mi mathvariant=\"normal\">q</mi></mrow></msub><mo>=</mo><mfrac><mrow><mi>R</mi><mi>T</mi></mrow><mi>F</mi></mfrac><mi>ln</mi><mo>⁡</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>3</mn></mrow></msup><mo>=</mo><mo>−</mo><mn>0.1774</mn><mtext> </mtext><mi mathvariant=\"normal\">V</mi></mrow><annotation encoding=\"application/x-tex\">E_{\\mathrm{H_2,eq}}=\\frac{RT}{F}\\ln 10^{-3}=-0.1774\\,\\mathrm{V}</annotation></semantics></math></span>",
-              "result": false
-            },
-            {
-              "text": "Ag 表面扣除 0.20 V 超电势，Ni 表面扣除 0.24 V。"
-            },
-            {
-              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mtable rowspacing=\"0.25em\" columnalign=\"right left\" columnspacing=\"0em\"><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><msub><mi>E</mi><mrow><msub><mi mathvariant=\"normal\">H</mi><mn>2</mn></msub><mi mathvariant=\"normal\">/</mi><mi mathvariant=\"normal\">A</mi><mi mathvariant=\"normal\">g</mi></mrow></msub></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><mo>−</mo><mn>0.3774</mn><mtext> </mtext><mi mathvariant=\"normal\">V</mi></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><msub><mi>E</mi><mrow><msub><mi mathvariant=\"normal\">H</mi><mn>2</mn></msub><mi mathvariant=\"normal\">/</mi><mi mathvariant=\"normal\">N</mi><mi mathvariant=\"normal\">i</mi></mrow></msub></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><mo>−</mo><mn>0.4174</mn><mtext> </mtext><mi mathvariant=\"normal\">V</mi></mrow></mstyle></mtd></mtr></mtable><annotation encoding=\"application/x-tex\">\\begin{aligned}\n      E_{\\mathrm{H_2/Ag}}&amp;=-0.3774\\,\\mathrm{V}\\\\\n      E_{\\mathrm{H_2/Ni}}&amp;=-0.4174\\,\\mathrm{V}\n    \\end{aligned}</annotation></semantics></math></span>",
-              "result": false
-            },
-            {
-              "text": "Ni 先于 Ag 表面析氢而沉积，随后 H₂ 在 Ni 表面先于 Cd 析出。"
-            },
-            {
-              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi mathvariant=\"normal\">A</mi><mi mathvariant=\"normal\">g</mi><mo>→</mo><mi mathvariant=\"normal\">N</mi><mi mathvariant=\"normal\">i</mi><mo>→</mo><msub><mi mathvariant=\"normal\">H</mi><mn>2</mn></msub><mo>→</mo><mi mathvariant=\"normal\">C</mi><mi mathvariant=\"normal\">d</mi><mo>→</mo><mi mathvariant=\"normal\">F</mi><mi mathvariant=\"normal\">e</mi></mrow><annotation encoding=\"application/x-tex\">\\mathrm{Ag\\to Ni\\to H_2\\to Cd\\to Fe}</annotation></semantics></math></span>",
-              "result": true
-            }
-          ],
-          "answerImages": [],
-          "explanation": "",
-          "textQuality": "ocr",
-          "examIndex": 2
-        },
-        {
           "id": "physical-035",
           "quizId": "PHYS-A2-SUBJECTIVE",
           "examTitle": "主观题",
@@ -1027,118 +1061,6 @@
             {
               "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mtable rowspacing=\"0.25em\" columnalign=\"right left\" columnspacing=\"0em\"><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><msub><mrow><mo fence=\"true\">(</mo><mfrac><mrow><mi mathvariant=\"normal\">∂</mi><mi>E</mi></mrow><mrow><mi mathvariant=\"normal\">∂</mi><mi>T</mi></mrow></mfrac><mo fence=\"true\">)</mo></mrow><mi>p</mi></msub></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><mfrac><mrow><msub><mi mathvariant=\"normal\">Δ</mi><mi mathvariant=\"normal\">r</mi></msub><msub><mi>S</mi><mi mathvariant=\"normal\">m</mi></msub></mrow><mrow><mn>2</mn><mi>F</mi></mrow></mfrac></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow></mrow></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><mo>−</mo><mn>1.55</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>4</mn></mrow></msup><mtext> </mtext><mrow><mi mathvariant=\"normal\">V</mi><mtext> </mtext><msup><mi mathvariant=\"normal\">K</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow></mrow></mstyle></mtd></mtr></mtable><annotation encoding=\"application/x-tex\">\\begin{aligned}\n      \\left(\\frac{\\partial E}{\\partial T}\\right)_p&amp;=\\frac{\\Delta_\\mathrm{r}S_\\mathrm{m}}{2F}\\\\\n      &amp;=-1.55\\times10^{-4}\\,\\mathrm{V\\,K^{-1}}\n    \\end{aligned}</annotation></semantics></math></span>",
               "result": true
-            }
-          ],
-          "answerImages": [],
-          "explanation": "",
-          "textQuality": "ocr",
-          "examIndex": 2
-        },
-        {
-          "id": "physical-036",
-          "quizId": "PHYS-A2-SUBJECTIVE",
-          "examTitle": "主观题",
-          "number": 6,
-          "globalNumber": 36,
-          "originalId": "physical-036",
-          "type": "主观题",
-          "score": 10,
-          "stem": "N2O的热分解反应为 ，在一定温度下，反应的半衰 期与初始压力成反比。在970 K时，N2O的初始压力为39.2kPa， 测得半衰期为1529s；在1030 K时，N2O的初始压力为48.0 kPa， 测得半衰期为212s；（1）试判断该反应的级数；（2）计算两个 温度下的速率常数；（3）求反应的活化能；（4）在1030K时， 当N2O的初始压力为53.3 kPa时，计算总压达到64.0 kPa所需的 时间。",
-          "stemOcr": "N2O的热分解反应为 ，在一定温度下，反应的半衰 期与初始压力成反比。在970 K时，N2O的初始压力为39.2kPa， 测得半衰期为1529s；在1030 K时，N2O的初始压力为48.0 kPa， 测得半衰期为212s；（1）试判断该反应的级数；（2）计算两个 温度下的速率常数；（3）求反应的活化能；（4）在1030K时， 当N2O的初始压力为53.3 kPa时，计算总压达到64.0 kPa所需的 时间。 作答",
-          "stemImage": "images_clean/page-037.jpg",
-          "options": {},
-          "answer": "（1）t½∝1/p₀，故为二级反应。\n（2）恒温恒容，以 −½dp/dt=kₚp² 定义反应速率，积分得 kₚ=1/(2p₀t½)。\nkₚ(970 K)=8.34×10⁻⁶，kₚ(1030 K)=4.91×10⁻⁵ kPa⁻¹·s⁻¹。\n若按 N₂O 消耗速率 −dp/dt 定义常数，则分别为 1.67×10⁻⁵、9.83×10⁻⁵ kPa⁻¹·s⁻¹。\n（3）Eₐ=R ln[kₚ(1030 K)/kₚ(970 K)]/(1/970−1/1030)=245.5 kJ·mol⁻¹。\n（4）由 2N₂O→2N₂+O₂，总压达到 64.0 kPa 时，N₂O 分压 p=53.3−2(64.0−53.3)=31.9 kPa。\nt=(1/p−1/p₀)/(2kₚ)=128 s。",
-          "workedAnswer": [
-            {
-              "text": "（1）半衰期与初始压力成反比，故为二级反应。"
-            },
-            {
-              "text": "（2）恒温恒容，以反应计量归一后的速率定义 kₚ。"
-            },
-            {
-              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo>−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mfrac><mrow><mi mathvariant=\"normal\">d</mi><mi>p</mi></mrow><mrow><mi mathvariant=\"normal\">d</mi><mi>t</mi></mrow></mfrac><mo>=</mo><msub><mi>k</mi><mi>p</mi></msub><msup><mi>p</mi><mn>2</mn></msup><mo separator=\"true\">,</mo><mspace width=\"2em\"/><msub><mi>k</mi><mi>p</mi></msub><mo>=</mo><mfrac><mn>1</mn><mrow><mn>2</mn><msub><mi>p</mi><mn>0</mn></msub><msub><mi>t</mi><mrow><mn>1</mn><mi mathvariant=\"normal\">/</mi><mn>2</mn></mrow></msub></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">-\\frac12\\frac{\\mathrm{d}p}{\\mathrm{d}t}=k_p p^2,\\qquad k_p=\\frac{1}{2p_0t_{1/2}}</annotation></semantics></math></span>",
-              "result": false
-            },
-            {
-              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msub><mi>k</mi><mrow><mi>p</mi><mo separator=\"true\">,</mo><mn>970</mn></mrow></msub><mo>=</mo><mn>8.34</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>6</mn></mrow></msup><mtext> </mtext><mrow><mi mathvariant=\"normal\">k</mi><mi mathvariant=\"normal\">P</mi><msup><mi mathvariant=\"normal\">a</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mtext> </mtext><msup><mi mathvariant=\"normal\">s</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow></mrow><annotation encoding=\"application/x-tex\">k_{p,970}=8.34\\times10^{-6}\\,\\mathrm{kPa^{-1}\\,s^{-1}}</annotation></semantics></math></span>",
-              "result": true
-            },
-            {
-              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msub><mi>k</mi><mrow><mi>p</mi><mo separator=\"true\">,</mo><mn>1030</mn></mrow></msub><mo>=</mo><mn>4.91</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>5</mn></mrow></msup><mtext> </mtext><mrow><mi mathvariant=\"normal\">k</mi><mi mathvariant=\"normal\">P</mi><msup><mi mathvariant=\"normal\">a</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mtext> </mtext><msup><mi mathvariant=\"normal\">s</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow></mrow><annotation encoding=\"application/x-tex\">k_{p,1030}=4.91\\times10^{-5}\\,\\mathrm{kPa^{-1}\\,s^{-1}}</annotation></semantics></math></span>",
-              "result": true
-            },
-            {
-              "text": "若按 N₂O 消耗速率定义常数，则分别为 1.67×10⁻⁵ 和 9.83×10⁻⁵ kPa⁻¹·s⁻¹。"
-            },
-            {
-              "text": "（3）由 Arrhenius 式求活化能。"
-            },
-            {
-              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mtable rowspacing=\"0.25em\" columnalign=\"right left\" columnspacing=\"0em\"><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><msub><mi>E</mi><mi>a</mi></msub></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><mfrac><mrow><mi>R</mi><mi>ln</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><msub><mi>k</mi><mrow><mi>p</mi><mo separator=\"true\">,</mo><mn>1030</mn></mrow></msub><mi mathvariant=\"normal\">/</mi><msub><mi>k</mi><mrow><mi>p</mi><mo separator=\"true\">,</mo><mn>970</mn></mrow></msub><mo stretchy=\"false\">)</mo></mrow><mrow><mn>1</mn><mi mathvariant=\"normal\">/</mi><mn>970</mn><mo>−</mo><mn>1</mn><mi mathvariant=\"normal\">/</mi><mn>1030</mn></mrow></mfrac></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow></mrow></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><mn>245.5</mn><mtext> </mtext><mrow><mi mathvariant=\"normal\">k</mi><mi mathvariant=\"normal\">J</mi><mtext> </mtext><mi mathvariant=\"normal\">m</mi><mi mathvariant=\"normal\">o</mi><msup><mi mathvariant=\"normal\">l</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow></mrow></mstyle></mtd></mtr></mtable><annotation encoding=\"application/x-tex\">\\begin{aligned}\n      E_a&amp;=\\frac{R\\ln(k_{p,1030}/k_{p,970})}{1/970-1/1030}\\\\\n      &amp;=245.5\\,\\mathrm{kJ\\,mol^{-1}}\n    \\end{aligned}</annotation></semantics></math></span>",
-              "result": true
-            },
-            {
-              "text": "（4）由 2N₂O → 2N₂ + O₂，先将总压换成 N₂O 分压。"
-            },
-            {
-              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>p</mi><mo>=</mo><mn>53.3</mn><mo>−</mo><mn>2</mn><mo stretchy=\"false\">(</mo><mn>64.0</mn><mo>−</mo><mn>53.3</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mn>31.9</mn><mtext> </mtext><mrow><mi mathvariant=\"normal\">k</mi><mi mathvariant=\"normal\">P</mi><mi mathvariant=\"normal\">a</mi></mrow></mrow><annotation encoding=\"application/x-tex\">p=53.3-2(64.0-53.3)=31.9\\,\\mathrm{kPa}</annotation></semantics></math></span>",
-              "result": false
-            },
-            {
-              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>t</mi><mo>=</mo><mfrac><mrow><mn>1</mn><mi mathvariant=\"normal\">/</mi><mi>p</mi><mo>−</mo><mn>1</mn><mi mathvariant=\"normal\">/</mi><msub><mi>p</mi><mn>0</mn></msub></mrow><mrow><mn>2</mn><msub><mi>k</mi><mi>p</mi></msub></mrow></mfrac><mo>=</mo><mn>128</mn><mtext> </mtext><mi mathvariant=\"normal\">s</mi></mrow><annotation encoding=\"application/x-tex\">t=\\frac{1/p-1/p_0}{2k_p}=128\\,\\mathrm{s}</annotation></semantics></math></span>",
-              "result": true
-            }
-          ],
-          "answerImages": [],
-          "explanation": "",
-          "textQuality": "ocr",
-          "examIndex": 2
-        },
-        {
-          "id": "physical-037",
-          "quizId": "PHYS-A2-SUBJECTIVE",
-          "examTitle": "主观题",
-          "number": 7,
-          "globalNumber": 37,
-          "originalId": "physical-037",
-          "type": "主观题",
-          "score": 10,
-          "stem": "3.在298K和标准压力时，用电解沉积法分离Cd2+和Zn2+的混合溶 液。已知Cd2+和Zn2+的浓度均为0.1 mol/kg（设活度因子均为 1），H2(g)在Cd2+和Zn2+的超电势分别为0.48 V和0.70 V，设电 解液的pH保持为7.0.试问： （1）阴极上首先析出何种金属？ （2）第二种金属析出时第一种析出离子的残留浓度为多少？ （3）H2(g)是否有可能析出而影响分离效果？（已知 = -0.763 V, = -0.403V）",
-          "stemOcr": "3.在298K和标准压力时，用电解沉积法分离Cd2+和Zn2+的混合溶 液。已知Cd2+和Zn2+的浓度均为0.1 mol/kg（设活度因子均为 1），H2(g)在Cd2+和Zn2+的超电势分别为0.48 V和0.70 V，设电 解液的pH保持为7.0.试问： （1）阴极上首先析出何种金属？ （2）第二种金属析出时第一种析出离子的残留浓度为多少？ （3）H2(g)是否有可能析出而影响分离效果？（已知 = -0.763 V, = -0.403V） 作答",
-          "stemImage": "images_clean/page-038.jpg",
-          "options": {},
-          "answer": "（1）E(Cd)=−0.403+(RT/2F)ln(0.10)=−0.433 V。\nE(Zn)=−0.763+(RT/2F)ln(0.10)=−0.793 V，故 Cd 先析出。\n（2）Zn 开始析出时令 E(Cd)=E(Zn)，得\nm(Cd²⁺)=[0.10 exp(2F(−0.763+0.403)/(RT))] mol·kg⁻¹\n=6.7×10⁻¹⁴ mol·kg⁻¹。\n（3）pH=7 时，H₂ 平衡电势为 −0.414 V。\n扣除超电势后，Cd 表面在 −0.894 V 析氢，Zn 表面在 −1.114 V 析氢。两者均比 Zn 的起始析出电势更负，故析氢不影响分离。",
-          "workedAnswer": [
-            {
-              "text": "（1）比较起始析出电势。"
-            },
-            {
-              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mtable rowspacing=\"0.25em\" columnalign=\"right left\" columnspacing=\"0em\"><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><msub><mi>E</mi><mrow><mi mathvariant=\"normal\">C</mi><mi mathvariant=\"normal\">d</mi></mrow></msub></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><mo>−</mo><mn>0.403</mn><mo>+</mo><mfrac><mrow><mi>R</mi><mi>T</mi></mrow><mrow><mn>2</mn><mi>F</mi></mrow></mfrac><mi>ln</mi><mo>⁡</mo><mn>0.10</mn></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow></mrow></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><mo>−</mo><mn>0.433</mn><mtext> </mtext><mi mathvariant=\"normal\">V</mi></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><msub><mi>E</mi><mrow><mi mathvariant=\"normal\">Z</mi><mi mathvariant=\"normal\">n</mi></mrow></msub></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><mo>−</mo><mn>0.763</mn><mo>+</mo><mfrac><mrow><mi>R</mi><mi>T</mi></mrow><mrow><mn>2</mn><mi>F</mi></mrow></mfrac><mi>ln</mi><mo>⁡</mo><mn>0.10</mn></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow></mrow></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><mo>−</mo><mn>0.793</mn><mtext> </mtext><mi mathvariant=\"normal\">V</mi></mrow></mstyle></mtd></mtr></mtable><annotation encoding=\"application/x-tex\">\\begin{aligned}\n      E_\\mathrm{Cd}&amp;=-0.403+\\frac{RT}{2F}\\ln 0.10\\\\\n      &amp;=-0.433\\,\\mathrm{V}\\\\\n      E_\\mathrm{Zn}&amp;=-0.763+\\frac{RT}{2F}\\ln 0.10\\\\\n      &amp;=-0.793\\,\\mathrm{V}\n    \\end{aligned}</annotation></semantics></math></span>",
-              "result": false
-            },
-            {
-              "text": "Cd 的析出电势较正，先析出。"
-            },
-            {
-              "text": "（2）Zn 开始析出时，令 Cd 和 Zn 的析出电势相等。"
-            },
-            {
-              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>a</mi><mo stretchy=\"false\">(</mo><mrow><mi mathvariant=\"normal\">C</mi><msup><mi mathvariant=\"normal\">d</mi><mrow><mn>2</mn><mo>+</mo></mrow></msup></mrow><mo stretchy=\"false\">)</mo><mo>=</mo><mn>0.10</mn><mi>exp</mi><mo>⁡</mo><mrow><mo fence=\"true\">(</mo><mfrac><mrow><mo>−</mo><mn>0.360</mn><mo>×</mo><mn>2</mn><mi>F</mi></mrow><mrow><mi>R</mi><mi>T</mi></mrow></mfrac><mo fence=\"true\">)</mo></mrow></mrow><annotation encoding=\"application/x-tex\">a(\\mathrm{Cd^{2+}})=0.10\\exp\\left(\\frac{-0.360\\times 2F}{RT}\\right)</annotation></semantics></math></span>",
-              "result": false
-            },
-            {
-              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>m</mi><mo stretchy=\"false\">(</mo><mrow><mi mathvariant=\"normal\">C</mi><msup><mi mathvariant=\"normal\">d</mi><mrow><mn>2</mn><mo>+</mo></mrow></msup></mrow><mo stretchy=\"false\">)</mo><mo>=</mo><mn>6.7</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>14</mn></mrow></msup><mtext> </mtext><mrow><mi mathvariant=\"normal\">m</mi><mi mathvariant=\"normal\">o</mi><mi mathvariant=\"normal\">l</mi><mtext> </mtext><mi mathvariant=\"normal\">k</mi><msup><mi mathvariant=\"normal\">g</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow></mrow><annotation encoding=\"application/x-tex\">m(\\mathrm{Cd^{2+}})=6.7\\times10^{-14}\\,\\mathrm{mol\\,kg^{-1}}</annotation></semantics></math></span>",
-              "result": true
-            },
-            {
-              "text": "（3）pH = 7 时，H₂ 平衡电势为 −0.414 V。扣除超电势后，"
-            },
-            {
-              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mtable rowspacing=\"0.25em\" columnalign=\"right left\" columnspacing=\"0em\"><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><msub><mi>E</mi><mrow><msub><mi mathvariant=\"normal\">H</mi><mn>2</mn></msub><mi mathvariant=\"normal\">/</mi><mi mathvariant=\"normal\">C</mi><mi mathvariant=\"normal\">d</mi></mrow></msub></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><mo>−</mo><mn>0.894</mn><mtext> </mtext><mi mathvariant=\"normal\">V</mi></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><msub><mi>E</mi><mrow><msub><mi mathvariant=\"normal\">H</mi><mn>2</mn></msub><mi mathvariant=\"normal\">/</mi><mi mathvariant=\"normal\">Z</mi><mi mathvariant=\"normal\">n</mi></mrow></msub></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><mo>−</mo><mn>1.114</mn><mtext> </mtext><mi mathvariant=\"normal\">V</mi></mrow></mstyle></mtd></mtr></mtable><annotation encoding=\"application/x-tex\">\\begin{aligned}\n      E_{\\mathrm{H_2/Cd}}&amp;=-0.894\\,\\mathrm{V}\\\\\n      E_{\\mathrm{H_2/Zn}}&amp;=-1.114\\,\\mathrm{V}\n    \\end{aligned}</annotation></semantics></math></span>",
-              "result": false
-            },
-            {
-              "text": "两者均比 Zn 的起始析出电势更负，析氢不影响分离。"
             }
           ],
           "answerImages": [],
@@ -1253,26 +1175,104 @@
           "examIndex": 2
         },
         {
-          "id": "physical-040",
+          "id": "physical-034",
           "quizId": "PHYS-A2-SUBJECTIVE",
           "examTitle": "主观题",
-          "number": 10,
-          "globalNumber": 40,
-          "originalId": "physical-040",
+          "number": 4,
+          "globalNumber": 34,
+          "originalId": "physical-034",
           "type": "主观题",
           "score": 10,
-          "stem": "1.运用质量作用定律写出复合反应中d[A]/dt、d[B]/dt、d[C]/dt、 d[D]/dt与各物质浓度之间的关系。反应为",
-          "stemOcr": "1.运用质量作用定律写出复合反应中d[A]/dt、d[B]/dt、d[C]/dt、 d[D]/dt与各物质浓度之间的关系。反应为 作答",
-          "stemImage": "images_clean/page-041.jpg",
+          "stem": "题目内容请查看原始图片。",
+          "stemOcr": "作答",
+          "stemImage": "images_clean/page-035.jpg",
           "options": {},
-          "answer": "按 A→B、B→2C、2C→B、A→D 的质量作用速率：\nd[A]/dt=−(k₁+k₄)[A]\nd[B]/dt=k₁[A]−k₂[B]+k₃[C]²\nd[C]/dt=2k₂[B]−2k₃[C]²\nd[D]/dt=k₄[A]",
+          "answer": "由 E=E°+(RT/zF)ln a，计算起始析出电势：\nAg：0.722 V，Ni：−0.280 V。\nCd：−0.492 V，Fe：−0.499 V。\nH₂ 的平衡电势为 (RT/F)ln(10⁻³)=−0.1774 V。\n在 Ag 表面，析氢电势为 −0.1774−0.20=−0.3774 V，故 Ni 先沉积。\n在 Ni 表面，析氢电势为 −0.1774−0.24=−0.4174 V，故 H₂ 先于 Cd 析出。\n析出顺序：Ag → Ni → H₂ → Cd → Fe。",
           "workedAnswer": [
             {
-              "text": "对 A → B、B → 2C、2C → B 和 A → D 分别应用质量作用定律。"
+              "text": "按 Nernst 式计算各金属的起始析出电势。"
             },
             {
-              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mtable rowspacing=\"0.25em\" columnalign=\"right left\" columnspacing=\"0em\"><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mfrac><mrow><mi mathvariant=\"normal\">d</mi><mo stretchy=\"false\">[</mo><mi>A</mi><mo stretchy=\"false\">]</mo></mrow><mrow><mi mathvariant=\"normal\">d</mi><mi>t</mi></mrow></mfrac></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><mo>−</mo><mo stretchy=\"false\">(</mo><msub><mi>k</mi><mn>1</mn></msub><mo>+</mo><msub><mi>k</mi><mn>4</mn></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">[</mo><mi>A</mi><mo stretchy=\"false\">]</mo></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mfrac><mrow><mi mathvariant=\"normal\">d</mi><mo stretchy=\"false\">[</mo><mi>B</mi><mo stretchy=\"false\">]</mo></mrow><mrow><mi mathvariant=\"normal\">d</mi><mi>t</mi></mrow></mfrac></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><msub><mi>k</mi><mn>1</mn></msub><mo stretchy=\"false\">[</mo><mi>A</mi><mo stretchy=\"false\">]</mo><mo>−</mo><msub><mi>k</mi><mn>2</mn></msub><mo stretchy=\"false\">[</mo><mi>B</mi><mo stretchy=\"false\">]</mo><mo>+</mo><msub><mi>k</mi><mn>3</mn></msub><mo stretchy=\"false\">[</mo><mi>C</mi><msup><mo stretchy=\"false\">]</mo><mn>2</mn></msup></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mfrac><mrow><mi mathvariant=\"normal\">d</mi><mo stretchy=\"false\">[</mo><mi>C</mi><mo stretchy=\"false\">]</mo></mrow><mrow><mi mathvariant=\"normal\">d</mi><mi>t</mi></mrow></mfrac></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><mn>2</mn><msub><mi>k</mi><mn>2</mn></msub><mo stretchy=\"false\">[</mo><mi>B</mi><mo stretchy=\"false\">]</mo><mo>−</mo><mn>2</mn><msub><mi>k</mi><mn>3</mn></msub><mo stretchy=\"false\">[</mo><mi>C</mi><msup><mo stretchy=\"false\">]</mo><mn>2</mn></msup></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mfrac><mrow><mi mathvariant=\"normal\">d</mi><mo stretchy=\"false\">[</mo><mi>D</mi><mo stretchy=\"false\">]</mo></mrow><mrow><mi mathvariant=\"normal\">d</mi><mi>t</mi></mrow></mfrac></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><msub><mi>k</mi><mn>4</mn></msub><mo stretchy=\"false\">[</mo><mi>A</mi><mo stretchy=\"false\">]</mo></mrow></mstyle></mtd></mtr></mtable><annotation encoding=\"application/x-tex\">\\begin{aligned}\n      \\frac{\\mathrm{d}[A]}{\\mathrm{d}t}&amp;=-(k_1+k_4)[A]\\\\\n      \\frac{\\mathrm{d}[B]}{\\mathrm{d}t}&amp;=k_1[A]-k_2[B]+k_3[C]^2\\\\\n      \\frac{\\mathrm{d}[C]}{\\mathrm{d}t}&amp;=2k_2[B]-2k_3[C]^2\\\\\n      \\frac{\\mathrm{d}[D]}{\\mathrm{d}t}&amp;=k_4[A]\n    \\end{aligned}</annotation></semantics></math></span>",
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>E</mi><mo>=</mo><msup><mi>E</mi><mo>∘</mo></msup><mo>+</mo><mfrac><mrow><mi>R</mi><mi>T</mi></mrow><mrow><mi>z</mi><mi>F</mi></mrow></mfrac><mi>ln</mi><mo>⁡</mo><mi>a</mi></mrow><annotation encoding=\"application/x-tex\">E=E^\\circ+\\frac{RT}{zF}\\ln a</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msub><mi>E</mi><mrow><mi mathvariant=\"normal\">A</mi><mi mathvariant=\"normal\">g</mi></mrow></msub><mo>=</mo><mn>0.722</mn><mtext> </mtext><mi mathvariant=\"normal\">V</mi><mo separator=\"true\">,</mo><mspace width=\"2em\"/><msub><mi>E</mi><mrow><mi mathvariant=\"normal\">N</mi><mi mathvariant=\"normal\">i</mi></mrow></msub><mo>=</mo><mo>−</mo><mn>0.280</mn><mtext> </mtext><mi mathvariant=\"normal\">V</mi></mrow><annotation encoding=\"application/x-tex\">E_\\mathrm{Ag}=0.722\\,\\mathrm{V},\\qquad E_\\mathrm{Ni}=-0.280\\,\\mathrm{V}</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msub><mi>E</mi><mrow><mi mathvariant=\"normal\">C</mi><mi mathvariant=\"normal\">d</mi></mrow></msub><mo>=</mo><mo>−</mo><mn>0.492</mn><mtext> </mtext><mi mathvariant=\"normal\">V</mi><mo separator=\"true\">,</mo><mspace width=\"2em\"/><msub><mi>E</mi><mrow><mi mathvariant=\"normal\">F</mi><mi mathvariant=\"normal\">e</mi></mrow></msub><mo>=</mo><mo>−</mo><mn>0.499</mn><mtext> </mtext><mi mathvariant=\"normal\">V</mi></mrow><annotation encoding=\"application/x-tex\">E_\\mathrm{Cd}=-0.492\\,\\mathrm{V},\\qquad E_\\mathrm{Fe}=-0.499\\,\\mathrm{V}</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msub><mi>E</mi><mrow><msub><mi mathvariant=\"normal\">H</mi><mn>2</mn></msub><mo separator=\"true\">,</mo><mi mathvariant=\"normal\">e</mi><mi mathvariant=\"normal\">q</mi></mrow></msub><mo>=</mo><mfrac><mrow><mi>R</mi><mi>T</mi></mrow><mi>F</mi></mfrac><mi>ln</mi><mo>⁡</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>3</mn></mrow></msup><mo>=</mo><mo>−</mo><mn>0.1774</mn><mtext> </mtext><mi mathvariant=\"normal\">V</mi></mrow><annotation encoding=\"application/x-tex\">E_{\\mathrm{H_2,eq}}=\\frac{RT}{F}\\ln 10^{-3}=-0.1774\\,\\mathrm{V}</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "text": "Ag 表面扣除 0.20 V 超电势，Ni 表面扣除 0.24 V。"
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mtable rowspacing=\"0.25em\" columnalign=\"right left\" columnspacing=\"0em\"><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><msub><mi>E</mi><mrow><msub><mi mathvariant=\"normal\">H</mi><mn>2</mn></msub><mi mathvariant=\"normal\">/</mi><mi mathvariant=\"normal\">A</mi><mi mathvariant=\"normal\">g</mi></mrow></msub></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><mo>−</mo><mn>0.3774</mn><mtext> </mtext><mi mathvariant=\"normal\">V</mi></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><msub><mi>E</mi><mrow><msub><mi mathvariant=\"normal\">H</mi><mn>2</mn></msub><mi mathvariant=\"normal\">/</mi><mi mathvariant=\"normal\">N</mi><mi mathvariant=\"normal\">i</mi></mrow></msub></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><mo>−</mo><mn>0.4174</mn><mtext> </mtext><mi mathvariant=\"normal\">V</mi></mrow></mstyle></mtd></mtr></mtable><annotation encoding=\"application/x-tex\">\\begin{aligned}\n      E_{\\mathrm{H_2/Ag}}&amp;=-0.3774\\,\\mathrm{V}\\\\\n      E_{\\mathrm{H_2/Ni}}&amp;=-0.4174\\,\\mathrm{V}\n    \\end{aligned}</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "text": "Ni 先于 Ag 表面析氢而沉积，随后 H₂ 在 Ni 表面先于 Cd 析出。"
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi mathvariant=\"normal\">A</mi><mi mathvariant=\"normal\">g</mi><mo>→</mo><mi mathvariant=\"normal\">N</mi><mi mathvariant=\"normal\">i</mi><mo>→</mo><msub><mi mathvariant=\"normal\">H</mi><mn>2</mn></msub><mo>→</mo><mi mathvariant=\"normal\">C</mi><mi mathvariant=\"normal\">d</mi><mo>→</mo><mi mathvariant=\"normal\">F</mi><mi mathvariant=\"normal\">e</mi></mrow><annotation encoding=\"application/x-tex\">\\mathrm{Ag\\to Ni\\to H_2\\to Cd\\to Fe}</annotation></semantics></math></span>",
               "result": true
+            }
+          ],
+          "answerImages": [],
+          "explanation": "",
+          "textQuality": "ocr",
+          "examIndex": 2
+        },
+        {
+          "id": "physical-037",
+          "quizId": "PHYS-A2-SUBJECTIVE",
+          "examTitle": "主观题",
+          "number": 7,
+          "globalNumber": 37,
+          "originalId": "physical-037",
+          "type": "主观题",
+          "score": 10,
+          "stem": "3.在298K和标准压力时，用电解沉积法分离Cd2+和Zn2+的混合溶 液。已知Cd2+和Zn2+的浓度均为0.1 mol/kg（设活度因子均为 1），H2(g)在Cd2+和Zn2+的超电势分别为0.48 V和0.70 V，设电 解液的pH保持为7.0.试问： （1）阴极上首先析出何种金属？ （2）第二种金属析出时第一种析出离子的残留浓度为多少？ （3）H2(g)是否有可能析出而影响分离效果？（已知 = -0.763 V, = -0.403V）",
+          "stemOcr": "3.在298K和标准压力时，用电解沉积法分离Cd2+和Zn2+的混合溶 液。已知Cd2+和Zn2+的浓度均为0.1 mol/kg（设活度因子均为 1），H2(g)在Cd2+和Zn2+的超电势分别为0.48 V和0.70 V，设电 解液的pH保持为7.0.试问： （1）阴极上首先析出何种金属？ （2）第二种金属析出时第一种析出离子的残留浓度为多少？ （3）H2(g)是否有可能析出而影响分离效果？（已知 = -0.763 V, = -0.403V） 作答",
+          "stemImage": "images_clean/page-038.jpg",
+          "options": {},
+          "answer": "（1）E(Cd)=−0.403+(RT/2F)ln(0.10)=−0.433 V。\nE(Zn)=−0.763+(RT/2F)ln(0.10)=−0.793 V，故 Cd 先析出。\n（2）Zn 开始析出时令 E(Cd)=E(Zn)，得\nm(Cd²⁺)=[0.10 exp(2F(−0.763+0.403)/(RT))] mol·kg⁻¹\n=6.7×10⁻¹⁴ mol·kg⁻¹。\n（3）pH=7 时，H₂ 平衡电势为 −0.414 V。\n扣除超电势后，Cd 表面在 −0.894 V 析氢，Zn 表面在 −1.114 V 析氢。两者均比 Zn 的起始析出电势更负，故析氢不影响分离。",
+          "workedAnswer": [
+            {
+              "text": "（1）比较起始析出电势。"
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mtable rowspacing=\"0.25em\" columnalign=\"right left\" columnspacing=\"0em\"><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><msub><mi>E</mi><mrow><mi mathvariant=\"normal\">C</mi><mi mathvariant=\"normal\">d</mi></mrow></msub></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><mo>−</mo><mn>0.403</mn><mo>+</mo><mfrac><mrow><mi>R</mi><mi>T</mi></mrow><mrow><mn>2</mn><mi>F</mi></mrow></mfrac><mi>ln</mi><mo>⁡</mo><mn>0.10</mn></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow></mrow></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><mo>−</mo><mn>0.433</mn><mtext> </mtext><mi mathvariant=\"normal\">V</mi></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><msub><mi>E</mi><mrow><mi mathvariant=\"normal\">Z</mi><mi mathvariant=\"normal\">n</mi></mrow></msub></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><mo>−</mo><mn>0.763</mn><mo>+</mo><mfrac><mrow><mi>R</mi><mi>T</mi></mrow><mrow><mn>2</mn><mi>F</mi></mrow></mfrac><mi>ln</mi><mo>⁡</mo><mn>0.10</mn></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow></mrow></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><mo>−</mo><mn>0.793</mn><mtext> </mtext><mi mathvariant=\"normal\">V</mi></mrow></mstyle></mtd></mtr></mtable><annotation encoding=\"application/x-tex\">\\begin{aligned}\n      E_\\mathrm{Cd}&amp;=-0.403+\\frac{RT}{2F}\\ln 0.10\\\\\n      &amp;=-0.433\\,\\mathrm{V}\\\\\n      E_\\mathrm{Zn}&amp;=-0.763+\\frac{RT}{2F}\\ln 0.10\\\\\n      &amp;=-0.793\\,\\mathrm{V}\n    \\end{aligned}</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "text": "Cd 的析出电势较正，先析出。"
+            },
+            {
+              "text": "（2）Zn 开始析出时，令 Cd 和 Zn 的析出电势相等。"
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>a</mi><mo stretchy=\"false\">(</mo><mrow><mi mathvariant=\"normal\">C</mi><msup><mi mathvariant=\"normal\">d</mi><mrow><mn>2</mn><mo>+</mo></mrow></msup></mrow><mo stretchy=\"false\">)</mo><mo>=</mo><mn>0.10</mn><mi>exp</mi><mo>⁡</mo><mrow><mo fence=\"true\">(</mo><mfrac><mrow><mo>−</mo><mn>0.360</mn><mo>×</mo><mn>2</mn><mi>F</mi></mrow><mrow><mi>R</mi><mi>T</mi></mrow></mfrac><mo fence=\"true\">)</mo></mrow></mrow><annotation encoding=\"application/x-tex\">a(\\mathrm{Cd^{2+}})=0.10\\exp\\left(\\frac{-0.360\\times 2F}{RT}\\right)</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>m</mi><mo stretchy=\"false\">(</mo><mrow><mi mathvariant=\"normal\">C</mi><msup><mi mathvariant=\"normal\">d</mi><mrow><mn>2</mn><mo>+</mo></mrow></msup></mrow><mo stretchy=\"false\">)</mo><mo>=</mo><mn>6.7</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>14</mn></mrow></msup><mtext> </mtext><mrow><mi mathvariant=\"normal\">m</mi><mi mathvariant=\"normal\">o</mi><mi mathvariant=\"normal\">l</mi><mtext> </mtext><mi mathvariant=\"normal\">k</mi><msup><mi mathvariant=\"normal\">g</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow></mrow><annotation encoding=\"application/x-tex\">m(\\mathrm{Cd^{2+}})=6.7\\times10^{-14}\\,\\mathrm{mol\\,kg^{-1}}</annotation></semantics></math></span>",
+              "result": true
+            },
+            {
+              "text": "（3）pH = 7 时，H₂ 平衡电势为 −0.414 V。扣除超电势后，"
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mtable rowspacing=\"0.25em\" columnalign=\"right left\" columnspacing=\"0em\"><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><msub><mi>E</mi><mrow><msub><mi mathvariant=\"normal\">H</mi><mn>2</mn></msub><mi mathvariant=\"normal\">/</mi><mi mathvariant=\"normal\">C</mi><mi mathvariant=\"normal\">d</mi></mrow></msub></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><mo>−</mo><mn>0.894</mn><mtext> </mtext><mi mathvariant=\"normal\">V</mi></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><msub><mi>E</mi><mrow><msub><mi mathvariant=\"normal\">H</mi><mn>2</mn></msub><mi mathvariant=\"normal\">/</mi><mi mathvariant=\"normal\">Z</mi><mi mathvariant=\"normal\">n</mi></mrow></msub></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><mo>−</mo><mn>1.114</mn><mtext> </mtext><mi mathvariant=\"normal\">V</mi></mrow></mstyle></mtd></mtr></mtable><annotation encoding=\"application/x-tex\">\\begin{aligned}\n      E_{\\mathrm{H_2/Cd}}&amp;=-0.894\\,\\mathrm{V}\\\\\n      E_{\\mathrm{H_2/Zn}}&amp;=-1.114\\,\\mathrm{V}\n    \\end{aligned}</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "text": "两者均比 Zn 的起始析出电势更负，析氢不影响分离。"
             }
           ],
           "answerImages": [],

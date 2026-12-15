@@ -182,6 +182,22 @@ const activeQuestions = extracted.questions.filter(
   (question) => !removedIds.has(question.id)
 );
 
+const subjectiveQuestionOrder = new Map(
+  [
+    31, 40,         // 反应机理与质量作用定律
+    32, 36,         // 二级反应与 Arrhenius 方程
+    33, 35, 38, 39, // 电池反应、热力学与电极电势
+    34, 37,         // 电解析出与超电势
+    41, 42          // 离子强度与活度
+  ].map((number, index) => [number, index])
+);
+const subjectiveQuestions = activeQuestions
+  .filter((question) => question.section === "主观题")
+  .sort((left, right) =>
+    (subjectiveQuestionOrder.get(left.globalNumber) ?? subjectiveQuestionOrder.size) -
+    (subjectiveQuestionOrder.get(right.globalNumber) ?? subjectiveQuestionOrder.size)
+  );
+
 const sectionDefinitions = [
   {
     quizId: "PHYS-A2-CHOICE-1",
@@ -200,9 +216,7 @@ const sectionDefinitions = [
   {
     quizId: "PHYS-A2-SUBJECTIVE",
     title: "主观题",
-    questions: activeQuestions.filter(
-      (question) => question.section === "主观题"
-    )
+    questions: subjectiveQuestions
   }
 ];
 
