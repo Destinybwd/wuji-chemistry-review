@@ -143,11 +143,25 @@ function loadWrongStats() {
     const stored = JSON.parse(
       localStorage.getItem(WRONG_STATS_STORAGE_KEY) || "{}"
     );
+    const keptIds = new Map(
+      (state.uniqueBank.deduplication?.removedQuestions || []).map(
+        ({ id, keptId }) => [id, keptId]
+      )
+    );
     for (const [questionId, value] of Object.entries(stored)) {
-      if (value && Number.isFinite(Number(value.count))) {
-        state.wrongStats.set(questionId, {
-          count: Math.max(1, Number(value.count)),
-          lastWrongAt: Number(value.lastWrongAt) || 0
+      const id = keptIds.get(questionId) || questionId;
+      if (
+        state.allQuestionsById.has(id) &&
+        value &&
+        Number.isFinite(Number(value.count))
+      ) {
+        const previous = state.wrongStats.get(id);
+        state.wrongStats.set(id, {
+          count: (previous?.count || 0) + Math.max(1, Number(value.count)),
+          lastWrongAt: Math.max(
+            previous?.lastWrongAt || 0,
+            Number(value.lastWrongAt) || 0
+          )
         });
       }
     }

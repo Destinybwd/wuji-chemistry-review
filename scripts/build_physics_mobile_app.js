@@ -33,8 +33,6 @@ const extracted = {
   },
   summary: {
     pageCount: slides.length,
-    choiceQuestionCount: slides.filter((slide) => slide.type === "单选题").length,
-    subjectiveQuestionCount: slides.filter((slide) => slide.type === "主观题").length,
     questionCount: slides.filter((slide) => slide.type !== "标题页").length
   },
   questions: slides
@@ -70,15 +68,6 @@ const QUESTION_OVERRIDES = {
       D: "不能确定"
     }
   },
-  14: {
-    stem: "14.下列示意图描述了原电池和电解池中电极的极化规律，其中表示原电池阳极的是：",
-    options: {
-      A: "曲线1",
-      B: "曲线2",
-      C: "曲线3",
-      D: "曲线4"
-    }
-  },
   21: {
     stem: "6.298K 时，若要使电池 Pb()(a1)|Pb(NO₃)₂()|Pb()(a2) 的电池电动势 E 为正值，则 Pb 在汞齐中的活度必定是：",
     options: {
@@ -100,99 +89,117 @@ const QUESTION_OVERRIDES = {
 };
 
 const SUBJECTIVE_ANSWERS = {
-  31: `用稳态近似：d[B]/dt≈0，d[C]/dt≈0。
-[C]=k₂[A][B]/k₃，[B]=k₁[A]/(k₋₁+k₂[A])。
-所以 v(P)=d[P]/dt=k₁k₂[A]²/(k₋₁+k₂[A])。
-当 k₋₁≫k₂[A] 时，v≈(k₁k₂/k₋₁)[A]²，表现为二级反应。`,
-  32: `该反应为二级反应，r=k[OH⁻][CH₃COOC₂H₅]。两者初浓度相等时：
-k=x/[t·a(a-x)]。
-（1）k(298K)=0.107，k(308K)=0.204 dm³·mol⁻¹·s⁻¹。
-（2）活化能 Ea=49.4 kJ·mol⁻¹；k(288K)=5.33×10⁻²，10 min 分解分数为 24.2%。
-（3）k(293K)=7.58×10⁻²，半衰期 t½=1/(ka)=1.32×10³ s，约 22.0 min。`,
-  33: `（1）左极：Cu→Cu²⁺+2e⁻；右极：2AgAc(s)+2e⁻→2Ag(s)+2Ac⁻。
-电池反应：Cu(s)+2AgAc(s)→2Ag(s)+Cu²⁺+2Ac⁻。
-（2）dE/dT=(0.374-0.372)/10=2.00×10⁻⁴ V·K⁻¹。
-ΔG=-nFE=-71.8 kJ·mol⁻¹；
-ΔS=nF(dE/dT)=38.6 J·mol⁻¹·K⁻¹；
-ΔH=ΔG+TΔS=-60.3 kJ·mol⁻¹。
-（3）[Cu²⁺]=0.1、[Ac⁻]=0.2 mol·kg⁻¹。
-由 E=0.372 V 可求得 AgAc 的 Ksp≈1.9×10⁻³。`,
-  34: `按 Nernst 方程计算金属开始析出的阴极电势：
-Ag⁺/Ag：0.722 V；Ni²⁺/Ni：-0.280 V；
-Cd²⁺/Cd：-0.492 V；Fe²⁺/Fe：-0.499 V。
-a(H⁺)=0.001，故 H₂ 平衡电势为 -0.178 V。
-在 Ni 表面计入 0.24 V 氢超电势后，H₂ 约在 -0.418 V 析出。
-因此析出顺序为：Ag → Ni → H₂ → Cd → Fe。
-若只比较金属沉积，则顺序为 Ag → Ni → Cd → Fe。`,
-  35: `（1）负极：Pb+SO₄²⁻→PbSO₄+2e⁻；
-正极：S₂O₈²⁻+2e⁻→2SO₄²⁻。
-电池反应：Pb+S₂O₈²⁻→PbSO₄+SO₄²⁻。
-（2）a(SO₄²⁻)=0.131，
-E=2.401-(0.05916/2)lg(0.131)=2.427 V。
-（3）ΔS°=-46.9 J·K⁻¹·mol⁻¹；
-ΔS=ΔS°-R ln(0.131)=-30.0 J·K⁻¹·mol⁻¹；
-可逆热效应 Qrev=TΔS≈-8.94 kJ·mol⁻¹。
-（4）(∂E/∂T)p=ΔS/(2F)=-1.55×10⁻⁴ V·K⁻¹。`,
-  36: `半衰期与初始压力成反比，故为二级反应。
-（1）级数：2。
-（2）k(970K)=1/[39.2×1529]=1.67×10⁻⁵ kPa⁻¹·s⁻¹；
-k(1030K)=1/[48.0×212]=9.83×10⁻⁵ kPa⁻¹·s⁻¹。
-（3）由 Arrhenius 方程得 Ea≈2.45×10² kJ·mol⁻¹。
-（4）总压 64.0 kPa 时，N₂O 分压为 31.9 kPa。
-t=(1/31.9-1/53.3)/k(1030K)≈128 s。`,
-  37: `（1）Cd²⁺开始析出电势：
-E(Cd)=-0.403+(0.05916/2)lg0.1=-0.433 V；
-Zn²⁺开始析出电势：E(Zn)=-0.793 V。
-所以先析出 Cd。
-（2）Zn 开始析出时，Cd²⁺残留浓度约 6.8×10⁻¹⁴ mol·kg⁻¹。
-（3）a(H⁺)=10⁻⁷，H₂ 平衡电势为 -0.414 V；
-计超电势后在 Cd、Zn 上析氢分别约需 -0.894 V、-1.114 V，
-均比两种金属沉积更负，因此 H₂ 不影响分离。`,
-  38: `（1）Pt(s)|H₂(g)|OH⁻(aq)||H⁺(aq)|H₂(g)|Pt(s)。
-负极：H₂+2OH⁻→2H₂O+2e⁻；
-正极：2H⁺+2e⁻→H₂；
-总反应：H⁺+OH⁻→H₂O。
-（2）Pb(s)|PbO(s)|OH⁻(aq)|HgO(s)|Hg(l)。
-负极：Pb+2OH⁻→PbO+H₂O+2e⁻；
-正极：HgO+H₂O+2e⁻→Hg+2OH⁻；
-总反应：Pb+HgO→PbO+Hg。`,
-  39: `利用 ΔG°=-nFE°：
-Cu²⁺+e⁻→Cu⁺ 的 n=1；
+  31: `（A）对 B、C 作稳态近似，令 d[B]/dt≈0、d[C]/dt≈0。
+k₁[A]≈(k₋₁+k₂[A])[B]，k₂[A][B]≈k₃[C]。
+代入 d[P]/dt=k₃[C]，得
+d[P]/dt≈k₁k₂[A]²/(k₋₁+k₂[A])。
+（B）当 k₋₁≫k₂[A] 时，
+d[P]/dt≈(k₁k₂/k₋₁)[A]²，表现为二级反应。`,
+  32: `r=k[OH⁻][CH₃COOC₂H₅]。两反应物初浓度均为 c₀=0.010 mol·dm⁻³，10 min=600 s。
+设转化分数为 α，积分得 k=α/[tc₀(1−α)]。
+（1）分别代入 α=0.39 和 0.55，得 k₂₉₈=0.107、k₃₀₈=0.204 dm³·mol⁻¹·s⁻¹。
+（2）ln(k₂/k₁)=(Eₐ/R)(1/T₁−1/T₂)，得 Eₐ=49.4 kJ·mol⁻¹。
+外推得 k₂₈₈=0.0533 dm³·mol⁻¹·s⁻¹。
+α=kc₀t/(1+kc₀t)=24.2%。
+（3）外推得 k₂₉₃=0.0758 dm³·mol⁻¹·s⁻¹。
+t½=1/(kc₀)=1.32×10³ s，约 22.0 min。`,
+  33: `（1）负极：Cu(s) → Cu²⁺+2e⁻。
+正极：2AgAc(s)+2e⁻ → 2Ag(s)+2Ac⁻。
+总反应：Cu(s)+2AgAc(s) → Cu²⁺+2Ag(s)+2Ac⁻。
+（2）ΔᵣGₘ=−2FE=−71.8 kJ·mol⁻¹。
+ΔᵣSₘ=2F(0.374−0.372)/10=38.6 J·mol⁻¹·K⁻¹。
+ΔᵣHₘ=ΔᵣGₘ+298ΔᵣSₘ=−60.3 kJ·mol⁻¹。
+（3）E负=0.337+(RT/2F)ln(0.10)=0.3074 V。
+E正=0.372+E负=0.6794 V。
+由 E正=0.799+(RT/F)ln a(Ag⁺)，得 a(Ag⁺)=9.50×10⁻³。
+Ksp=a(Ag⁺)a(Ac⁻)=9.50×10⁻³×0.20=1.90×10⁻³。`,
+  34: `由 E=E°+(RT/zF)ln a，计算起始析出电势：
+Ag：0.722 V，Ni：−0.280 V。
+Cd：−0.492 V，Fe：−0.499 V。
+H₂ 的平衡电势为 (RT/F)ln(10⁻³)=−0.1774 V。
+在 Ag 表面，析氢电势为 −0.1774−0.20=−0.3774 V，故 Ni 先沉积。
+在 Ni 表面，析氢电势为 −0.1774−0.24=−0.4174 V，故 H₂ 先于 Cd 析出。
+析出顺序：Ag → Ni → H₂ → Cd → Fe。`,
+  35: `（1）Pb(s)+S₂O₈²⁻ → PbSO₄(s)+SO₄²⁻，n=2。
+（2）Q=a(SO₄²⁻)/a(S₂O₈²⁻)=0.131。
+E=2.401−(RT/2F)ln(0.131)=2.427 V。
+（3）ΔᵣSₘ°=147.28+17.15−64.89−146.44=−46.90 J·mol⁻¹·K⁻¹。
+视 Q 在 25 ℃ 附近为常数，ΔᵣSₘ=ΔᵣSₘ°−R ln Q=−30.00 J·mol⁻¹·K⁻¹。
+qᵣₑᵥ=TΔᵣSₘ=−8.94 kJ·mol⁻¹。
+（4）温度系数 (∂E/∂T)ₚ=ΔᵣSₘ/(2F)=−1.55×10⁻⁴ V·K⁻¹。`,
+  36: `（1）t½∝1/p₀，故为二级反应。
+（2）恒温恒容，以 −½dp/dt=kₚp² 定义反应速率，积分得 kₚ=1/(2p₀t½)。
+kₚ(970 K)=8.34×10⁻⁶，kₚ(1030 K)=4.91×10⁻⁵ kPa⁻¹·s⁻¹。
+若按 N₂O 消耗速率 −dp/dt 定义常数，则分别为 1.67×10⁻⁵、9.83×10⁻⁵ kPa⁻¹·s⁻¹。
+（3）Eₐ=R ln[kₚ(1030 K)/kₚ(970 K)]/(1/970−1/1030)=245.5 kJ·mol⁻¹。
+（4）由 2N₂O→2N₂+O₂，总压达到 64.0 kPa 时，N₂O 分压 p=53.3−2(64.0−53.3)=31.9 kPa。
+t=(1/p−1/p₀)/(2kₚ)=128 s。`,
+  37: `（1）E(Cd)=−0.403+(RT/2F)ln(0.10)=−0.433 V。
+E(Zn)=−0.763+(RT/2F)ln(0.10)=−0.793 V，故 Cd 先析出。
+（2）Zn 开始析出时令 E(Cd)=E(Zn)，得
+m(Cd²⁺)=[0.10 exp(2F(−0.763+0.403)/(RT))] mol·kg⁻¹
+=6.7×10⁻¹⁴ mol·kg⁻¹。
+（3）pH=7 时，H₂ 平衡电势为 −0.414 V。
+扣除超电势后，Cd 表面在 −0.894 V 析氢，Zn 表面在 −1.114 V 析氢。两者均比 Zn 的起始析出电势更负，故析氢不影响分离。`,
+  38: `（1）Pt(s)|H₂(g)|NaOH(aq)||HCl(aq)|H₂(g)|Pt(s)。
+负极：H₂+2OH⁻ → 2H₂O+2e⁻。
+正极：2H⁺+2e⁻ → H₂。
+相加后除以 2，得 H⁺+OH⁻ → H₂O。
+（2）Pb(s)|PbO(s)|KOH(aq)|HgO(s)|Hg(l)。
+负极：Pb+2OH⁻ → PbO+H₂O+2e⁻。
+正极：HgO+H₂O+2e⁻ → Hg+2OH⁻。
+总反应：Pb+HgO → PbO+Hg。`,
+  39: `由 ΔG°=−nFE°，将两步单电子还原的 ΔG° 相加。
 2E°(Cu²⁺/Cu)=E°(Cu²⁺/Cu⁺)+E°(Cu⁺/Cu)。
-E°(Cu²⁺/Cu⁺)=2×0.337-0.521=0.153 V。`,
-  40: `d[A]/dt=-(k₁+k₄)[A]
-d[B]/dt=k₁[A]-k₂[B]+k₃[C]²
-d[C]/dt=2k₂[B]-2k₃[C]²
+E°(Cu²⁺/Cu⁺)=2(0.337)−0.521=0.153 V。`,
+  40: `按 A→B、B→2C、2C→B、A→D 的质量作用速率：
+d[A]/dt=−(k₁+k₄)[A]
+d[B]/dt=k₁[A]−k₂[B]+k₃[C]²
+d[C]/dt=2k₂[B]−2k₃[C]²
 d[D]/dt=k₄[A]`,
-  41: `I=½Σmᵢzᵢ²
-=½[0.1×1²+0.2×2²+(0.1+2×0.2)×1²]
-=0.70 mol·kg⁻¹。`,
-  42: `Al₂(SO₄)₃→2Al³⁺+3SO₄²⁻。
-a(Al₂(SO₄)₃)=a(Al³⁺)²a(SO₄²⁻)³
-=(2mγ±)²(3mγ±)³
-=108m⁵γ±⁵。
-a±=[a(Al₂(SO₄)₃)]^(1/5)=108^(1/5)mγ±。`
+  41: `m(Na⁺)=0.10，m(Mg²⁺)=0.20，m(Cl⁻)=0.10+2(0.20)=0.50 mol·kg⁻¹。
+I=½Σmᵢzᵢ²=½[0.10+4(0.20)+0.50]=0.70 mol·kg⁻¹。`,
+  42: `Al₂(SO₄)₃ → 2Al³⁺+3SO₄²⁻。设 m°=1 mol·kg⁻¹。
+m±=[(2m)²(3m)³]^(1/5)=108^(1/5)m。
+a±=γ±m±/m°=108^(1/5)γ±(m/m°)。
+a{Al₂(SO₄)₃}=a(Al³⁺)²a(SO₄²⁻)³=a±⁵=108[γ±(m/m°)]⁵。`
 };
+
+const removedQuestions = [
+  { id: "physical-009", keptId: "physical-028", reason: "same_question" },
+  { id: "physical-014", keptId: "physical-025", reason: "same_question" }
+];
+const retainedVariants = [
+  {
+    leftId: "physical-013",
+    rightId: "physical-024",
+    reason: "reaction_scheme_added_and_options_reordered"
+  }
+];
+const removedIds = new Set(removedQuestions.map((question) => question.id));
+const activeQuestions = extracted.questions.filter(
+  (question) => !removedIds.has(question.id)
+);
 
 const sectionDefinitions = [
   {
     quizId: "PHYS-A2-CHOICE-1",
     title: "单选练习（一）",
-    questions: extracted.questions.filter(
+    questions: activeQuestions.filter(
       (question) => question.section === "单选练习（一）"
     )
   },
   {
     quizId: "PHYS-A2-CHOICE-2",
     title: "单选练习（二）",
-    questions: extracted.questions.filter(
+    questions: activeQuestions.filter(
       (question) => question.section === "单选练习（二）"
     )
   },
   {
     quizId: "PHYS-A2-SUBJECTIVE",
     title: "主观题",
-    questions: extracted.questions.filter(
+    questions: activeQuestions.filter(
       (question) => question.section === "主观题"
     )
   }
@@ -255,14 +262,18 @@ const source = {
   logUrl: extracted.source.url
 };
 
-const choiceCount = extracted.summary.choiceQuestionCount;
-const subjectiveCount = extracted.summary.subjectiveQuestionCount;
+const choiceCount = activeQuestions.filter(
+  (question) => question.type === "单选题" || question.type === "多选题"
+).length;
+const subjectiveCount = activeQuestions.filter(
+  (question) => question.type === "主观题"
+).length;
 const bank = {
   source,
   generatedAt: new Date().toISOString(),
   summary: {
     examCount: exams.length,
-    questionCount: extracted.summary.questionCount,
+    questionCount: activeQuestions.length,
     choiceQuestionCount: choiceCount,
     subjectiveQuestionCount: subjectiveCount,
     imageCount: extracted.summary.pageCount,
@@ -277,20 +288,24 @@ const uniqueBank = {
   summary: {
     examCount: exams.length,
     originalQuestionCount: extracted.summary.questionCount,
-    duplicateRemovedCount: 0,
-    uniqueQuestionCount: extracted.summary.questionCount,
+    duplicateRemovedCount: removedQuestions.length,
+    uniqueQuestionCount: activeQuestions.length,
     practiceQuestionCount: choiceCount,
-    retainedVariantPairCount: 0,
+    retainedVariantPairCount: retainedVariants.length,
     manualReviewCount: 0,
     imageCount: extracted.summary.pageCount,
     choiceQuestionCount: choiceCount,
     subjectiveQuestionCount: subjectiveCount
   },
   deduplication: {
-    mode: "extracted_from_source",
-    removedQuestions: [],
-    groups: [],
-    retainedVariants: []
+    mode: "manual_review",
+    removedQuestions,
+    groups: removedQuestions.map(({ id, keptId, reason }) => ({
+      reason,
+      keptId,
+      droppedIds: [id]
+    })),
+    retainedVariants
   },
   exams
 };

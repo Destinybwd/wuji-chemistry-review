@@ -7,31 +7,63 @@
     "classroomId": 33569356,
     "logUrl": "https://www.yuketang.cn/v2/web/studentCards/33569356/7309551/59504519/ppt?cid=5464128"
   },
-  "generatedAt": "2026-12-12T06:36:19.859Z",
+  "generatedAt": "2026-12-15T10:33:33.441Z",
   "summary": {
     "examCount": 3,
     "originalQuestionCount": 42,
-    "duplicateRemovedCount": 0,
-    "uniqueQuestionCount": 42,
-    "practiceQuestionCount": 30,
-    "retainedVariantPairCount": 0,
+    "duplicateRemovedCount": 2,
+    "uniqueQuestionCount": 40,
+    "practiceQuestionCount": 28,
+    "retainedVariantPairCount": 1,
     "manualReviewCount": 0,
     "imageCount": 43,
-    "choiceQuestionCount": 30,
+    "choiceQuestionCount": 28,
     "subjectiveQuestionCount": 12
   },
   "deduplication": {
-    "mode": "extracted_from_source",
-    "removedQuestions": [],
-    "groups": [],
-    "retainedVariants": []
+    "mode": "manual_review",
+    "removedQuestions": [
+      {
+        "id": "physical-009",
+        "keptId": "physical-028",
+        "reason": "same_question"
+      },
+      {
+        "id": "physical-014",
+        "keptId": "physical-025",
+        "reason": "same_question"
+      }
+    ],
+    "groups": [
+      {
+        "reason": "same_question",
+        "keptId": "physical-028",
+        "droppedIds": [
+          "physical-009"
+        ]
+      },
+      {
+        "reason": "same_question",
+        "keptId": "physical-025",
+        "droppedIds": [
+          "physical-014"
+        ]
+      }
+    ],
+    "retainedVariants": [
+      {
+        "leftId": "physical-013",
+        "rightId": "physical-024",
+        "reason": "reaction_scheme_added_and_options_reordered"
+      }
+    ]
   },
   "exams": [
     {
       "quizId": "PHYS-A2-CHOICE-1",
       "title": "单选练习（一）",
-      "score": 15,
-      "questionCount": 15,
+      "score": 13,
+      "questionCount": 13,
       "questions": [
         {
           "id": "physical-001",
@@ -226,30 +258,6 @@
           "examIndex": 0
         },
         {
-          "id": "physical-009",
-          "quizId": "PHYS-A2-CHOICE-1",
-          "examTitle": "单选练习（一）",
-          "number": 9,
-          "globalNumber": 9,
-          "originalId": "physical-009",
-          "type": "单选题",
-          "score": 1,
-          "stem": "9.对于浓差过电势,下列叙述不正确的是:( )",
-          "stemOcr": "A 浓差过电势的产生在于电极反应速率大于离子迁移速率 ; B 可用升温或搅拌的方法减小或消除浓差过电势 ; C 浓差过电势的大小与电流密度无关 ; D 浓差过电势的大小是电极极化程度的量度 。 9.对于浓差过电势,下列叙述不正确的是:( ) 正确",
-          "stemImage": "images_clean/page-010.jpg",
-          "options": {
-            "A": "浓差过电势的产生在于电极反应速率大于离子迁移速率 ;",
-            "B": "可用升温或搅拌的方法减小或消除浓差过电势 ;",
-            "C": "浓差过电势的大小与电流密度无关 ;",
-            "D": "浓差过电势的大小是电极极化程度的量度 。"
-          },
-          "answer": "C",
-          "answerImages": [],
-          "explanation": "",
-          "textQuality": "ocr",
-          "examIndex": 0
-        },
-        {
           "id": "physical-010",
           "quizId": "PHYS-A2-CHOICE-1",
           "examTitle": "单选练习（一）",
@@ -340,30 +348,6 @@
             "D": "t1/2=ln2/(k1+k2)"
           },
           "answer": "B",
-          "answerImages": [],
-          "explanation": "",
-          "textQuality": "ocr",
-          "examIndex": 0
-        },
-        {
-          "id": "physical-014",
-          "quizId": "PHYS-A2-CHOICE-1",
-          "examTitle": "单选练习（一）",
-          "number": 14,
-          "globalNumber": 14,
-          "originalId": "physical-014",
-          "type": "单选题",
-          "score": 1,
-          "stem": "14.下列示意图描述了原电池和电解池中电极的极化规律，其中表示原电池阳极的是：",
-          "stemOcr": "A 曲线1 B 曲线2 C 曲线3 D 曲线4 14.下列示意图描述了原电池和电解池中电极的极化规律, 其中表示 原电池阳极的是:( ) 错误",
-          "stemImage": "images_clean/page-015.jpg",
-          "options": {
-            "A": "曲线1",
-            "B": "曲线2",
-            "C": "曲线3",
-            "D": "曲线4"
-          },
-          "answer": "A",
           "answerImages": [],
           "explanation": "",
           "textQuality": "ocr",
@@ -782,7 +766,7 @@
           "stemOcr": "推导题 某反应通过下述机理进行的 （1） （2） （3） 其中B,C为中间产物，P为终产物 A、试以稳态法推导出以产物P的生成速率表示的该反应的速率方 程 B、在什么情况下，这个反应历程能写成二级反应速率方程形式？ 查看解析",
           "stemImage": "images_clean/page-032.jpg",
           "options": {},
-          "answer": "用稳态近似：d[B]/dt≈0，d[C]/dt≈0。\n[C]=k₂[A][B]/k₃，[B]=k₁[A]/(k₋₁+k₂[A])。\n所以 v(P)=d[P]/dt=k₁k₂[A]²/(k₋₁+k₂[A])。\n当 k₋₁≫k₂[A] 时，v≈(k₁k₂/k₋₁)[A]²，表现为二级反应。",
+          "answer": "（A）对 B、C 作稳态近似，令 d[B]/dt≈0、d[C]/dt≈0。\nk₁[A]≈(k₋₁+k₂[A])[B]，k₂[A][B]≈k₃[C]。\n代入 d[P]/dt=k₃[C]，得\nd[P]/dt≈k₁k₂[A]²/(k₋₁+k₂[A])。\n（B）当 k₋₁≫k₂[A] 时，\nd[P]/dt≈(k₁k₂/k₋₁)[A]²，表现为二级反应。",
           "answerImages": [],
           "explanation": "",
           "textQuality": "ocr",
@@ -801,7 +785,7 @@
           "stemOcr": "某溶液中含有NaOH和CH3COOC2H5，浓度均为0.01,在298K时， 反应经10min有39%的CH3COOC2H5 分解，而在308K时，反应 10min有55%的CH3COOC2H5 分解，该反应速率方程为,试计算 （1）在298K和308K时反应的速率常数 （2）在288K时，反应10min，CH3COOC2H5 分解的分数 （3）293K时，若有50%的CH3COOC2H5 分解，所需的时间 作答",
           "stemImage": "images_clean/page-033.jpg",
           "options": {},
-          "answer": "该反应为二级反应，r=k[OH⁻][CH₃COOC₂H₅]。两者初浓度相等时：\nk=x/[t·a(a-x)]。\n（1）k(298K)=0.107，k(308K)=0.204 dm³·mol⁻¹·s⁻¹。\n（2）活化能 Ea=49.4 kJ·mol⁻¹；k(288K)=5.33×10⁻²，10 min 分解分数为 24.2%。\n（3）k(293K)=7.58×10⁻²，半衰期 t½=1/(ka)=1.32×10³ s，约 22.0 min。",
+          "answer": "r=k[OH⁻][CH₃COOC₂H₅]。两反应物初浓度均为 c₀=0.010 mol·dm⁻³，10 min=600 s。\n设转化分数为 α，积分得 k=α/[tc₀(1−α)]。\n（1）分别代入 α=0.39 和 0.55，得 k₂₉₈=0.107、k₃₀₈=0.204 dm³·mol⁻¹·s⁻¹。\n（2）ln(k₂/k₁)=(Eₐ/R)(1/T₁−1/T₂)，得 Eₐ=49.4 kJ·mol⁻¹。\n外推得 k₂₈₈=0.0533 dm³·mol⁻¹·s⁻¹。\nα=kc₀t/(1+kc₀t)=24.2%。\n（3）外推得 k₂₉₃=0.0758 dm³·mol⁻¹·s⁻¹。\nt½=1/(kc₀)=1.32×10³ s，约 22.0 min。",
           "answerImages": [],
           "explanation": "",
           "textQuality": "ocr",
@@ -820,7 +804,7 @@
           "stemOcr": "有如下电池 已知298K时该电池的电动势E(298K)=0.372 V，温度为308K时， E(308K)=0.374 V，设电动势E随温度的变化是均匀的。又知298K 时 ， ， （1）写出电极反应和电池反应 （2）当电池可逆地输出2 mol电子的电量时，求电池反应的，和。 （3）求醋酸根AgAc(s)的溶度积（设活度因子都为1） 查看解析",
           "stemImage": "images_clean/page-034.jpg",
           "options": {},
-          "answer": "（1）左极：Cu→Cu²⁺+2e⁻；右极：2AgAc(s)+2e⁻→2Ag(s)+2Ac⁻。\n电池反应：Cu(s)+2AgAc(s)→2Ag(s)+Cu²⁺+2Ac⁻。\n（2）dE/dT=(0.374-0.372)/10=2.00×10⁻⁴ V·K⁻¹。\nΔG=-nFE=-71.8 kJ·mol⁻¹；\nΔS=nF(dE/dT)=38.6 J·mol⁻¹·K⁻¹；\nΔH=ΔG+TΔS=-60.3 kJ·mol⁻¹。\n（3）[Cu²⁺]=0.1、[Ac⁻]=0.2 mol·kg⁻¹。\n由 E=0.372 V 可求得 AgAc 的 Ksp≈1.9×10⁻³。",
+          "answer": "（1）负极：Cu(s) → Cu²⁺+2e⁻。\n正极：2AgAc(s)+2e⁻ → 2Ag(s)+2Ac⁻。\n总反应：Cu(s)+2AgAc(s) → Cu²⁺+2Ag(s)+2Ac⁻。\n（2）ΔᵣGₘ=−2FE=−71.8 kJ·mol⁻¹。\nΔᵣSₘ=2F(0.374−0.372)/10=38.6 J·mol⁻¹·K⁻¹。\nΔᵣHₘ=ΔᵣGₘ+298ΔᵣSₘ=−60.3 kJ·mol⁻¹。\n（3）E负=0.337+(RT/2F)ln(0.10)=0.3074 V。\nE正=0.372+E负=0.6794 V。\n由 E正=0.799+(RT/F)ln a(Ag⁺)，得 a(Ag⁺)=9.50×10⁻³。\nKsp=a(Ag⁺)a(Ac⁻)=9.50×10⁻³×0.20=1.90×10⁻³。",
           "answerImages": [],
           "explanation": "",
           "textQuality": "ocr",
@@ -839,7 +823,7 @@
           "stemOcr": "作答",
           "stemImage": "images_clean/page-035.jpg",
           "options": {},
-          "answer": "按 Nernst 方程计算金属开始析出的阴极电势：\nAg⁺/Ag：0.722 V；Ni²⁺/Ni：-0.280 V；\nCd²⁺/Cd：-0.492 V；Fe²⁺/Fe：-0.499 V。\na(H⁺)=0.001，故 H₂ 平衡电势为 -0.178 V。\n在 Ni 表面计入 0.24 V 氢超电势后，H₂ 约在 -0.418 V 析出。\n因此析出顺序为：Ag → Ni → H₂ → Cd → Fe。\n若只比较金属沉积，则顺序为 Ag → Ni → Cd → Fe。",
+          "answer": "由 E=E°+(RT/zF)ln a，计算起始析出电势：\nAg：0.722 V，Ni：−0.280 V。\nCd：−0.492 V，Fe：−0.499 V。\nH₂ 的平衡电势为 (RT/F)ln(10⁻³)=−0.1774 V。\n在 Ag 表面，析氢电势为 −0.1774−0.20=−0.3774 V，故 Ni 先沉积。\n在 Ni 表面，析氢电势为 −0.1774−0.24=−0.4174 V，故 H₂ 先于 Cd 析出。\n析出顺序：Ag → Ni → H₂ → Cd → Fe。",
           "answerImages": [],
           "explanation": "",
           "textQuality": "ocr",
@@ -858,7 +842,7 @@
           "stemOcr": "作答",
           "stemImage": "images_clean/page-036.jpg",
           "options": {},
-          "answer": "（1）负极：Pb+SO₄²⁻→PbSO₄+2e⁻；\n正极：S₂O₈²⁻+2e⁻→2SO₄²⁻。\n电池反应：Pb+S₂O₈²⁻→PbSO₄+SO₄²⁻。\n（2）a(SO₄²⁻)=0.131，\nE=2.401-(0.05916/2)lg(0.131)=2.427 V。\n（3）ΔS°=-46.9 J·K⁻¹·mol⁻¹；\nΔS=ΔS°-R ln(0.131)=-30.0 J·K⁻¹·mol⁻¹；\n可逆热效应 Qrev=TΔS≈-8.94 kJ·mol⁻¹。\n（4）(∂E/∂T)p=ΔS/(2F)=-1.55×10⁻⁴ V·K⁻¹。",
+          "answer": "（1）Pb(s)+S₂O₈²⁻ → PbSO₄(s)+SO₄²⁻，n=2。\n（2）Q=a(SO₄²⁻)/a(S₂O₈²⁻)=0.131。\nE=2.401−(RT/2F)ln(0.131)=2.427 V。\n（3）ΔᵣSₘ°=147.28+17.15−64.89−146.44=−46.90 J·mol⁻¹·K⁻¹。\n视 Q 在 25 ℃ 附近为常数，ΔᵣSₘ=ΔᵣSₘ°−R ln Q=−30.00 J·mol⁻¹·K⁻¹。\nqᵣₑᵥ=TΔᵣSₘ=−8.94 kJ·mol⁻¹。\n（4）温度系数 (∂E/∂T)ₚ=ΔᵣSₘ/(2F)=−1.55×10⁻⁴ V·K⁻¹。",
           "answerImages": [],
           "explanation": "",
           "textQuality": "ocr",
@@ -877,7 +861,7 @@
           "stemOcr": "N2O的热分解反应为 ，在一定温度下，反应的半衰 期与初始压力成反比。在970 K时，N2O的初始压力为39.2kPa， 测得半衰期为1529s；在1030 K时，N2O的初始压力为48.0 kPa， 测得半衰期为212s；（1）试判断该反应的级数；（2）计算两个 温度下的速率常数；（3）求反应的活化能；（4）在1030K时， 当N2O的初始压力为53.3 kPa时，计算总压达到64.0 kPa所需的 时间。 作答",
           "stemImage": "images_clean/page-037.jpg",
           "options": {},
-          "answer": "半衰期与初始压力成反比，故为二级反应。\n（1）级数：2。\n（2）k(970K)=1/[39.2×1529]=1.67×10⁻⁵ kPa⁻¹·s⁻¹；\nk(1030K)=1/[48.0×212]=9.83×10⁻⁵ kPa⁻¹·s⁻¹。\n（3）由 Arrhenius 方程得 Ea≈2.45×10² kJ·mol⁻¹。\n（4）总压 64.0 kPa 时，N₂O 分压为 31.9 kPa。\nt=(1/31.9-1/53.3)/k(1030K)≈128 s。",
+          "answer": "（1）t½∝1/p₀，故为二级反应。\n（2）恒温恒容，以 −½dp/dt=kₚp² 定义反应速率，积分得 kₚ=1/(2p₀t½)。\nkₚ(970 K)=8.34×10⁻⁶，kₚ(1030 K)=4.91×10⁻⁵ kPa⁻¹·s⁻¹。\n若按 N₂O 消耗速率 −dp/dt 定义常数，则分别为 1.67×10⁻⁵、9.83×10⁻⁵ kPa⁻¹·s⁻¹。\n（3）Eₐ=R ln[kₚ(1030 K)/kₚ(970 K)]/(1/970−1/1030)=245.5 kJ·mol⁻¹。\n（4）由 2N₂O→2N₂+O₂，总压达到 64.0 kPa 时，N₂O 分压 p=53.3−2(64.0−53.3)=31.9 kPa。\nt=(1/p−1/p₀)/(2kₚ)=128 s。",
           "answerImages": [],
           "explanation": "",
           "textQuality": "ocr",
@@ -896,7 +880,7 @@
           "stemOcr": "3.在298K和标准压力时，用电解沉积法分离Cd2+和Zn2+的混合溶 液。已知Cd2+和Zn2+的浓度均为0.1 mol/kg（设活度因子均为 1），H2(g)在Cd2+和Zn2+的超电势分别为0.48 V和0.70 V，设电 解液的pH保持为7.0.试问： （1）阴极上首先析出何种金属？ （2）第二种金属析出时第一种析出离子的残留浓度为多少？ （3）H2(g)是否有可能析出而影响分离效果？（已知 = -0.763 V, = -0.403V） 作答",
           "stemImage": "images_clean/page-038.jpg",
           "options": {},
-          "answer": "（1）Cd²⁺开始析出电势：\nE(Cd)=-0.403+(0.05916/2)lg0.1=-0.433 V；\nZn²⁺开始析出电势：E(Zn)=-0.793 V。\n所以先析出 Cd。\n（2）Zn 开始析出时，Cd²⁺残留浓度约 6.8×10⁻¹⁴ mol·kg⁻¹。\n（3）a(H⁺)=10⁻⁷，H₂ 平衡电势为 -0.414 V；\n计超电势后在 Cd、Zn 上析氢分别约需 -0.894 V、-1.114 V，\n均比两种金属沉积更负，因此 H₂ 不影响分离。",
+          "answer": "（1）E(Cd)=−0.403+(RT/2F)ln(0.10)=−0.433 V。\nE(Zn)=−0.763+(RT/2F)ln(0.10)=−0.793 V，故 Cd 先析出。\n（2）Zn 开始析出时令 E(Cd)=E(Zn)，得\nm(Cd²⁺)=[0.10 exp(2F(−0.763+0.403)/(RT))] mol·kg⁻¹\n=6.7×10⁻¹⁴ mol·kg⁻¹。\n（3）pH=7 时，H₂ 平衡电势为 −0.414 V。\n扣除超电势后，Cd 表面在 −0.894 V 析氢，Zn 表面在 −1.114 V 析氢。两者均比 Zn 的起始析出电势更负，故析氢不影响分离。",
           "answerImages": [],
           "explanation": "",
           "textQuality": "ocr",
@@ -915,7 +899,7 @@
           "stemOcr": "将反应 设计成可逆电池，并写出电极反应。 将反应 设计成电池，并写出电极反应。 作答",
           "stemImage": "images_clean/page-039.jpg",
           "options": {},
-          "answer": "（1）Pt(s)|H₂(g)|OH⁻(aq)||H⁺(aq)|H₂(g)|Pt(s)。\n负极：H₂+2OH⁻→2H₂O+2e⁻；\n正极：2H⁺+2e⁻→H₂；\n总反应：H⁺+OH⁻→H₂O。\n（2）Pb(s)|PbO(s)|OH⁻(aq)|HgO(s)|Hg(l)。\n负极：Pb+2OH⁻→PbO+H₂O+2e⁻；\n正极：HgO+H₂O+2e⁻→Hg+2OH⁻；\n总反应：Pb+HgO→PbO+Hg。",
+          "answer": "（1）Pt(s)|H₂(g)|NaOH(aq)||HCl(aq)|H₂(g)|Pt(s)。\n负极：H₂+2OH⁻ → 2H₂O+2e⁻。\n正极：2H⁺+2e⁻ → H₂。\n相加后除以 2，得 H⁺+OH⁻ → H₂O。\n（2）Pb(s)|PbO(s)|KOH(aq)|HgO(s)|Hg(l)。\n负极：Pb+2OH⁻ → PbO+H₂O+2e⁻。\n正极：HgO+H₂O+2e⁻ → Hg+2OH⁻。\n总反应：Pb+HgO → PbO+Hg。",
           "answerImages": [],
           "explanation": "",
           "textQuality": "ocr",
@@ -934,7 +918,7 @@
           "stemOcr": "已知 , ,求 作答",
           "stemImage": "images_clean/page-040.jpg",
           "options": {},
-          "answer": "利用 ΔG°=-nFE°：\nCu²⁺+e⁻→Cu⁺ 的 n=1；\n2E°(Cu²⁺/Cu)=E°(Cu²⁺/Cu⁺)+E°(Cu⁺/Cu)。\nE°(Cu²⁺/Cu⁺)=2×0.337-0.521=0.153 V。",
+          "answer": "由 ΔG°=−nFE°，将两步单电子还原的 ΔG° 相加。\n2E°(Cu²⁺/Cu)=E°(Cu²⁺/Cu⁺)+E°(Cu⁺/Cu)。\nE°(Cu²⁺/Cu⁺)=2(0.337)−0.521=0.153 V。",
           "answerImages": [],
           "explanation": "",
           "textQuality": "ocr",
@@ -953,7 +937,7 @@
           "stemOcr": "1.运用质量作用定律写出复合反应中d[A]/dt、d[B]/dt、d[C]/dt、 d[D]/dt与各物质浓度之间的关系。反应为 作答",
           "stemImage": "images_clean/page-041.jpg",
           "options": {},
-          "answer": "d[A]/dt=-(k₁+k₄)[A]\nd[B]/dt=k₁[A]-k₂[B]+k₃[C]²\nd[C]/dt=2k₂[B]-2k₃[C]²\nd[D]/dt=k₄[A]",
+          "answer": "按 A→B、B→2C、2C→B、A→D 的质量作用速率：\nd[A]/dt=−(k₁+k₄)[A]\nd[B]/dt=k₁[A]−k₂[B]+k₃[C]²\nd[C]/dt=2k₂[B]−2k₃[C]²\nd[D]/dt=k₄[A]",
           "answerImages": [],
           "explanation": "",
           "textQuality": "ocr",
@@ -972,7 +956,7 @@
           "stemOcr": "若溶液中含NaCl的浓度为0.1 mol.kg-1，MgCl2的浓度为0.2 mol.kg-1,求该溶液的离子强度 作答",
           "stemImage": "images_clean/page-042.jpg",
           "options": {},
-          "answer": "I=½Σmᵢzᵢ²\n=½[0.1×1²+0.2×2²+(0.1+2×0.2)×1²]\n=0.70 mol·kg⁻¹。",
+          "answer": "m(Na⁺)=0.10，m(Mg²⁺)=0.20，m(Cl⁻)=0.10+2(0.20)=0.50 mol·kg⁻¹。\nI=½Σmᵢzᵢ²=½[0.10+4(0.20)+0.50]=0.70 mol·kg⁻¹。",
           "answerImages": [],
           "explanation": "",
           "textQuality": "ocr",
@@ -991,7 +975,7 @@
           "stemOcr": "试写出在一定温度下，Al2(SO4)3溶液中Al2(SO4)3的整体活度 a{Al2(SO4)3}，a±，γ±与Al2(SO4)3的质量摩尔浓度m之间的关系式。 作答",
           "stemImage": "images_clean/page-043.jpg",
           "options": {},
-          "answer": "Al₂(SO₄)₃→2Al³⁺+3SO₄²⁻。\na(Al₂(SO₄)₃)=a(Al³⁺)²a(SO₄²⁻)³\n=(2mγ±)²(3mγ±)³\n=108m⁵γ±⁵。\na±=[a(Al₂(SO₄)₃)]^(1/5)=108^(1/5)mγ±。",
+          "answer": "Al₂(SO₄)₃ → 2Al³⁺+3SO₄²⁻。设 m°=1 mol·kg⁻¹。\nm±=[(2m)²(3m)³]^(1/5)=108^(1/5)m。\na±=γ±m±/m°=108^(1/5)γ±(m/m°)。\na{Al₂(SO₄)₃}=a(Al³⁺)²a(SO₄²⁻)³=a±⁵=108[γ±(m/m°)]⁵。",
           "answerImages": [],
           "explanation": "",
           "textQuality": "ocr",

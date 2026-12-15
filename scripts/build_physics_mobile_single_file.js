@@ -41,7 +41,7 @@ for (const exam of uniqueBank.exams) {
     }
     const source = fs.readFileSync(path.join(appDir, question.stemImage));
     imageAssets[question.stemImage] =
-      `data:image/png;base64,${source.toString("base64")}`;
+      `data:image/jpeg;base64,${source.toString("base64")}`;
   }
 }
 
