@@ -7,7 +7,7 @@
     "classroomId": 33569356,
     "logUrl": "https://www.yuketang.cn/v2/web/studentCards/33569356/7309551/59504519/ppt?cid=5464128"
   },
-  "generatedAt": "2026-12-15T10:33:33.441Z",
+  "generatedAt": "2026-12-15T10:54:09.629Z",
   "summary": {
     "examCount": 3,
     "questionCount": 40,
@@ -725,6 +725,34 @@
           "stemImage": "images_clean/page-032.jpg",
           "options": {},
           "answer": "（A）对 B、C 作稳态近似，令 d[B]/dt≈0、d[C]/dt≈0。\nk₁[A]≈(k₋₁+k₂[A])[B]，k₂[A][B]≈k₃[C]。\n代入 d[P]/dt=k₃[C]，得\nd[P]/dt≈k₁k₂[A]²/(k₋₁+k₂[A])。\n（B）当 k₋₁≫k₂[A] 时，\nd[P]/dt≈(k₁k₂/k₋₁)[A]²，表现为二级反应。",
+          "workedAnswer": [
+            {
+              "text": "（A）对中间体 B、C 作稳态近似。"
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mfrac><mrow><mi mathvariant=\"normal\">d</mi><mo stretchy=\"false\">[</mo><mi>B</mi><mo stretchy=\"false\">]</mo></mrow><mrow><mi mathvariant=\"normal\">d</mi><mi>t</mi></mrow></mfrac><mo>≃</mo><mn>0</mn><mo separator=\"true\">,</mo><mspace width=\"2em\"/><mfrac><mrow><mi mathvariant=\"normal\">d</mi><mo stretchy=\"false\">[</mo><mi>C</mi><mo stretchy=\"false\">]</mo></mrow><mrow><mi mathvariant=\"normal\">d</mi><mi>t</mi></mrow></mfrac><mo>≃</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">\\frac{\\mathrm{d}[B]}{\\mathrm{d}t}\\simeq0,\\qquad \\frac{\\mathrm{d}[C]}{\\mathrm{d}t}\\simeq0</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msub><mi>k</mi><mn>1</mn></msub><mo stretchy=\"false\">[</mo><mi>A</mi><mo stretchy=\"false\">]</mo><mo>≃</mo><mo stretchy=\"false\">(</mo><msub><mi>k</mi><mrow><mo>−</mo><mn>1</mn></mrow></msub><mo>+</mo><msub><mi>k</mi><mn>2</mn></msub><mo stretchy=\"false\">[</mo><mi>A</mi><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">[</mo><mi>B</mi><mo stretchy=\"false\">]</mo></mrow><annotation encoding=\"application/x-tex\">k_1[A]\\simeq(k_{-1}+k_2[A])[B]</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msub><mi>k</mi><mn>2</mn></msub><mo stretchy=\"false\">[</mo><mi>A</mi><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">[</mo><mi>B</mi><mo stretchy=\"false\">]</mo><mo>≃</mo><msub><mi>k</mi><mn>3</mn></msub><mo stretchy=\"false\">[</mo><mi>C</mi><mo stretchy=\"false\">]</mo></mrow><annotation encoding=\"application/x-tex\">k_2[A][B]\\simeq k_3[C]</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mfrac><mrow><mi mathvariant=\"normal\">d</mi><mo stretchy=\"false\">[</mo><mi>P</mi><mo stretchy=\"false\">]</mo></mrow><mrow><mi mathvariant=\"normal\">d</mi><mi>t</mi></mrow></mfrac><mo>=</mo><msub><mi>k</mi><mn>3</mn></msub><mo stretchy=\"false\">[</mo><mi>C</mi><mo stretchy=\"false\">]</mo><mo>≃</mo><mfrac><mrow><msub><mi>k</mi><mn>1</mn></msub><msub><mi>k</mi><mn>2</mn></msub><mo stretchy=\"false\">[</mo><mi>A</mi><msup><mo stretchy=\"false\">]</mo><mn>2</mn></msup></mrow><mrow><msub><mi>k</mi><mrow><mo>−</mo><mn>1</mn></mrow></msub><mo>+</mo><msub><mi>k</mi><mn>2</mn></msub><mo stretchy=\"false\">[</mo><mi>A</mi><mo stretchy=\"false\">]</mo></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\frac{\\mathrm{d}[P]}{\\mathrm{d}t}=k_3[C]\\simeq\\frac{k_1k_2[A]^2}{k_{-1}+k_2[A]}</annotation></semantics></math></span>",
+              "result": true
+            },
+            {
+              "text": "（B）当 k₋₁ 远大于 k₂[A] 时，反应表现为二级。"
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mfrac><mrow><mi mathvariant=\"normal\">d</mi><mo stretchy=\"false\">[</mo><mi>P</mi><mo stretchy=\"false\">]</mo></mrow><mrow><mi mathvariant=\"normal\">d</mi><mi>t</mi></mrow></mfrac><mo>≃</mo><mfrac><mrow><msub><mi>k</mi><mn>1</mn></msub><msub><mi>k</mi><mn>2</mn></msub></mrow><msub><mi>k</mi><mrow><mo>−</mo><mn>1</mn></mrow></msub></mfrac><mo stretchy=\"false\">[</mo><mi>A</mi><msup><mo stretchy=\"false\">]</mo><mn>2</mn></msup></mrow><annotation encoding=\"application/x-tex\">\\frac{\\mathrm{d}[P]}{\\mathrm{d}t}\\simeq\\frac{k_1k_2}{k_{-1}}[A]^2</annotation></semantics></math></span>",
+              "result": true
+            }
+          ],
           "answerImages": [],
           "explanation": "",
           "textQuality": "ocr",
@@ -744,6 +772,56 @@
           "stemImage": "images_clean/page-033.jpg",
           "options": {},
           "answer": "r=k[OH⁻][CH₃COOC₂H₅]。两反应物初浓度均为 c₀=0.010 mol·dm⁻³，10 min=600 s。\n设转化分数为 α，积分得 k=α/[tc₀(1−α)]。\n（1）分别代入 α=0.39 和 0.55，得 k₂₉₈=0.107、k₃₀₈=0.204 dm³·mol⁻¹·s⁻¹。\n（2）ln(k₂/k₁)=(Eₐ/R)(1/T₁−1/T₂)，得 Eₐ=49.4 kJ·mol⁻¹。\n外推得 k₂₈₈=0.0533 dm³·mol⁻¹·s⁻¹。\nα=kc₀t/(1+kc₀t)=24.2%。\n（3）外推得 k₂₉₃=0.0758 dm³·mol⁻¹·s⁻¹。\nt½=1/(kc₀)=1.32×10³ s，约 22.0 min。",
+          "workedAnswer": [
+            {
+              "text": "两反应物初浓度相等，c₀ = 0.010 mol·dm⁻³，反应时间为 600 s。"
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>r</mi><mo>=</mo><mi>k</mi><mo stretchy=\"false\">[</mo><mrow><mi mathvariant=\"normal\">O</mi><msup><mi mathvariant=\"normal\">H</mi><mo>−</mo></msup></mrow><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">[</mo><mrow><mi mathvariant=\"normal\">C</mi><msub><mi mathvariant=\"normal\">H</mi><mn>3</mn></msub><mi mathvariant=\"normal\">C</mi><mi mathvariant=\"normal\">O</mi><mi mathvariant=\"normal\">O</mi><msub><mi mathvariant=\"normal\">C</mi><mn>2</mn></msub><msub><mi mathvariant=\"normal\">H</mi><mn>5</mn></msub></mrow><mo stretchy=\"false\">]</mo></mrow><annotation encoding=\"application/x-tex\">r=k[\\mathrm{OH^-}][\\mathrm{CH_3COOC_2H_5}]</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>k</mi><mo>=</mo><mfrac><mi>α</mi><mrow><mi>t</mi><msub><mi>c</mi><mn>0</mn></msub><mo stretchy=\"false\">(</mo><mn>1</mn><mo>−</mo><mi>α</mi><mo stretchy=\"false\">)</mo></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">k=\\frac{\\alpha}{tc_0(1-\\alpha)}</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "text": "（1）分别代入转化率 0.39 和 0.55。速率常数单位为 dm³·mol⁻¹·s⁻¹。"
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msub><mi>k</mi><mn>298</mn></msub><mo>=</mo><mn>0.107</mn><mo separator=\"true\">,</mo><mspace width=\"2em\"/><msub><mi>k</mi><mn>308</mn></msub><mo>=</mo><mn>0.204</mn></mrow><annotation encoding=\"application/x-tex\">k_{298}=0.107,\\qquad k_{308}=0.204</annotation></semantics></math></span>",
+              "result": true
+            },
+            {
+              "text": "（2）用 Arrhenius 式求活化能，再外推至 288 K。"
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>ln</mi><mo>⁡</mo><mfrac><msub><mi>k</mi><mn>2</mn></msub><msub><mi>k</mi><mn>1</mn></msub></mfrac><mo>=</mo><mfrac><msub><mi>E</mi><mi>a</mi></msub><mi>R</mi></mfrac><mrow><mo fence=\"true\">(</mo><mfrac><mn>1</mn><msub><mi>T</mi><mn>1</mn></msub></mfrac><mo>−</mo><mfrac><mn>1</mn><msub><mi>T</mi><mn>2</mn></msub></mfrac><mo fence=\"true\">)</mo></mrow></mrow><annotation encoding=\"application/x-tex\">\\ln\\frac{k_2}{k_1}=\\frac{E_a}{R}\\left(\\frac{1}{T_1}-\\frac{1}{T_2}\\right)</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msub><mi>E</mi><mi>a</mi></msub><mo>=</mo><mn>49.4</mn><mtext> </mtext><mrow><mi mathvariant=\"normal\">k</mi><mi mathvariant=\"normal\">J</mi><mtext> </mtext><mi mathvariant=\"normal\">m</mi><mi mathvariant=\"normal\">o</mi><msup><mi mathvariant=\"normal\">l</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow></mrow><annotation encoding=\"application/x-tex\">E_a=49.4\\,\\mathrm{kJ\\,mol^{-1}}</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msub><mi>k</mi><mn>288</mn></msub><mo>=</mo><mn>0.0533</mn><mtext> </mtext><mrow><mi mathvariant=\"normal\">d</mi><msup><mi mathvariant=\"normal\">m</mi><mn>3</mn></msup><mtext> </mtext><mi mathvariant=\"normal\">m</mi><mi mathvariant=\"normal\">o</mi><msup><mi mathvariant=\"normal\">l</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mtext> </mtext><msup><mi mathvariant=\"normal\">s</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow></mrow><annotation encoding=\"application/x-tex\">k_{288}=0.0533\\,\\mathrm{dm^3\\,mol^{-1}\\,s^{-1}}</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>α</mi><mo>=</mo><mfrac><mrow><mi>k</mi><msub><mi>c</mi><mn>0</mn></msub><mi>t</mi></mrow><mrow><mn>1</mn><mo>+</mo><mi>k</mi><msub><mi>c</mi><mn>0</mn></msub><mi>t</mi></mrow></mfrac><mo>=</mo><mn>24.2</mn><mi mathvariant=\"normal\">%</mi></mrow><annotation encoding=\"application/x-tex\">\\alpha=\\frac{kc_0t}{1+kc_0t}=24.2\\%</annotation></semantics></math></span>",
+              "result": true
+            },
+            {
+              "text": "（3）外推至 293 K，再求半衰期。"
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msub><mi>k</mi><mn>293</mn></msub><mo>=</mo><mn>0.0758</mn><mtext> </mtext><mrow><mi mathvariant=\"normal\">d</mi><msup><mi mathvariant=\"normal\">m</mi><mn>3</mn></msup><mtext> </mtext><mi mathvariant=\"normal\">m</mi><mi mathvariant=\"normal\">o</mi><msup><mi mathvariant=\"normal\">l</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mtext> </mtext><msup><mi mathvariant=\"normal\">s</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow></mrow><annotation encoding=\"application/x-tex\">k_{293}=0.0758\\,\\mathrm{dm^3\\,mol^{-1}\\,s^{-1}}</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msub><mi>t</mi><mrow><mn>1</mn><mi mathvariant=\"normal\">/</mi><mn>2</mn></mrow></msub><mo>=</mo><mfrac><mn>1</mn><mrow><mi>k</mi><msub><mi>c</mi><mn>0</mn></msub></mrow></mfrac><mo>=</mo><mn>1.32</mn><mo>×</mo><msup><mn>10</mn><mn>3</mn></msup><mtext> </mtext><mi mathvariant=\"normal\">s</mi><mo>≃</mo><mn>22.0</mn><mtext> </mtext><mrow><mi mathvariant=\"normal\">m</mi><mi mathvariant=\"normal\">i</mi><mi mathvariant=\"normal\">n</mi></mrow></mrow><annotation encoding=\"application/x-tex\">t_{1/2}=\\frac{1}{kc_0}=1.32\\times10^3\\,\\mathrm{s}\\simeq22.0\\,\\mathrm{min}</annotation></semantics></math></span>",
+              "result": true
+            }
+          ],
           "answerImages": [],
           "explanation": "",
           "textQuality": "ocr",
@@ -763,6 +841,75 @@
           "stemImage": "images_clean/page-034.jpg",
           "options": {},
           "answer": "（1）负极：Cu(s) → Cu²⁺+2e⁻。\n正极：2AgAc(s)+2e⁻ → 2Ag(s)+2Ac⁻。\n总反应：Cu(s)+2AgAc(s) → Cu²⁺+2Ag(s)+2Ac⁻。\n（2）ΔᵣGₘ=−2FE=−71.8 kJ·mol⁻¹。\nΔᵣSₘ=2F(0.374−0.372)/10=38.6 J·mol⁻¹·K⁻¹。\nΔᵣHₘ=ΔᵣGₘ+298ΔᵣSₘ=−60.3 kJ·mol⁻¹。\n（3）E负=0.337+(RT/2F)ln(0.10)=0.3074 V。\nE正=0.372+E负=0.6794 V。\n由 E正=0.799+(RT/F)ln a(Ag⁺)，得 a(Ag⁺)=9.50×10⁻³。\nKsp=a(Ag⁺)a(Ac⁻)=9.50×10⁻³×0.20=1.90×10⁻³。",
+          "workedAnswer": [
+            {
+              "text": "（1）电极反应和总反应"
+            },
+            {
+              "text": "负极"
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi mathvariant=\"normal\">C</mi><mi mathvariant=\"normal\">u</mi><mo stretchy=\"false\">(</mo><mi mathvariant=\"normal\">s</mi><mo stretchy=\"false\">)</mo><mo>→</mo><mi mathvariant=\"normal\">C</mi><msup><mi mathvariant=\"normal\">u</mi><mrow><mn>2</mn><mo>+</mo></mrow></msup><mo>+</mo><mn>2</mn><msup><mi mathvariant=\"normal\">e</mi><mo>−</mo></msup></mrow><annotation encoding=\"application/x-tex\">\\mathrm{Cu(s)\\to Cu^{2+}+2e^-}</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "text": "正极"
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mn>2</mn><mi mathvariant=\"normal\">A</mi><mi mathvariant=\"normal\">g</mi><mi mathvariant=\"normal\">A</mi><mi mathvariant=\"normal\">c</mi><mo stretchy=\"false\">(</mo><mi mathvariant=\"normal\">s</mi><mo stretchy=\"false\">)</mo><mo>+</mo><mn>2</mn><msup><mi mathvariant=\"normal\">e</mi><mo>−</mo></msup><mo>→</mo><mn>2</mn><mi mathvariant=\"normal\">A</mi><mi mathvariant=\"normal\">g</mi><mo stretchy=\"false\">(</mo><mi mathvariant=\"normal\">s</mi><mo stretchy=\"false\">)</mo><mo>+</mo><mn>2</mn><mi mathvariant=\"normal\">A</mi><msup><mi mathvariant=\"normal\">c</mi><mo>−</mo></msup></mrow><annotation encoding=\"application/x-tex\">\\mathrm{2AgAc(s)+2e^-\\to 2Ag(s)+2Ac^-}</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mtable rowspacing=\"0.25em\" columnalign=\"center\" columnspacing=\"0em\"><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mi mathvariant=\"normal\">C</mi><mi mathvariant=\"normal\">u</mi><mo stretchy=\"false\">(</mo><mi mathvariant=\"normal\">s</mi><mo stretchy=\"false\">)</mo><mo>+</mo><mn>2</mn><mi mathvariant=\"normal\">A</mi><mi mathvariant=\"normal\">g</mi><mi mathvariant=\"normal\">A</mi><mi mathvariant=\"normal\">c</mi><mo stretchy=\"false\">(</mo><mi mathvariant=\"normal\">s</mi><mo stretchy=\"false\">)</mo></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mo>→</mo><mi mathvariant=\"normal\">C</mi><msup><mi mathvariant=\"normal\">u</mi><mrow><mn>2</mn><mo>+</mo></mrow></msup><mo>+</mo><mn>2</mn><mi mathvariant=\"normal\">A</mi><mi mathvariant=\"normal\">g</mi><mo stretchy=\"false\">(</mo><mi mathvariant=\"normal\">s</mi><mo stretchy=\"false\">)</mo><mo>+</mo><mn>2</mn><mi mathvariant=\"normal\">A</mi><msup><mi mathvariant=\"normal\">c</mi><mo>−</mo></msup></mrow></mstyle></mtd></mtr></mtable><annotation encoding=\"application/x-tex\">\\begin{gathered}\n      \\mathrm{Cu(s)+2AgAc(s)}\\\\\n      \\mathrm{\\to Cu^{2+}+2Ag(s)+2Ac^-}\n    \\end{gathered}</annotation></semantics></math></span>",
+              "result": true
+            },
+            {
+              "text": "（2）298 K 下转移 2 mol 电子"
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msub><mi mathvariant=\"normal\">Δ</mi><mi mathvariant=\"normal\">r</mi></msub><msub><mi>G</mi><mi mathvariant=\"normal\">m</mi></msub><mo>=</mo><mo>−</mo><mn>2</mn><mi>F</mi><mi>E</mi><mo>=</mo><mo>−</mo><mn>71.8</mn><mtext> </mtext><mrow><mi mathvariant=\"normal\">k</mi><mi mathvariant=\"normal\">J</mi><mtext> </mtext><mi mathvariant=\"normal\">m</mi><mi mathvariant=\"normal\">o</mi><msup><mi mathvariant=\"normal\">l</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow></mrow><annotation encoding=\"application/x-tex\">\\Delta_\\mathrm{r}G_\\mathrm{m}=-2FE=-71.8\\,\\mathrm{kJ\\,mol^{-1}}</annotation></semantics></math></span>",
+              "result": true
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mtable rowspacing=\"0.25em\" columnalign=\"right left\" columnspacing=\"0em\"><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mfrac><mrow><mi mathvariant=\"normal\">d</mi><mi>E</mi></mrow><mrow><mi mathvariant=\"normal\">d</mi><mi>T</mi></mrow></mfrac></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><mfrac><mrow><mn>0.374</mn><mo>−</mo><mn>0.372</mn></mrow><mn>10</mn></mfrac></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow></mrow></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><mn>2.00</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>4</mn></mrow></msup><mtext> </mtext><mrow><mi mathvariant=\"normal\">V</mi><mtext> </mtext><msup><mi mathvariant=\"normal\">K</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow></mrow></mstyle></mtd></mtr></mtable><annotation encoding=\"application/x-tex\">\\begin{aligned}\n      \\frac{\\mathrm{d}E}{\\mathrm{d}T}&amp;=\\frac{0.374-0.372}{10}\\\\\n      &amp;=2.00\\times10^{-4}\\,\\mathrm{V\\,K^{-1}}\n    \\end{aligned}</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msub><mi mathvariant=\"normal\">Δ</mi><mi mathvariant=\"normal\">r</mi></msub><msub><mi>S</mi><mi mathvariant=\"normal\">m</mi></msub><mo>=</mo><mn>2</mn><mi>F</mi><mfrac><mrow><mi mathvariant=\"normal\">d</mi><mi>E</mi></mrow><mrow><mi mathvariant=\"normal\">d</mi><mi>T</mi></mrow></mfrac><mo>=</mo><mn>38.6</mn><mtext> </mtext><mrow><mi mathvariant=\"normal\">J</mi><mtext> </mtext><mi mathvariant=\"normal\">m</mi><mi mathvariant=\"normal\">o</mi><msup><mi mathvariant=\"normal\">l</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mtext> </mtext><msup><mi mathvariant=\"normal\">K</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow></mrow><annotation encoding=\"application/x-tex\">\\Delta_\\mathrm{r}S_\\mathrm{m}=2F\\frac{\\mathrm{d}E}{\\mathrm{d}T}=38.6\\,\\mathrm{J\\,mol^{-1}\\,K^{-1}}</annotation></semantics></math></span>",
+              "result": true
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msub><mi mathvariant=\"normal\">Δ</mi><mi mathvariant=\"normal\">r</mi></msub><msub><mi>H</mi><mi mathvariant=\"normal\">m</mi></msub><mo>=</mo><msub><mi mathvariant=\"normal\">Δ</mi><mi mathvariant=\"normal\">r</mi></msub><msub><mi>G</mi><mi mathvariant=\"normal\">m</mi></msub><mo>+</mo><mi>T</mi><msub><mi mathvariant=\"normal\">Δ</mi><mi mathvariant=\"normal\">r</mi></msub><msub><mi>S</mi><mi mathvariant=\"normal\">m</mi></msub></mrow><annotation encoding=\"application/x-tex\">\\Delta_\\mathrm{r}H_\\mathrm{m}=\\Delta_\\mathrm{r}G_\\mathrm{m}+T\\Delta_\\mathrm{r}S_\\mathrm{m}</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msub><mi mathvariant=\"normal\">Δ</mi><mi mathvariant=\"normal\">r</mi></msub><msub><mi>H</mi><mi mathvariant=\"normal\">m</mi></msub><mo>=</mo><mo>−</mo><mn>60.3</mn><mtext> </mtext><mrow><mi mathvariant=\"normal\">k</mi><mi mathvariant=\"normal\">J</mi><mtext> </mtext><mi mathvariant=\"normal\">m</mi><mi mathvariant=\"normal\">o</mi><msup><mi mathvariant=\"normal\">l</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow></mrow><annotation encoding=\"application/x-tex\">\\Delta_\\mathrm{r}H_\\mathrm{m}=-60.3\\,\\mathrm{kJ\\,mol^{-1}}</annotation></semantics></math></span>",
+              "result": true
+            },
+            {
+              "text": "（3）先由铜极电势求银极电势，再求 Ag⁺ 的活度。"
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msub><mi>E</mi><mo>−</mo></msub><mo>=</mo><mn>0.337</mn><mo>+</mo><mfrac><mrow><mi>R</mi><mi>T</mi></mrow><mrow><mn>2</mn><mi>F</mi></mrow></mfrac><mi>ln</mi><mo>⁡</mo><mn>0.10</mn><mo>=</mo><mn>0.3074</mn><mtext> </mtext><mi mathvariant=\"normal\">V</mi></mrow><annotation encoding=\"application/x-tex\">E_-=0.337+\\frac{RT}{2F}\\ln 0.10=0.3074\\,\\mathrm{V}</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msub><mi>E</mi><mo>+</mo></msub><mo>=</mo><mn>0.372</mn><mo>+</mo><msub><mi>E</mi><mo>−</mo></msub><mo>=</mo><mn>0.6794</mn><mtext> </mtext><mi mathvariant=\"normal\">V</mi></mrow><annotation encoding=\"application/x-tex\">E_+=0.372+E_-=0.6794\\,\\mathrm{V}</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msub><mi>E</mi><mo>+</mo></msub><mo>=</mo><mn>0.799</mn><mo>+</mo><mfrac><mrow><mi>R</mi><mi>T</mi></mrow><mi>F</mi></mfrac><mi>ln</mi><mo>⁡</mo><mi>a</mi><mo stretchy=\"false\">(</mo><mrow><mi mathvariant=\"normal\">A</mi><msup><mi mathvariant=\"normal\">g</mi><mo>+</mo></msup></mrow><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">E_+=0.799+\\frac{RT}{F}\\ln a(\\mathrm{Ag^+})</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>a</mi><mo stretchy=\"false\">(</mo><mrow><mi mathvariant=\"normal\">A</mi><msup><mi mathvariant=\"normal\">g</mi><mo>+</mo></msup></mrow><mo stretchy=\"false\">)</mo><mo>=</mo><mn>9.50</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>3</mn></mrow></msup><mo separator=\"true\">,</mo><mspace width=\"2em\"/><mi>a</mi><mo stretchy=\"false\">(</mo><mrow><mi mathvariant=\"normal\">A</mi><msup><mi mathvariant=\"normal\">c</mi><mo>−</mo></msup></mrow><mo stretchy=\"false\">)</mo><mo>=</mo><mn>0.20</mn></mrow><annotation encoding=\"application/x-tex\">a(\\mathrm{Ag^+})=9.50\\times10^{-3},\\qquad a(\\mathrm{Ac^-})=0.20</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msub><mi>K</mi><mrow><mi mathvariant=\"normal\">s</mi><mi mathvariant=\"normal\">p</mi></mrow></msub><mo>=</mo><mi>a</mi><mo stretchy=\"false\">(</mo><mrow><mi mathvariant=\"normal\">A</mi><msup><mi mathvariant=\"normal\">g</mi><mo>+</mo></msup></mrow><mo stretchy=\"false\">)</mo><mi>a</mi><mo stretchy=\"false\">(</mo><mrow><mi mathvariant=\"normal\">A</mi><msup><mi mathvariant=\"normal\">c</mi><mo>−</mo></msup></mrow><mo stretchy=\"false\">)</mo><mo>=</mo><mn>1.90</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>3</mn></mrow></msup></mrow><annotation encoding=\"application/x-tex\">K_{\\mathrm{sp}}=a(\\mathrm{Ag^+})a(\\mathrm{Ac^-})=1.90\\times10^{-3}</annotation></semantics></math></span>",
+              "result": true
+            }
+          ],
           "answerImages": [],
           "explanation": "",
           "textQuality": "ocr",
@@ -782,6 +929,41 @@
           "stemImage": "images_clean/page-035.jpg",
           "options": {},
           "answer": "由 E=E°+(RT/zF)ln a，计算起始析出电势：\nAg：0.722 V，Ni：−0.280 V。\nCd：−0.492 V，Fe：−0.499 V。\nH₂ 的平衡电势为 (RT/F)ln(10⁻³)=−0.1774 V。\n在 Ag 表面，析氢电势为 −0.1774−0.20=−0.3774 V，故 Ni 先沉积。\n在 Ni 表面，析氢电势为 −0.1774−0.24=−0.4174 V，故 H₂ 先于 Cd 析出。\n析出顺序：Ag → Ni → H₂ → Cd → Fe。",
+          "workedAnswer": [
+            {
+              "text": "按 Nernst 式计算各金属的起始析出电势。"
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>E</mi><mo>=</mo><msup><mi>E</mi><mo>∘</mo></msup><mo>+</mo><mfrac><mrow><mi>R</mi><mi>T</mi></mrow><mrow><mi>z</mi><mi>F</mi></mrow></mfrac><mi>ln</mi><mo>⁡</mo><mi>a</mi></mrow><annotation encoding=\"application/x-tex\">E=E^\\circ+\\frac{RT}{zF}\\ln a</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msub><mi>E</mi><mrow><mi mathvariant=\"normal\">A</mi><mi mathvariant=\"normal\">g</mi></mrow></msub><mo>=</mo><mn>0.722</mn><mtext> </mtext><mi mathvariant=\"normal\">V</mi><mo separator=\"true\">,</mo><mspace width=\"2em\"/><msub><mi>E</mi><mrow><mi mathvariant=\"normal\">N</mi><mi mathvariant=\"normal\">i</mi></mrow></msub><mo>=</mo><mo>−</mo><mn>0.280</mn><mtext> </mtext><mi mathvariant=\"normal\">V</mi></mrow><annotation encoding=\"application/x-tex\">E_\\mathrm{Ag}=0.722\\,\\mathrm{V},\\qquad E_\\mathrm{Ni}=-0.280\\,\\mathrm{V}</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msub><mi>E</mi><mrow><mi mathvariant=\"normal\">C</mi><mi mathvariant=\"normal\">d</mi></mrow></msub><mo>=</mo><mo>−</mo><mn>0.492</mn><mtext> </mtext><mi mathvariant=\"normal\">V</mi><mo separator=\"true\">,</mo><mspace width=\"2em\"/><msub><mi>E</mi><mrow><mi mathvariant=\"normal\">F</mi><mi mathvariant=\"normal\">e</mi></mrow></msub><mo>=</mo><mo>−</mo><mn>0.499</mn><mtext> </mtext><mi mathvariant=\"normal\">V</mi></mrow><annotation encoding=\"application/x-tex\">E_\\mathrm{Cd}=-0.492\\,\\mathrm{V},\\qquad E_\\mathrm{Fe}=-0.499\\,\\mathrm{V}</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msub><mi>E</mi><mrow><msub><mi mathvariant=\"normal\">H</mi><mn>2</mn></msub><mo separator=\"true\">,</mo><mi mathvariant=\"normal\">e</mi><mi mathvariant=\"normal\">q</mi></mrow></msub><mo>=</mo><mfrac><mrow><mi>R</mi><mi>T</mi></mrow><mi>F</mi></mfrac><mi>ln</mi><mo>⁡</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>3</mn></mrow></msup><mo>=</mo><mo>−</mo><mn>0.1774</mn><mtext> </mtext><mi mathvariant=\"normal\">V</mi></mrow><annotation encoding=\"application/x-tex\">E_{\\mathrm{H_2,eq}}=\\frac{RT}{F}\\ln 10^{-3}=-0.1774\\,\\mathrm{V}</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "text": "Ag 表面扣除 0.20 V 超电势，Ni 表面扣除 0.24 V。"
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mtable rowspacing=\"0.25em\" columnalign=\"right left\" columnspacing=\"0em\"><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><msub><mi>E</mi><mrow><msub><mi mathvariant=\"normal\">H</mi><mn>2</mn></msub><mi mathvariant=\"normal\">/</mi><mi mathvariant=\"normal\">A</mi><mi mathvariant=\"normal\">g</mi></mrow></msub></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><mo>−</mo><mn>0.3774</mn><mtext> </mtext><mi mathvariant=\"normal\">V</mi></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><msub><mi>E</mi><mrow><msub><mi mathvariant=\"normal\">H</mi><mn>2</mn></msub><mi mathvariant=\"normal\">/</mi><mi mathvariant=\"normal\">N</mi><mi mathvariant=\"normal\">i</mi></mrow></msub></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><mo>−</mo><mn>0.4174</mn><mtext> </mtext><mi mathvariant=\"normal\">V</mi></mrow></mstyle></mtd></mtr></mtable><annotation encoding=\"application/x-tex\">\\begin{aligned}\n      E_{\\mathrm{H_2/Ag}}&amp;=-0.3774\\,\\mathrm{V}\\\\\n      E_{\\mathrm{H_2/Ni}}&amp;=-0.4174\\,\\mathrm{V}\n    \\end{aligned}</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "text": "Ni 先于 Ag 表面析氢而沉积，随后 H₂ 在 Ni 表面先于 Cd 析出。"
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi mathvariant=\"normal\">A</mi><mi mathvariant=\"normal\">g</mi><mo>→</mo><mi mathvariant=\"normal\">N</mi><mi mathvariant=\"normal\">i</mi><mo>→</mo><msub><mi mathvariant=\"normal\">H</mi><mn>2</mn></msub><mo>→</mo><mi mathvariant=\"normal\">C</mi><mi mathvariant=\"normal\">d</mi><mo>→</mo><mi mathvariant=\"normal\">F</mi><mi mathvariant=\"normal\">e</mi></mrow><annotation encoding=\"application/x-tex\">\\mathrm{Ag\\to Ni\\to H_2\\to Cd\\to Fe}</annotation></semantics></math></span>",
+              "result": true
+            }
+          ],
           "answerImages": [],
           "explanation": "",
           "textQuality": "ocr",
@@ -801,6 +983,52 @@
           "stemImage": "images_clean/page-036.jpg",
           "options": {},
           "answer": "（1）Pb(s)+S₂O₈²⁻ → PbSO₄(s)+SO₄²⁻，n=2。\n（2）Q=a(SO₄²⁻)/a(S₂O₈²⁻)=0.131。\nE=2.401−(RT/2F)ln(0.131)=2.427 V。\n（3）ΔᵣSₘ°=147.28+17.15−64.89−146.44=−46.90 J·mol⁻¹·K⁻¹。\n视 Q 在 25 ℃ 附近为常数，ΔᵣSₘ=ΔᵣSₘ°−R ln Q=−30.00 J·mol⁻¹·K⁻¹。\nqᵣₑᵥ=TΔᵣSₘ=−8.94 kJ·mol⁻¹。\n（4）温度系数 (∂E/∂T)ₚ=ΔᵣSₘ/(2F)=−1.55×10⁻⁴ V·K⁻¹。",
+          "workedAnswer": [
+            {
+              "text": "（1）总反应转移 2 mol 电子。"
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi mathvariant=\"normal\">P</mi><mi mathvariant=\"normal\">b</mi><mo stretchy=\"false\">(</mo><mi mathvariant=\"normal\">s</mi><mo stretchy=\"false\">)</mo><mo>+</mo><msub><mi mathvariant=\"normal\">S</mi><mn>2</mn></msub><msubsup><mi mathvariant=\"normal\">O</mi><mn>8</mn><mrow><mn>2</mn><mo>−</mo></mrow></msubsup><mo>→</mo><mi mathvariant=\"normal\">P</mi><mi mathvariant=\"normal\">b</mi><mi mathvariant=\"normal\">S</mi><msub><mi mathvariant=\"normal\">O</mi><mn>4</mn></msub><mo stretchy=\"false\">(</mo><mi mathvariant=\"normal\">s</mi><mo stretchy=\"false\">)</mo><mo>+</mo><mi mathvariant=\"normal\">S</mi><msubsup><mi mathvariant=\"normal\">O</mi><mn>4</mn><mrow><mn>2</mn><mo>−</mo></mrow></msubsup></mrow><annotation encoding=\"application/x-tex\">\\mathrm{Pb(s)+S_2O_8^{2-}\\to PbSO_4(s)+SO_4^{2-}}</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "text": "（2）按题意取硫酸根的活度为 0.131。"
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>Q</mi><mo>=</mo><mfrac><mrow><mi>a</mi><mo stretchy=\"false\">(</mo><mrow><mi mathvariant=\"normal\">S</mi><msubsup><mi mathvariant=\"normal\">O</mi><mn>4</mn><mrow><mn>2</mn><mo>−</mo></mrow></msubsup></mrow><mo stretchy=\"false\">)</mo></mrow><mrow><mi>a</mi><mo stretchy=\"false\">(</mo><mrow><msub><mi mathvariant=\"normal\">S</mi><mn>2</mn></msub><msubsup><mi mathvariant=\"normal\">O</mi><mn>8</mn><mrow><mn>2</mn><mo>−</mo></mrow></msubsup></mrow><mo stretchy=\"false\">)</mo></mrow></mfrac><mo>=</mo><mn>0.131</mn></mrow><annotation encoding=\"application/x-tex\">Q=\\frac{a(\\mathrm{SO_4^{2-}})}{a(\\mathrm{S_2O_8^{2-}})}=0.131</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>E</mi><mo>=</mo><mn>2.401</mn><mo>−</mo><mfrac><mrow><mi>R</mi><mi>T</mi></mrow><mrow><mn>2</mn><mi>F</mi></mrow></mfrac><mi>ln</mi><mo>⁡</mo><mn>0.131</mn><mo>=</mo><mn>2.427</mn><mtext> </mtext><mi mathvariant=\"normal\">V</mi></mrow><annotation encoding=\"application/x-tex\">E=2.401-\\frac{RT}{2F}\\ln 0.131=2.427\\,\\mathrm{V}</annotation></semantics></math></span>",
+              "result": true
+            },
+            {
+              "text": "（3）视 Q 在 25 ℃ 附近为常数。"
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msub><mi mathvariant=\"normal\">Δ</mi><mi mathvariant=\"normal\">r</mi></msub><msubsup><mi>S</mi><mi mathvariant=\"normal\">m</mi><mo>∘</mo></msubsup><mo>=</mo><mn>147.28</mn><mo>+</mo><mn>17.15</mn><mo>−</mo><mn>64.89</mn><mo>−</mo><mn>146.44</mn></mrow><annotation encoding=\"application/x-tex\">\\Delta_\\mathrm{r}S_\\mathrm{m}^\\circ=147.28+17.15-64.89-146.44</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msub><mi mathvariant=\"normal\">Δ</mi><mi mathvariant=\"normal\">r</mi></msub><msubsup><mi>S</mi><mi mathvariant=\"normal\">m</mi><mo>∘</mo></msubsup><mo>=</mo><mo>−</mo><mn>46.90</mn><mtext> </mtext><mrow><mi mathvariant=\"normal\">J</mi><mtext> </mtext><mi mathvariant=\"normal\">m</mi><mi mathvariant=\"normal\">o</mi><msup><mi mathvariant=\"normal\">l</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mtext> </mtext><msup><mi mathvariant=\"normal\">K</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow></mrow><annotation encoding=\"application/x-tex\">\\Delta_\\mathrm{r}S_\\mathrm{m}^\\circ=-46.90\\,\\mathrm{J\\,mol^{-1}\\,K^{-1}}</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mtable rowspacing=\"0.25em\" columnalign=\"right left\" columnspacing=\"0em\"><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><msub><mi mathvariant=\"normal\">Δ</mi><mi mathvariant=\"normal\">r</mi></msub><msub><mi>S</mi><mi mathvariant=\"normal\">m</mi></msub></mrow></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><msub><mi mathvariant=\"normal\">Δ</mi><mi mathvariant=\"normal\">r</mi></msub><msubsup><mi>S</mi><mi mathvariant=\"normal\">m</mi><mo>∘</mo></msubsup><mo>−</mo><mi>R</mi><mi>ln</mi><mo>⁡</mo><mi>Q</mi></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow></mrow></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><mo>−</mo><mn>30.00</mn><mtext> </mtext><mrow><mi mathvariant=\"normal\">J</mi><mtext> </mtext><mi mathvariant=\"normal\">m</mi><mi mathvariant=\"normal\">o</mi><msup><mi mathvariant=\"normal\">l</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mtext> </mtext><msup><mi mathvariant=\"normal\">K</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow></mrow></mstyle></mtd></mtr></mtable><annotation encoding=\"application/x-tex\">\\begin{aligned}\n      \\Delta_\\mathrm{r}S_\\mathrm{m}&amp;=\\Delta_\\mathrm{r}S_\\mathrm{m}^\\circ-R\\ln Q\\\\\n      &amp;=-30.00\\,\\mathrm{J\\,mol^{-1}\\,K^{-1}}\n    \\end{aligned}</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msub><mi>q</mi><mrow><mi mathvariant=\"normal\">r</mi><mi mathvariant=\"normal\">e</mi><mi mathvariant=\"normal\">v</mi></mrow></msub><mo>=</mo><mi>T</mi><msub><mi mathvariant=\"normal\">Δ</mi><mi mathvariant=\"normal\">r</mi></msub><msub><mi>S</mi><mi mathvariant=\"normal\">m</mi></msub><mo>=</mo><mo>−</mo><mn>8.94</mn><mtext> </mtext><mrow><mi mathvariant=\"normal\">k</mi><mi mathvariant=\"normal\">J</mi><mtext> </mtext><mi mathvariant=\"normal\">m</mi><mi mathvariant=\"normal\">o</mi><msup><mi mathvariant=\"normal\">l</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow></mrow><annotation encoding=\"application/x-tex\">q_{\\mathrm{rev}}=T\\Delta_\\mathrm{r}S_\\mathrm{m}=-8.94\\,\\mathrm{kJ\\,mol^{-1}}</annotation></semantics></math></span>",
+              "result": true
+            },
+            {
+              "text": "（4）温度系数"
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mtable rowspacing=\"0.25em\" columnalign=\"right left\" columnspacing=\"0em\"><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><msub><mrow><mo fence=\"true\">(</mo><mfrac><mrow><mi mathvariant=\"normal\">∂</mi><mi>E</mi></mrow><mrow><mi mathvariant=\"normal\">∂</mi><mi>T</mi></mrow></mfrac><mo fence=\"true\">)</mo></mrow><mi>p</mi></msub></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><mfrac><mrow><msub><mi mathvariant=\"normal\">Δ</mi><mi mathvariant=\"normal\">r</mi></msub><msub><mi>S</mi><mi mathvariant=\"normal\">m</mi></msub></mrow><mrow><mn>2</mn><mi>F</mi></mrow></mfrac></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow></mrow></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><mo>−</mo><mn>1.55</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>4</mn></mrow></msup><mtext> </mtext><mrow><mi mathvariant=\"normal\">V</mi><mtext> </mtext><msup><mi mathvariant=\"normal\">K</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow></mrow></mstyle></mtd></mtr></mtable><annotation encoding=\"application/x-tex\">\\begin{aligned}\n      \\left(\\frac{\\partial E}{\\partial T}\\right)_p&amp;=\\frac{\\Delta_\\mathrm{r}S_\\mathrm{m}}{2F}\\\\\n      &amp;=-1.55\\times10^{-4}\\,\\mathrm{V\\,K^{-1}}\n    \\end{aligned}</annotation></semantics></math></span>",
+              "result": true
+            }
+          ],
           "answerImages": [],
           "explanation": "",
           "textQuality": "ocr",
@@ -820,6 +1048,47 @@
           "stemImage": "images_clean/page-037.jpg",
           "options": {},
           "answer": "（1）t½∝1/p₀，故为二级反应。\n（2）恒温恒容，以 −½dp/dt=kₚp² 定义反应速率，积分得 kₚ=1/(2p₀t½)。\nkₚ(970 K)=8.34×10⁻⁶，kₚ(1030 K)=4.91×10⁻⁵ kPa⁻¹·s⁻¹。\n若按 N₂O 消耗速率 −dp/dt 定义常数，则分别为 1.67×10⁻⁵、9.83×10⁻⁵ kPa⁻¹·s⁻¹。\n（3）Eₐ=R ln[kₚ(1030 K)/kₚ(970 K)]/(1/970−1/1030)=245.5 kJ·mol⁻¹。\n（4）由 2N₂O→2N₂+O₂，总压达到 64.0 kPa 时，N₂O 分压 p=53.3−2(64.0−53.3)=31.9 kPa。\nt=(1/p−1/p₀)/(2kₚ)=128 s。",
+          "workedAnswer": [
+            {
+              "text": "（1）半衰期与初始压力成反比，故为二级反应。"
+            },
+            {
+              "text": "（2）恒温恒容，以反应计量归一后的速率定义 kₚ。"
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo>−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mfrac><mrow><mi mathvariant=\"normal\">d</mi><mi>p</mi></mrow><mrow><mi mathvariant=\"normal\">d</mi><mi>t</mi></mrow></mfrac><mo>=</mo><msub><mi>k</mi><mi>p</mi></msub><msup><mi>p</mi><mn>2</mn></msup><mo separator=\"true\">,</mo><mspace width=\"2em\"/><msub><mi>k</mi><mi>p</mi></msub><mo>=</mo><mfrac><mn>1</mn><mrow><mn>2</mn><msub><mi>p</mi><mn>0</mn></msub><msub><mi>t</mi><mrow><mn>1</mn><mi mathvariant=\"normal\">/</mi><mn>2</mn></mrow></msub></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">-\\frac12\\frac{\\mathrm{d}p}{\\mathrm{d}t}=k_p p^2,\\qquad k_p=\\frac{1}{2p_0t_{1/2}}</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msub><mi>k</mi><mrow><mi>p</mi><mo separator=\"true\">,</mo><mn>970</mn></mrow></msub><mo>=</mo><mn>8.34</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>6</mn></mrow></msup><mtext> </mtext><mrow><mi mathvariant=\"normal\">k</mi><mi mathvariant=\"normal\">P</mi><msup><mi mathvariant=\"normal\">a</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mtext> </mtext><msup><mi mathvariant=\"normal\">s</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow></mrow><annotation encoding=\"application/x-tex\">k_{p,970}=8.34\\times10^{-6}\\,\\mathrm{kPa^{-1}\\,s^{-1}}</annotation></semantics></math></span>",
+              "result": true
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msub><mi>k</mi><mrow><mi>p</mi><mo separator=\"true\">,</mo><mn>1030</mn></mrow></msub><mo>=</mo><mn>4.91</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>5</mn></mrow></msup><mtext> </mtext><mrow><mi mathvariant=\"normal\">k</mi><mi mathvariant=\"normal\">P</mi><msup><mi mathvariant=\"normal\">a</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mtext> </mtext><msup><mi mathvariant=\"normal\">s</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow></mrow><annotation encoding=\"application/x-tex\">k_{p,1030}=4.91\\times10^{-5}\\,\\mathrm{kPa^{-1}\\,s^{-1}}</annotation></semantics></math></span>",
+              "result": true
+            },
+            {
+              "text": "若按 N₂O 消耗速率定义常数，则分别为 1.67×10⁻⁵ 和 9.83×10⁻⁵ kPa⁻¹·s⁻¹。"
+            },
+            {
+              "text": "（3）由 Arrhenius 式求活化能。"
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mtable rowspacing=\"0.25em\" columnalign=\"right left\" columnspacing=\"0em\"><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><msub><mi>E</mi><mi>a</mi></msub></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><mfrac><mrow><mi>R</mi><mi>ln</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><msub><mi>k</mi><mrow><mi>p</mi><mo separator=\"true\">,</mo><mn>1030</mn></mrow></msub><mi mathvariant=\"normal\">/</mi><msub><mi>k</mi><mrow><mi>p</mi><mo separator=\"true\">,</mo><mn>970</mn></mrow></msub><mo stretchy=\"false\">)</mo></mrow><mrow><mn>1</mn><mi mathvariant=\"normal\">/</mi><mn>970</mn><mo>−</mo><mn>1</mn><mi mathvariant=\"normal\">/</mi><mn>1030</mn></mrow></mfrac></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow></mrow></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><mn>245.5</mn><mtext> </mtext><mrow><mi mathvariant=\"normal\">k</mi><mi mathvariant=\"normal\">J</mi><mtext> </mtext><mi mathvariant=\"normal\">m</mi><mi mathvariant=\"normal\">o</mi><msup><mi mathvariant=\"normal\">l</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow></mrow></mstyle></mtd></mtr></mtable><annotation encoding=\"application/x-tex\">\\begin{aligned}\n      E_a&amp;=\\frac{R\\ln(k_{p,1030}/k_{p,970})}{1/970-1/1030}\\\\\n      &amp;=245.5\\,\\mathrm{kJ\\,mol^{-1}}\n    \\end{aligned}</annotation></semantics></math></span>",
+              "result": true
+            },
+            {
+              "text": "（4）由 2N₂O → 2N₂ + O₂，先将总压换成 N₂O 分压。"
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>p</mi><mo>=</mo><mn>53.3</mn><mo>−</mo><mn>2</mn><mo stretchy=\"false\">(</mo><mn>64.0</mn><mo>−</mo><mn>53.3</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mn>31.9</mn><mtext> </mtext><mrow><mi mathvariant=\"normal\">k</mi><mi mathvariant=\"normal\">P</mi><mi mathvariant=\"normal\">a</mi></mrow></mrow><annotation encoding=\"application/x-tex\">p=53.3-2(64.0-53.3)=31.9\\,\\mathrm{kPa}</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>t</mi><mo>=</mo><mfrac><mrow><mn>1</mn><mi mathvariant=\"normal\">/</mi><mi>p</mi><mo>−</mo><mn>1</mn><mi mathvariant=\"normal\">/</mi><msub><mi>p</mi><mn>0</mn></msub></mrow><mrow><mn>2</mn><msub><mi>k</mi><mi>p</mi></msub></mrow></mfrac><mo>=</mo><mn>128</mn><mtext> </mtext><mi mathvariant=\"normal\">s</mi></mrow><annotation encoding=\"application/x-tex\">t=\\frac{1/p-1/p_0}{2k_p}=128\\,\\mathrm{s}</annotation></semantics></math></span>",
+              "result": true
+            }
+          ],
           "answerImages": [],
           "explanation": "",
           "textQuality": "ocr",
@@ -839,6 +1108,39 @@
           "stemImage": "images_clean/page-038.jpg",
           "options": {},
           "answer": "（1）E(Cd)=−0.403+(RT/2F)ln(0.10)=−0.433 V。\nE(Zn)=−0.763+(RT/2F)ln(0.10)=−0.793 V，故 Cd 先析出。\n（2）Zn 开始析出时令 E(Cd)=E(Zn)，得\nm(Cd²⁺)=[0.10 exp(2F(−0.763+0.403)/(RT))] mol·kg⁻¹\n=6.7×10⁻¹⁴ mol·kg⁻¹。\n（3）pH=7 时，H₂ 平衡电势为 −0.414 V。\n扣除超电势后，Cd 表面在 −0.894 V 析氢，Zn 表面在 −1.114 V 析氢。两者均比 Zn 的起始析出电势更负，故析氢不影响分离。",
+          "workedAnswer": [
+            {
+              "text": "（1）比较起始析出电势。"
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mtable rowspacing=\"0.25em\" columnalign=\"right left\" columnspacing=\"0em\"><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><msub><mi>E</mi><mrow><mi mathvariant=\"normal\">C</mi><mi mathvariant=\"normal\">d</mi></mrow></msub></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><mo>−</mo><mn>0.403</mn><mo>+</mo><mfrac><mrow><mi>R</mi><mi>T</mi></mrow><mrow><mn>2</mn><mi>F</mi></mrow></mfrac><mi>ln</mi><mo>⁡</mo><mn>0.10</mn></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow></mrow></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><mo>−</mo><mn>0.433</mn><mtext> </mtext><mi mathvariant=\"normal\">V</mi></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><msub><mi>E</mi><mrow><mi mathvariant=\"normal\">Z</mi><mi mathvariant=\"normal\">n</mi></mrow></msub></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><mo>−</mo><mn>0.763</mn><mo>+</mo><mfrac><mrow><mi>R</mi><mi>T</mi></mrow><mrow><mn>2</mn><mi>F</mi></mrow></mfrac><mi>ln</mi><mo>⁡</mo><mn>0.10</mn></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow></mrow></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><mo>−</mo><mn>0.793</mn><mtext> </mtext><mi mathvariant=\"normal\">V</mi></mrow></mstyle></mtd></mtr></mtable><annotation encoding=\"application/x-tex\">\\begin{aligned}\n      E_\\mathrm{Cd}&amp;=-0.403+\\frac{RT}{2F}\\ln 0.10\\\\\n      &amp;=-0.433\\,\\mathrm{V}\\\\\n      E_\\mathrm{Zn}&amp;=-0.763+\\frac{RT}{2F}\\ln 0.10\\\\\n      &amp;=-0.793\\,\\mathrm{V}\n    \\end{aligned}</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "text": "Cd 的析出电势较正，先析出。"
+            },
+            {
+              "text": "（2）Zn 开始析出时，令 Cd 和 Zn 的析出电势相等。"
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>a</mi><mo stretchy=\"false\">(</mo><mrow><mi mathvariant=\"normal\">C</mi><msup><mi mathvariant=\"normal\">d</mi><mrow><mn>2</mn><mo>+</mo></mrow></msup></mrow><mo stretchy=\"false\">)</mo><mo>=</mo><mn>0.10</mn><mi>exp</mi><mo>⁡</mo><mrow><mo fence=\"true\">(</mo><mfrac><mrow><mo>−</mo><mn>0.360</mn><mo>×</mo><mn>2</mn><mi>F</mi></mrow><mrow><mi>R</mi><mi>T</mi></mrow></mfrac><mo fence=\"true\">)</mo></mrow></mrow><annotation encoding=\"application/x-tex\">a(\\mathrm{Cd^{2+}})=0.10\\exp\\left(\\frac{-0.360\\times 2F}{RT}\\right)</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>m</mi><mo stretchy=\"false\">(</mo><mrow><mi mathvariant=\"normal\">C</mi><msup><mi mathvariant=\"normal\">d</mi><mrow><mn>2</mn><mo>+</mo></mrow></msup></mrow><mo stretchy=\"false\">)</mo><mo>=</mo><mn>6.7</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>14</mn></mrow></msup><mtext> </mtext><mrow><mi mathvariant=\"normal\">m</mi><mi mathvariant=\"normal\">o</mi><mi mathvariant=\"normal\">l</mi><mtext> </mtext><mi mathvariant=\"normal\">k</mi><msup><mi mathvariant=\"normal\">g</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow></mrow><annotation encoding=\"application/x-tex\">m(\\mathrm{Cd^{2+}})=6.7\\times10^{-14}\\,\\mathrm{mol\\,kg^{-1}}</annotation></semantics></math></span>",
+              "result": true
+            },
+            {
+              "text": "（3）pH = 7 时，H₂ 平衡电势为 −0.414 V。扣除超电势后，"
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mtable rowspacing=\"0.25em\" columnalign=\"right left\" columnspacing=\"0em\"><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><msub><mi>E</mi><mrow><msub><mi mathvariant=\"normal\">H</mi><mn>2</mn></msub><mi mathvariant=\"normal\">/</mi><mi mathvariant=\"normal\">C</mi><mi mathvariant=\"normal\">d</mi></mrow></msub></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><mo>−</mo><mn>0.894</mn><mtext> </mtext><mi mathvariant=\"normal\">V</mi></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><msub><mi>E</mi><mrow><msub><mi mathvariant=\"normal\">H</mi><mn>2</mn></msub><mi mathvariant=\"normal\">/</mi><mi mathvariant=\"normal\">Z</mi><mi mathvariant=\"normal\">n</mi></mrow></msub></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><mo>−</mo><mn>1.114</mn><mtext> </mtext><mi mathvariant=\"normal\">V</mi></mrow></mstyle></mtd></mtr></mtable><annotation encoding=\"application/x-tex\">\\begin{aligned}\n      E_{\\mathrm{H_2/Cd}}&amp;=-0.894\\,\\mathrm{V}\\\\\n      E_{\\mathrm{H_2/Zn}}&amp;=-1.114\\,\\mathrm{V}\n    \\end{aligned}</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "text": "两者均比 Zn 的起始析出电势更负，析氢不影响分离。"
+            }
+          ],
           "answerImages": [],
           "explanation": "",
           "textQuality": "ocr",
@@ -858,6 +1160,61 @@
           "stemImage": "images_clean/page-039.jpg",
           "options": {},
           "answer": "（1）Pt(s)|H₂(g)|NaOH(aq)||HCl(aq)|H₂(g)|Pt(s)。\n负极：H₂+2OH⁻ → 2H₂O+2e⁻。\n正极：2H⁺+2e⁻ → H₂。\n相加后除以 2，得 H⁺+OH⁻ → H₂O。\n（2）Pb(s)|PbO(s)|KOH(aq)|HgO(s)|Hg(l)。\n负极：Pb+2OH⁻ → PbO+H₂O+2e⁻。\n正极：HgO+H₂O+2e⁻ → Hg+2OH⁻。\n总反应：Pb+HgO → PbO+Hg。",
+          "workedAnswer": [
+            {
+              "text": "（1）酸碱中和电池"
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mtable rowspacing=\"0.25em\" columnalign=\"center\" columnspacing=\"0em\"><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mi mathvariant=\"normal\">P</mi><mi mathvariant=\"normal\">t</mi><mo stretchy=\"false\">(</mo><mi mathvariant=\"normal\">s</mi><mo stretchy=\"false\">)</mo><mi mathvariant=\"normal\">∣</mi><msub><mi mathvariant=\"normal\">H</mi><mn>2</mn></msub><mo stretchy=\"false\">(</mo><mi mathvariant=\"normal\">g</mi><mo stretchy=\"false\">)</mo><mi mathvariant=\"normal\">∣</mi><mi mathvariant=\"normal\">N</mi><mi mathvariant=\"normal\">a</mi><mi mathvariant=\"normal\">O</mi><mi mathvariant=\"normal\">H</mi><mo stretchy=\"false\">(</mo><mi mathvariant=\"normal\">a</mi><mi mathvariant=\"normal\">q</mi><mo stretchy=\"false\">)</mo></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mo>∥</mo><mi mathvariant=\"normal\">H</mi><mi mathvariant=\"normal\">C</mi><mi mathvariant=\"normal\">l</mi><mo stretchy=\"false\">(</mo><mi mathvariant=\"normal\">a</mi><mi mathvariant=\"normal\">q</mi><mo stretchy=\"false\">)</mo><mi mathvariant=\"normal\">∣</mi><msub><mi mathvariant=\"normal\">H</mi><mn>2</mn></msub><mo stretchy=\"false\">(</mo><mi mathvariant=\"normal\">g</mi><mo stretchy=\"false\">)</mo><mi mathvariant=\"normal\">∣</mi><mi mathvariant=\"normal\">P</mi><mi mathvariant=\"normal\">t</mi><mo stretchy=\"false\">(</mo><mi mathvariant=\"normal\">s</mi><mo stretchy=\"false\">)</mo></mrow></mstyle></mtd></mtr></mtable><annotation encoding=\"application/x-tex\">\\begin{gathered}\n      \\mathrm{Pt(s)|H_2(g)|NaOH(aq)}\\\\\n      \\mathrm{\\parallel HCl(aq)|H_2(g)|Pt(s)}\n    \\end{gathered}</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "text": "负极"
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msub><mi mathvariant=\"normal\">H</mi><mn>2</mn></msub><mo>+</mo><mn>2</mn><mi mathvariant=\"normal\">O</mi><msup><mi mathvariant=\"normal\">H</mi><mo>−</mo></msup><mo>→</mo><mn>2</mn><msub><mi mathvariant=\"normal\">H</mi><mn>2</mn></msub><mi mathvariant=\"normal\">O</mi><mo>+</mo><mn>2</mn><msup><mi mathvariant=\"normal\">e</mi><mo>−</mo></msup></mrow><annotation encoding=\"application/x-tex\">\\mathrm{H_2+2OH^-\\to 2H_2O+2e^-}</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "text": "正极"
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mn>2</mn><msup><mi mathvariant=\"normal\">H</mi><mo>+</mo></msup><mo>+</mo><mn>2</mn><msup><mi mathvariant=\"normal\">e</mi><mo>−</mo></msup><mo>→</mo><msub><mi mathvariant=\"normal\">H</mi><mn>2</mn></msub></mrow><annotation encoding=\"application/x-tex\">\\mathrm{2H^++2e^-\\to H_2}</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "text": "两式相加后除以 2。"
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msup><mi mathvariant=\"normal\">H</mi><mo>+</mo></msup><mo>+</mo><mi mathvariant=\"normal\">O</mi><msup><mi mathvariant=\"normal\">H</mi><mo>−</mo></msup><mo>→</mo><msub><mi mathvariant=\"normal\">H</mi><mn>2</mn></msub><mi mathvariant=\"normal\">O</mi></mrow><annotation encoding=\"application/x-tex\">\\mathrm{H^++OH^-\\to H_2O}</annotation></semantics></math></span>",
+              "result": true
+            },
+            {
+              "text": "（2）Pb–HgO 电池"
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi mathvariant=\"normal\">P</mi><mi mathvariant=\"normal\">b</mi><mo stretchy=\"false\">(</mo><mi mathvariant=\"normal\">s</mi><mo stretchy=\"false\">)</mo><mi mathvariant=\"normal\">∣</mi><mi mathvariant=\"normal\">P</mi><mi mathvariant=\"normal\">b</mi><mi mathvariant=\"normal\">O</mi><mo stretchy=\"false\">(</mo><mi mathvariant=\"normal\">s</mi><mo stretchy=\"false\">)</mo><mi mathvariant=\"normal\">∣</mi><mi mathvariant=\"normal\">K</mi><mi mathvariant=\"normal\">O</mi><mi mathvariant=\"normal\">H</mi><mo stretchy=\"false\">(</mo><mi mathvariant=\"normal\">a</mi><mi mathvariant=\"normal\">q</mi><mo stretchy=\"false\">)</mo><mi mathvariant=\"normal\">∣</mi><mi mathvariant=\"normal\">H</mi><mi mathvariant=\"normal\">g</mi><mi mathvariant=\"normal\">O</mi><mo stretchy=\"false\">(</mo><mi mathvariant=\"normal\">s</mi><mo stretchy=\"false\">)</mo><mi mathvariant=\"normal\">∣</mi><mi mathvariant=\"normal\">H</mi><mi mathvariant=\"normal\">g</mi><mo stretchy=\"false\">(</mo><mi mathvariant=\"normal\">l</mi><mo stretchy=\"false\">)</mo></mrow><annotation encoding=\"application/x-tex\">\\mathrm{Pb(s)|PbO(s)|KOH(aq)|HgO(s)|Hg(l)}</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "text": "负极"
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi mathvariant=\"normal\">P</mi><mi mathvariant=\"normal\">b</mi><mo>+</mo><mn>2</mn><mi mathvariant=\"normal\">O</mi><msup><mi mathvariant=\"normal\">H</mi><mo>−</mo></msup><mo>→</mo><mi mathvariant=\"normal\">P</mi><mi mathvariant=\"normal\">b</mi><mi mathvariant=\"normal\">O</mi><mo>+</mo><msub><mi mathvariant=\"normal\">H</mi><mn>2</mn></msub><mi mathvariant=\"normal\">O</mi><mo>+</mo><mn>2</mn><msup><mi mathvariant=\"normal\">e</mi><mo>−</mo></msup></mrow><annotation encoding=\"application/x-tex\">\\mathrm{Pb+2OH^-\\to PbO+H_2O+2e^-}</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "text": "正极"
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi mathvariant=\"normal\">H</mi><mi mathvariant=\"normal\">g</mi><mi mathvariant=\"normal\">O</mi><mo>+</mo><msub><mi mathvariant=\"normal\">H</mi><mn>2</mn></msub><mi mathvariant=\"normal\">O</mi><mo>+</mo><mn>2</mn><msup><mi mathvariant=\"normal\">e</mi><mo>−</mo></msup><mo>→</mo><mi mathvariant=\"normal\">H</mi><mi mathvariant=\"normal\">g</mi><mo>+</mo><mn>2</mn><mi mathvariant=\"normal\">O</mi><msup><mi mathvariant=\"normal\">H</mi><mo>−</mo></msup></mrow><annotation encoding=\"application/x-tex\">\\mathrm{HgO+H_2O+2e^-\\to Hg+2OH^-}</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi mathvariant=\"normal\">P</mi><mi mathvariant=\"normal\">b</mi><mo>+</mo><mi mathvariant=\"normal\">H</mi><mi mathvariant=\"normal\">g</mi><mi mathvariant=\"normal\">O</mi><mo>→</mo><mi mathvariant=\"normal\">P</mi><mi mathvariant=\"normal\">b</mi><mi mathvariant=\"normal\">O</mi><mo>+</mo><mi mathvariant=\"normal\">H</mi><mi mathvariant=\"normal\">g</mi></mrow><annotation encoding=\"application/x-tex\">\\mathrm{Pb+HgO\\to PbO+Hg}</annotation></semantics></math></span>",
+              "result": true
+            }
+          ],
           "answerImages": [],
           "explanation": "",
           "textQuality": "ocr",
@@ -877,6 +1234,19 @@
           "stemImage": "images_clean/page-040.jpg",
           "options": {},
           "answer": "由 ΔG°=−nFE°，将两步单电子还原的 ΔG° 相加。\n2E°(Cu²⁺/Cu)=E°(Cu²⁺/Cu⁺)+E°(Cu⁺/Cu)。\nE°(Cu²⁺/Cu⁺)=2(0.337)−0.521=0.153 V。",
+          "workedAnswer": [
+            {
+              "text": "由 ΔG° = −nFE°，将两步单电子还原的 ΔG° 相加。"
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mtable rowspacing=\"0.25em\" columnalign=\"center\" columnspacing=\"0em\"><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mn>2</mn><msup><mi>E</mi><mo>∘</mo></msup><mo stretchy=\"false\">(</mo><mrow><mi mathvariant=\"normal\">C</mi><msup><mi mathvariant=\"normal\">u</mi><mrow><mn>2</mn><mo>+</mo></mrow></msup><mi mathvariant=\"normal\">/</mi><mi mathvariant=\"normal\">C</mi><mi mathvariant=\"normal\">u</mi></mrow><mo stretchy=\"false\">)</mo></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mo>=</mo><msup><mi>E</mi><mo>∘</mo></msup><mo stretchy=\"false\">(</mo><mrow><mi mathvariant=\"normal\">C</mi><msup><mi mathvariant=\"normal\">u</mi><mrow><mn>2</mn><mo>+</mo></mrow></msup><mi mathvariant=\"normal\">/</mi><mi mathvariant=\"normal\">C</mi><msup><mi mathvariant=\"normal\">u</mi><mo>+</mo></msup></mrow><mo stretchy=\"false\">)</mo><mo>+</mo><msup><mi>E</mi><mo>∘</mo></msup><mo stretchy=\"false\">(</mo><mrow><mi mathvariant=\"normal\">C</mi><msup><mi mathvariant=\"normal\">u</mi><mo>+</mo></msup><mi mathvariant=\"normal\">/</mi><mi mathvariant=\"normal\">C</mi><mi mathvariant=\"normal\">u</mi></mrow><mo stretchy=\"false\">)</mo></mrow></mstyle></mtd></mtr></mtable><annotation encoding=\"application/x-tex\">\\begin{gathered}\n      2E^\\circ(\\mathrm{Cu^{2+}/Cu})\\\\\n      =E^\\circ(\\mathrm{Cu^{2+}/Cu^+})+E^\\circ(\\mathrm{Cu^+/Cu})\n    \\end{gathered}</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mtable rowspacing=\"0.25em\" columnalign=\"right left\" columnspacing=\"0em\"><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><msup><mi>E</mi><mo>∘</mo></msup><mo stretchy=\"false\">(</mo><mrow><mi mathvariant=\"normal\">C</mi><msup><mi mathvariant=\"normal\">u</mi><mrow><mn>2</mn><mo>+</mo></mrow></msup><mi mathvariant=\"normal\">/</mi><mi mathvariant=\"normal\">C</mi><msup><mi mathvariant=\"normal\">u</mi><mo>+</mo></msup></mrow><mo stretchy=\"false\">)</mo></mrow></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><mn>2</mn><mo stretchy=\"false\">(</mo><mn>0.337</mn><mo stretchy=\"false\">)</mo><mo>−</mo><mn>0.521</mn></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow></mrow></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><mn>0.153</mn><mtext> </mtext><mi mathvariant=\"normal\">V</mi></mrow></mstyle></mtd></mtr></mtable><annotation encoding=\"application/x-tex\">\\begin{aligned}\n      E^\\circ(\\mathrm{Cu^{2+}/Cu^+})&amp;=2(0.337)-0.521\\\\\n      &amp;=0.153\\,\\mathrm{V}\n    \\end{aligned}</annotation></semantics></math></span>",
+              "result": true
+            }
+          ],
           "answerImages": [],
           "explanation": "",
           "textQuality": "ocr",
@@ -896,6 +1266,15 @@
           "stemImage": "images_clean/page-041.jpg",
           "options": {},
           "answer": "按 A→B、B→2C、2C→B、A→D 的质量作用速率：\nd[A]/dt=−(k₁+k₄)[A]\nd[B]/dt=k₁[A]−k₂[B]+k₃[C]²\nd[C]/dt=2k₂[B]−2k₃[C]²\nd[D]/dt=k₄[A]",
+          "workedAnswer": [
+            {
+              "text": "对 A → B、B → 2C、2C → B 和 A → D 分别应用质量作用定律。"
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mtable rowspacing=\"0.25em\" columnalign=\"right left\" columnspacing=\"0em\"><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mfrac><mrow><mi mathvariant=\"normal\">d</mi><mo stretchy=\"false\">[</mo><mi>A</mi><mo stretchy=\"false\">]</mo></mrow><mrow><mi mathvariant=\"normal\">d</mi><mi>t</mi></mrow></mfrac></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><mo>−</mo><mo stretchy=\"false\">(</mo><msub><mi>k</mi><mn>1</mn></msub><mo>+</mo><msub><mi>k</mi><mn>4</mn></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">[</mo><mi>A</mi><mo stretchy=\"false\">]</mo></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mfrac><mrow><mi mathvariant=\"normal\">d</mi><mo stretchy=\"false\">[</mo><mi>B</mi><mo stretchy=\"false\">]</mo></mrow><mrow><mi mathvariant=\"normal\">d</mi><mi>t</mi></mrow></mfrac></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><msub><mi>k</mi><mn>1</mn></msub><mo stretchy=\"false\">[</mo><mi>A</mi><mo stretchy=\"false\">]</mo><mo>−</mo><msub><mi>k</mi><mn>2</mn></msub><mo stretchy=\"false\">[</mo><mi>B</mi><mo stretchy=\"false\">]</mo><mo>+</mo><msub><mi>k</mi><mn>3</mn></msub><mo stretchy=\"false\">[</mo><mi>C</mi><msup><mo stretchy=\"false\">]</mo><mn>2</mn></msup></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mfrac><mrow><mi mathvariant=\"normal\">d</mi><mo stretchy=\"false\">[</mo><mi>C</mi><mo stretchy=\"false\">]</mo></mrow><mrow><mi mathvariant=\"normal\">d</mi><mi>t</mi></mrow></mfrac></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><mn>2</mn><msub><mi>k</mi><mn>2</mn></msub><mo stretchy=\"false\">[</mo><mi>B</mi><mo stretchy=\"false\">]</mo><mo>−</mo><mn>2</mn><msub><mi>k</mi><mn>3</mn></msub><mo stretchy=\"false\">[</mo><mi>C</mi><msup><mo stretchy=\"false\">]</mo><mn>2</mn></msup></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mfrac><mrow><mi mathvariant=\"normal\">d</mi><mo stretchy=\"false\">[</mo><mi>D</mi><mo stretchy=\"false\">]</mo></mrow><mrow><mi mathvariant=\"normal\">d</mi><mi>t</mi></mrow></mfrac></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><msub><mi>k</mi><mn>4</mn></msub><mo stretchy=\"false\">[</mo><mi>A</mi><mo stretchy=\"false\">]</mo></mrow></mstyle></mtd></mtr></mtable><annotation encoding=\"application/x-tex\">\\begin{aligned}\n      \\frac{\\mathrm{d}[A]}{\\mathrm{d}t}&amp;=-(k_1+k_4)[A]\\\\\n      \\frac{\\mathrm{d}[B]}{\\mathrm{d}t}&amp;=k_1[A]-k_2[B]+k_3[C]^2\\\\\n      \\frac{\\mathrm{d}[C]}{\\mathrm{d}t}&amp;=2k_2[B]-2k_3[C]^2\\\\\n      \\frac{\\mathrm{d}[D]}{\\mathrm{d}t}&amp;=k_4[A]\n    \\end{aligned}</annotation></semantics></math></span>",
+              "result": true
+            }
+          ],
           "answerImages": [],
           "explanation": "",
           "textQuality": "ocr",
@@ -915,6 +1294,27 @@
           "stemImage": "images_clean/page-042.jpg",
           "options": {},
           "answer": "m(Na⁺)=0.10，m(Mg²⁺)=0.20，m(Cl⁻)=0.10+2(0.20)=0.50 mol·kg⁻¹。\nI=½Σmᵢzᵢ²=½[0.10+4(0.20)+0.50]=0.70 mol·kg⁻¹。",
+          "workedAnswer": [
+            {
+              "text": "各离子的质量摩尔浓度，单位为 mol·kg⁻¹。"
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msub><mi>m</mi><mrow><mi mathvariant=\"normal\">N</mi><msup><mi mathvariant=\"normal\">a</mi><mo>+</mo></msup></mrow></msub><mo>=</mo><mn>0.10</mn><mo separator=\"true\">,</mo><mspace width=\"2em\"/><msub><mi>m</mi><mrow><mi mathvariant=\"normal\">M</mi><msup><mi mathvariant=\"normal\">g</mi><mrow><mn>2</mn><mo>+</mo></mrow></msup></mrow></msub><mo>=</mo><mn>0.20</mn></mrow><annotation encoding=\"application/x-tex\">m_{\\mathrm{Na^+}}=0.10,\\qquad m_{\\mathrm{Mg^{2+}}}=0.20</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msub><mi>m</mi><mrow><mi mathvariant=\"normal\">C</mi><msup><mi mathvariant=\"normal\">l</mi><mo>−</mo></msup></mrow></msub><mo>=</mo><mn>0.10</mn><mo>+</mo><mn>2</mn><mo stretchy=\"false\">(</mo><mn>0.20</mn><mo stretchy=\"false\">)</mo><mo>=</mo><mn>0.50</mn></mrow><annotation encoding=\"application/x-tex\">m_{\\mathrm{Cl^-}}=0.10+2(0.20)=0.50</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mtable rowspacing=\"0.25em\" columnalign=\"right left\" columnspacing=\"0em\"><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mi>I</mi></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><munder><mo>∑</mo><mi>i</mi></munder><msub><mi>m</mi><mi>i</mi></msub><msubsup><mi>z</mi><mi>i</mi><mn>2</mn></msubsup></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow></mrow></mstyle></mtd><mtd><mstyle scriptlevel=\"0\" displaystyle=\"true\"><mrow><mrow></mrow><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo stretchy=\"false\">(</mo><mn>0.10</mn><mo>+</mo><mn>4</mn><mo>×</mo><mn>0.20</mn><mo>+</mo><mn>0.50</mn><mo stretchy=\"false\">)</mo></mrow></mstyle></mtd></mtr></mtable><annotation encoding=\"application/x-tex\">\\begin{aligned}\n      I&amp;=\\frac12\\sum_i m_i z_i^2\\\\\n      &amp;=\\frac12(0.10+4\\times0.20+0.50)\n    \\end{aligned}</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>I</mi><mo>=</mo><mn>0.70</mn><mtext> </mtext><mrow><mi mathvariant=\"normal\">m</mi><mi mathvariant=\"normal\">o</mi><mi mathvariant=\"normal\">l</mi><mtext> </mtext><mi mathvariant=\"normal\">k</mi><msup><mi mathvariant=\"normal\">g</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow></mrow><annotation encoding=\"application/x-tex\">I=0.70\\,\\mathrm{mol\\,kg^{-1}}</annotation></semantics></math></span>",
+              "result": true
+            }
+          ],
           "answerImages": [],
           "explanation": "",
           "textQuality": "ocr",
@@ -934,6 +1334,31 @@
           "stemImage": "images_clean/page-043.jpg",
           "options": {},
           "answer": "Al₂(SO₄)₃ → 2Al³⁺+3SO₄²⁻。设 m°=1 mol·kg⁻¹。\nm±=[(2m)²(3m)³]^(1/5)=108^(1/5)m。\na±=γ±m±/m°=108^(1/5)γ±(m/m°)。\na{Al₂(SO₄)₃}=a(Al³⁺)²a(SO₄²⁻)³=a±⁵=108[γ±(m/m°)]⁵。",
+          "workedAnswer": [
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi mathvariant=\"normal\">A</mi><msub><mi mathvariant=\"normal\">l</mi><mn>2</mn></msub><mo stretchy=\"false\">(</mo><mi mathvariant=\"normal\">S</mi><msub><mi mathvariant=\"normal\">O</mi><mn>4</mn></msub><msub><mo stretchy=\"false\">)</mo><mn>3</mn></msub><mo>→</mo><mn>2</mn><mi mathvariant=\"normal\">A</mi><msup><mi mathvariant=\"normal\">l</mi><mrow><mn>3</mn><mo>+</mo></mrow></msup><mo>+</mo><mn>3</mn><mi mathvariant=\"normal\">S</mi><msubsup><mi mathvariant=\"normal\">O</mi><mn>4</mn><mrow><mn>2</mn><mo>−</mo></mrow></msubsup></mrow><annotation encoding=\"application/x-tex\">\\mathrm{Al_2(SO_4)_3\\to 2Al^{3+}+3SO_4^{2-}}</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "text": "取标准质量摩尔浓度 m° = 1 mol·kg⁻¹。"
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msub><mi>m</mi><mo>±</mo></msub><mo>=</mo><mo stretchy=\"false\">[</mo><mo stretchy=\"false\">(</mo><mn>2</mn><mi>m</mi><msup><mo stretchy=\"false\">)</mo><mn>2</mn></msup><mo stretchy=\"false\">(</mo><mn>3</mn><mi>m</mi><msup><mo stretchy=\"false\">)</mo><mn>3</mn></msup><msup><mo stretchy=\"false\">]</mo><mrow><mn>1</mn><mi mathvariant=\"normal\">/</mi><mn>5</mn></mrow></msup><mo>=</mo><msup><mn>108</mn><mrow><mn>1</mn><mi mathvariant=\"normal\">/</mi><mn>5</mn></mrow></msup><mi>m</mi></mrow><annotation encoding=\"application/x-tex\">m_\\pm=[(2m)^2(3m)^3]^{1/5}=108^{1/5}m</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msub><mi>a</mi><mo>±</mo></msub><mo>=</mo><mfrac><mrow><msub><mi>γ</mi><mo>±</mo></msub><msub><mi>m</mi><mo>±</mo></msub></mrow><msup><mi>m</mi><mo>∘</mo></msup></mfrac><mo>=</mo><msup><mn>108</mn><mrow><mn>1</mn><mi mathvariant=\"normal\">/</mi><mn>5</mn></mrow></msup><msub><mi>γ</mi><mo>±</mo></msub><mfrac><mi>m</mi><msup><mi>m</mi><mo>∘</mo></msup></mfrac></mrow><annotation encoding=\"application/x-tex\">a_\\pm=\\frac{\\gamma_\\pm m_\\pm}{m^\\circ}=108^{1/5}\\gamma_\\pm\\frac{m}{m^\\circ}</annotation></semantics></math></span>",
+              "result": true
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>a</mi><mo stretchy=\"false\">{</mo><mrow><mi mathvariant=\"normal\">A</mi><msub><mi mathvariant=\"normal\">l</mi><mn>2</mn></msub><mo stretchy=\"false\">(</mo><mi mathvariant=\"normal\">S</mi><msub><mi mathvariant=\"normal\">O</mi><mn>4</mn></msub><msub><mo stretchy=\"false\">)</mo><mn>3</mn></msub></mrow><mo stretchy=\"false\">}</mo><mo>=</mo><msubsup><mi>a</mi><mrow><mi mathvariant=\"normal\">A</mi><msup><mi mathvariant=\"normal\">l</mi><mrow><mn>3</mn><mo>+</mo></mrow></msup></mrow><mn>2</mn></msubsup><msubsup><mi>a</mi><mrow><mi mathvariant=\"normal\">S</mi><msubsup><mi mathvariant=\"normal\">O</mi><mn>4</mn><mrow><mn>2</mn><mo>−</mo></mrow></msubsup></mrow><mn>3</mn></msubsup></mrow><annotation encoding=\"application/x-tex\">a\\{\\mathrm{Al_2(SO_4)_3}\\}=a_{\\mathrm{Al^{3+}}}^{2}a_{\\mathrm{SO_4^{2-}}}^{3}</annotation></semantics></math></span>",
+              "result": false
+            },
+            {
+              "mathml": "<span class=\"katex\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>a</mi><mo stretchy=\"false\">{</mo><mrow><mi mathvariant=\"normal\">A</mi><msub><mi mathvariant=\"normal\">l</mi><mn>2</mn></msub><mo stretchy=\"false\">(</mo><mi mathvariant=\"normal\">S</mi><msub><mi mathvariant=\"normal\">O</mi><mn>4</mn></msub><msub><mo stretchy=\"false\">)</mo><mn>3</mn></msub></mrow><mo stretchy=\"false\">}</mo><mo>=</mo><msubsup><mi>a</mi><mo>±</mo><mn>5</mn></msubsup><mo>=</mo><mn>108</mn><msup><mrow><mo fence=\"true\">(</mo><msub><mi>γ</mi><mo>±</mo></msub><mfrac><mi>m</mi><msup><mi>m</mi><mo>∘</mo></msup></mfrac><mo fence=\"true\">)</mo></mrow><mn>5</mn></msup></mrow><annotation encoding=\"application/x-tex\">a\\{\\mathrm{Al_2(SO_4)_3}\\}=a_\\pm^5=108\\left(\\gamma_\\pm\\frac{m}{m^\\circ}\\right)^5</annotation></semantics></math></span>",
+              "result": true
+            }
+          ],
           "answerImages": [],
           "explanation": "",
           "textQuality": "ocr",

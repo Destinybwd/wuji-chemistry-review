@@ -1,5 +1,6 @@
 const fs = require("node:fs");
 const path = require("node:path");
+const workedAnswers = require("./physics_worked_answers");
 
 const root = path.resolve(__dirname, "..", "exports", "wulihuaxue");
 const slides = JSON.parse(
@@ -245,6 +246,7 @@ const exams = sectionDefinitions.map((section, examIndex) => ({
         SUBJECTIVE_ANSWERS[question.globalNumber] ||
         question.answer ||
         "平台未提供文字答案，请查看原题图。",
+      workedAnswer: workedAnswers[question.globalNumber],
       answerImages: [],
       explanation: "",
       textQuality: "ocr",

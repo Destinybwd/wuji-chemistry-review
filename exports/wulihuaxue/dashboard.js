@@ -423,6 +423,19 @@ function fullQuestionOptionMarkup(label, question, selected, result) {
   `;
 }
 
+function renderWorkedAnswer(question) {
+  if (!question.workedAnswer?.length) {
+    return "";
+  }
+
+  const blocks = question.workedAnswer.map((block) => (
+    block.mathml
+      ? `<div class="worked-equation"><span class="${block.result ? "worked-result" : ""}">${block.mathml}</span></div>`
+      : `<p>${escapeHtml(block.text)}</p>`
+  )).join("");
+  return `<div class="worked-answer">${blocks}</div><div class="worked-answer-fallback">${escapeHtml(question.answer)}</div>`;
+}
+
 function renderAllQuestionCard(question) {
   const interactive = ["单选题", "多选题", "填空题"].includes(question.type);
   const selected = state.allQuestionSelected.get(question.id) || new Set();
@@ -455,7 +468,8 @@ function renderAllQuestionCard(question) {
         ).join("")}
       </div>`
     : "";
-  const answer = question.answer || "平台未提供答案";
+  const answer = renderWorkedAnswer(question) ||
+    `<strong>正确答案：${escapeHtml(question.answer || "平台未提供答案")}</strong>`;
   const explanation = question.explanation
     ? `<div>${escapeHtml(question.explanation)}</div>`
     : "";
@@ -487,7 +501,7 @@ function renderAllQuestionCard(question) {
         <details class="all-answer" ${result ? "open" : ""}>
           <summary>查看答案与解析</summary>
           <div class="all-answer-content">
-            <strong>正确答案：${escapeHtml(answer)}</strong>
+            ${answer}
             ${answerImages ? `<div class="answer-images">${answerImages}</div>` : ""}
             ${explanation}
           </div>
@@ -619,7 +633,8 @@ function renderQuestion() {
   const labels = Object.keys(question.optionImages || question.options || {});
   elements.options.innerHTML = labels.map((label) => optionMarkup(label, question)).join("");
 
-  elements.answerValue.textContent = question.answer || "平台未提供答案";
+  elements.answerValue.innerHTML = renderWorkedAnswer(question) ||
+    escapeHtml(question.answer || "平台未提供答案");
   elements.answerImages.innerHTML = (question.answerImages || [])
     .map((path, index) => `
       <img

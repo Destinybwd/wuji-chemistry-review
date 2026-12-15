@@ -972,6 +972,60 @@ h2 {
   overflow-wrap: anywhere;
 }
 
+.worked-answer {
+  display: none;
+  min-width: 0;
+  gap: 9px;
+  color: #263e31;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.65;
+  white-space: normal;
+}
+
+.worked-answer p {
+  margin: 0;
+}
+
+.worked-answer-fallback {
+  white-space: pre-line;
+}
+
+@supports (math-style: normal) {
+  .worked-answer {
+    display: grid;
+  }
+
+  .worked-answer-fallback {
+    display: none;
+  }
+}
+
+.worked-equation {
+  display: flex;
+  min-width: 0;
+  max-width: 100%;
+  overflow-x: auto;
+  padding: 3px 1px;
+}
+
+.worked-equation > span {
+  flex: none;
+  margin-inline: auto;
+  white-space: nowrap;
+}
+
+.worked-equation math {
+  font-size: 1.1em;
+}
+
+.worked-result {
+  padding: 5px 9px;
+  border: 1px solid var(--green);
+  border-radius: 6px;
+  background: #fff;
+}
+
 .load-empty {
   padding: 60px 20px;
   color: var(--muted);

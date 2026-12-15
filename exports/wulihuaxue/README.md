@@ -21,4 +21,9 @@
 独立手机版使用固定竖屏画布：在电脑宽屏打开时仍显示手机竖屏布局，
 手机横放时会显示旋转提示。
 
+主观题解析的公式在构建时转换为 MathML，在线和离线版都可直接显示。
+在项目根目录运行 `npm ci`，然后依次运行
+`node scripts/build_physics_mobile_app.js` 和
+`node scripts/build_physics_mobile_single_file.js`，即可重建题库和单文件手机版。
+
 部分公式、电路图和示意图在平台中以图片形式存在，因此题目原图是准确内容来源。
