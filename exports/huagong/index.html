@@ -3377,7 +3377,8 @@ function act(a,v,button){
     }
   }
 }
-document.addEventListener('click',e=>{
+// WebKit needs a clickable ancestor inside the document to deliver SVG taps.
+$('#shell').addEventListener('click',e=>{
   const paper=e.target.closest('svg[data-ruler]');
   if(paper){handlePaperTap(paper,e);return;}
   const graph=e.target.closest('svg[data-hit]');
