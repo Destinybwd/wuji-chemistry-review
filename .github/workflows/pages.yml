@@ -30,9 +30,10 @@ jobs:
 
       - name: Prepare combined site
         run: |
-          mkdir -p _site/wulihuaxue
+          mkdir -p _site/wulihuaxue _site/huagong
           cp -R exports/yuketang/. _site/
           cp -R exports/wulihuaxue/. _site/wulihuaxue/
+          cp -R exports/huagong/. _site/huagong/
 
       - name: Upload quiz site
         uses: actions/upload-pages-artifact@v3
