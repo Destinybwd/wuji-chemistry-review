@@ -1,7 +1,8 @@
 // The study page is self-contained. Keep the last working copy for offline use.
 // Limit both the service worker and the cache to this course's directory.
 const root=self.registration.scope;
-const key='chem-review:'+new URL(root).pathname;
+const previous='chem-review:'+new URL(root).pathname;
+const key=previous+'paper-25a-v1';
 const files=['./','./apple-touch-icon.png','./icon-512.png','./manifest.webmanifest'];
 const allowed=new Set(files.map(file=>new URL(file,root).pathname));
 self.addEventListener('install',event=>{
@@ -13,11 +14,14 @@ self.addEventListener('install',event=>{
     await self.skipWaiting();
   })());
 });
-self.addEventListener('activate',event=>event.waitUntil(self.clients.claim()));
+self.addEventListener('activate',event=>event.waitUntil((async()=>{
+  await self.clients.claim();
+  await caches.delete(previous);
+})()));
 self.addEventListener('fetch',event=>{
   const r=event.request,url=new URL(r.url);
   if(r.method!=='GET'||url.origin!==self.location.origin)return;
-  if(url.pathname===new URL('index.html',root).pathname)url.pathname=new URL(root).pathname;
+  if(['index.html','exam.html'].some(file=>url.pathname===new URL(file,root).pathname))url.pathname=new URL(root).pathname;
   if(!allowed.has(url.pathname))return;
   url.search='';
   // Allow study to resume immediately even on a slow or unstable connection.
