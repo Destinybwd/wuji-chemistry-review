@@ -1380,14 +1380,15 @@ function planeGraph([],mode){
 function tankGraph([x,y]){
   const h=2/(x*y),S=2*(x*y+x*h+y*h),minimum=6*Math.cbrt(4);
   const scale=Math.min(74,238/(.87*(x+y)),150/(.38*(x+y)+h));
-  const corner=(a,b,c)=>[164+.87*(a-b-(x-y)/2)*scale,111+(.38*(a+b-(x+y)/2)+h/2-c)*scale];
+  const corner=(a,b,c)=>[164+.87*(a-b-(x-y)/2)*scale,100+(.38*(a+b-(x+y)/2)+h/2-c)*scale];
   const A=corner(0,0,h),B=corner(x,0,h),C=corner(x,y,h),D=corner(0,y,h),b=corner(x,0,0),c=corner(x,y,0),d=corner(0,y,0);
-  const xLabel=(c[0]+d[0])/2,yLabel=(b[0]+c[0])/2;
+  const edge=(p,q,color)=>line(p[0],p[1],q[0],q[1],color,3.4);
+  const dimension=(cx,text,color)=>line(cx-44,207,cx-34,207,color,3.3)+label(cx+8,211,text,color,'middle',12.5);
   return {
     svg:poly([D,C,c,d],'#cce2ff')+poly([C,B,b,c],'#94befd')+poly([A,B,C,D],'#ebf4ff')+
-      label((A[0]+C[0])/2,(A[1]+C[1])/2+4,'有盖',blue,'middle',12)+
-      label(xLabel-5,(d[1]+c[1])/2+20,'x = '+fmt(x),blue)+label(yLabel+7,(b[1]+c[1])/2+20,'y = '+fmt(y),blue)+
-      label(164,217,'高 h = '+fmt(h,3)+' m',ink),
+      edge(d,c,blue)+edge(c,b,teal)+edge(C,c,gold)+
+      line(15,188,313,188,'#dae6f8',1)+
+      dimension(56,'x = '+fmt(x,3)+' m',blue)+dimension(164,'y = '+fmt(y,3)+' m',teal)+dimension(272,'h = '+fmt(h,3)+' m','#b25a00'),
     stat:`表面积 ${S.toFixed(3)} m²`,
     result:S-minimum<1e-8?'三边相等，三个面面积相同，恰好达到最小值。':`体积保持 2 m³。当前比最少用料多 ${((S/minimum-1)*100).toFixed(2)}%。`,
     math:raw`h=\frac{2}{xy},\quad S_{\min}=6\sqrt[3]4`
@@ -1402,7 +1403,7 @@ function triangleGraph([t],mode){
       arrow(46,196,282,196)+arrow(73,211,73,12)+label(290,200,'x')+label(63,16,'y')+
       label(54,213,'O')+label(241,214,'3')+label(158,92,'y = x',blue)+label(269,90,'x = 3',blue)+label(245,20,'(3,3)',ink)+
       line(73,196,241,28,blue,2.1)+line(241,196,241,28,blue,2.1)+line(73,196,241,196,blue,2.1)+
-      slice+dot(x,y,gold)+label(206,171,'D',blue,'middle',18),
+      label(mode?206:Math.abs(x-206)<12?176:206,mode&&Math.abs(y-167)<14?138:171,'D',blue,'middle',18)+slice+dot(x,y,gold),
     stat:mode?`y = ${fmt(t)}　${fmt(t)} ≤ x ≤ 3`:`x = ${fmt(t)}　0 ≤ y ≤ ${fmt(t)}`,
     result:mode?'横条从直线 x = y 延伸到 x = 3。外层 y 的范围是 0 到 3。':'竖条从 x 轴延伸到直线 y = x。外层 x 的范围是 0 到 3。',
     math:mode?raw`\int_0^3\!\int_y^3 xy^2\,dx\,dy=\frac{81}5`:raw`\int_0^3\!\int_0^x xy^2\,dy\,dx=\frac{81}5`
@@ -1455,7 +1456,7 @@ function seriesGraph([x,n]){
   const posX=X(x);
   return {
     svg:arrow(19,160,305,160)+arrow(161,202,161,10)+label(312,164,'x')+label(177,18,'S')+
-      label(39,179,'−1')+label(149,179,'0')+label(283,179,'1')+
+      label(25,179,'−1')+label(149,179,'0')+label(283,179,'1')+
       line(283,14,283,161,'#a9b8d4',1.5,'4 4')+
       line(posX,21,posX,201,'#8597bb',1.2,'3 4')+
       curve(150,u=>[X(-1+1.991*u),Y(-Math.log(2-1.991*u))],blue,2.6)+
