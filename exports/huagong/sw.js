@@ -2,7 +2,7 @@
 // Limit both the service worker and the cache to this course's directory.
 const root=self.registration.scope;
 const previous='chem-review:'+new URL(root).pathname;
-const key=previous+'paper-25a-v2';
+const key=previous+'paper-25a-v3';
 const files=['./','./apple-touch-icon.png','./icon-512.png','./manifest.webmanifest'];
 const allowed=new Set(files.map(file=>new URL(file,root).pathname));
 self.addEventListener('install',event=>{
@@ -16,7 +16,7 @@ self.addEventListener('install',event=>{
 });
 self.addEventListener('activate',event=>event.waitUntil((async()=>{
   await self.clients.claim();
-  await Promise.all([previous,previous+'paper-25a-v1'].map(name=>caches.delete(name)));
+  await Promise.all([previous,previous+'paper-25a-v1',previous+'paper-25a-v2'].map(name=>caches.delete(name)));
 })()));
 self.addEventListener('fetch',event=>{
   const r=event.request,url=new URL(r.url);
@@ -26,7 +26,7 @@ self.addEventListener('fetch',event=>{
   url.search='';
   // Allow study to resume immediately even on a slow or unstable connection.
   const saved=caches.match(url.href,{cacheName:key}).catch(()=>null);
-  const fresh=fetch(r).catch(()=>null);
+  const fresh=fetch(r,r.mode==='navigate'?{cache:'no-cache'}:{}).catch(()=>null);
   event.waitUntil(fresh.then(async response=>{
     if(response?.status!==200||response.redirected)return;
     const copy=response.clone();
