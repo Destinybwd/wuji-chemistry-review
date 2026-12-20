@@ -2,7 +2,7 @@
 // Limit both the service worker and the cache to this course's directory.
 const root=self.registration.scope;
 const previous='chem-review:'+new URL(root).pathname;
-const key=previous+'paper-25a-v1';
+const key=previous+'paper-25a-v2';
 const files=['./','./apple-touch-icon.png','./icon-512.png','./manifest.webmanifest'];
 const allowed=new Set(files.map(file=>new URL(file,root).pathname));
 self.addEventListener('install',event=>{
@@ -16,7 +16,7 @@ self.addEventListener('install',event=>{
 });
 self.addEventListener('activate',event=>event.waitUntil((async()=>{
   await self.clients.claim();
-  await caches.delete(previous);
+  await Promise.all([previous,previous+'paper-25a-v1'].map(name=>caches.delete(name)));
 })()));
 self.addEventListener('fetch',event=>{
   const r=event.request,url=new URL(r.url);
