@@ -1,7 +1,7 @@
 // This worker only serves the calculus directory, including the paper shortcut.
 const root=self.registration.scope;
 const prefix='gaoshu:'+new URL(root).pathname+':';
-const name=prefix+'0f02e651fa08';
+const name=prefix+'c7cd59a07de6';
 const url=file=>new URL(file,root).href;
 const files=['./','./apple-touch-icon.png','./icon-512.png','./manifest.webmanifest'].map(url);
 self.addEventListener('install',e=>e.waitUntil((async()=>{
